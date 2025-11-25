@@ -1,0 +1,1 @@
+import{d as a,y as o,o as n,I as l,J as e,K as _,p as c}from"./embedded-6178575d.js";const p={class:"base-info-item"},r={class:"label"},i={class:"value"},f=a({__name:"BaseInfoItem",props:{label:o.string.def("")},setup(s){return(t,d)=>(n(),l("div",p,[e("p",r,_(s.label),1),e("p",i,[c(t.$slots,"default")])]))}});export{f as _};

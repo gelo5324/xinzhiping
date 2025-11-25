@@ -1,0 +1,1 @@
+import{d as e,o as t,I as o}from"./embedded-6178575d.js";import{_}from"./_plugin-vue_export-helper-c27b6911.js";const n={class:"rect-main"},s=e({__name:"Component",props:{element:{type:Object,default(){return{style:{}}}}},setup(a){return(c,p)=>(t(),o("div",n))}});const f=_(s,[["__scopeId","data-v-3f12f964"]]);export{f as default};

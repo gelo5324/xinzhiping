@@ -1,0 +1,1 @@
+import{E as e}from"./EmptyBackground-13bbb4c9.js";import{d as o,o as r,c as t}from"./embedded-6178575d.js";const m=o({__name:"error",setup(n){return(c,p)=>(r(),t(e,{"img-type":"noneWhite",description:"链接不存在"}))}});export{m as _};

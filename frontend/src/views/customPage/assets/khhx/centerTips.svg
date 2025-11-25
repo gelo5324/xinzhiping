@@ -1,0 +1,28 @@
+<svg width="863" height="161" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 1H862V160H0V1Z" fill="url(#paint0_linear_1036_22314)" fill-opacity="0.1"/>
+<path d="M0.5 1.5H861.5V159.5H0.5V1.5Z" stroke="#4AACF9" stroke-opacity="0.2"/>
+<path d="M0 1H862" stroke="url(#paint1_linear_1036_22314)"/>
+<path d="M0 160H862" stroke="url(#paint2_linear_1036_22314)"/>
+<path d="M0 1H12" stroke="#4AACF9"/>
+<path d="M851 1H863" stroke="#4AACF9"/>
+<path d="M0 154L3 157L6 160H0V154Z" fill="#4AACF9"/>
+<path d="M863 154L860 157L857 160H863V154Z" fill="#4AACF9"/>
+<path d="M372 158H490L494 160H368L372 158Z" fill="#4AACF9"/>
+<defs>
+<linearGradient id="paint0_linear_1036_22314" x1="193.353" y1="46.833" x2="193.353" y2="238.796" gradientUnits="userSpaceOnUse">
+<stop stop-color="#012658"/>
+<stop offset="1" stop-color="#2985B6"/>
+<stop offset="1" stop-color="#0A3B91"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1036_22314" x1="-1.20214e-05" y1="1.49928" x2="915.423" y2="-13.741" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4AACF9" stop-opacity="0"/>
+<stop offset="0.53" stop-color="#4AACF9"/>
+<stop offset="1" stop-color="#4AACF9" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint2_linear_1036_22314" x1="-1.20603e-05" y1="160.499" x2="918.385" y2="145.16" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4AACF9" stop-opacity="0"/>
+<stop offset="0.53" stop-color="#4AACF9"/>
+<stop offset="1" stop-color="#4AACF9" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

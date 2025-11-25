@@ -1,0 +1,1 @@
+.ed-space{display:inline-flex;vertical-align:top}.ed-space__item{display:flex;flex-wrap:wrap}.ed-space__item>*{flex:1}.ed-space--vertical{flex-direction:column}

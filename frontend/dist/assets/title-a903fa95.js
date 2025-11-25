@@ -1,0 +1,1 @@
+import{_ as e}from"./_plugin-vue_export-helper-c27b6911.js";import{o as s,I as _,J as o,K as a}from"./embedded-6178575d.js";const c={class:"title"},i={class:"text"},n={__name:"title",props:{text:String,top:String},setup(t){return(r,l)=>(s(),_("div",c,[o("div",i,a(t.text),1)]))}},m=e(n,[["__scopeId","data-v-78ac0d65"]]);export{m as default};

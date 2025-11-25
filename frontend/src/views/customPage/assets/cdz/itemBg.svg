@@ -1,0 +1,13 @@
+<svg width="470" height="543"  fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="0.5" width="469" height="542" fill="url(#paint0_linear_1036_22314)" stroke="#19528C"/>
+<path d="M0 0H5L2.5 2.5L0 5V0Z" fill="#B7E7FB"/>
+<path d="M0 543L-2.18557e-07 538L2.5 540.5L5 543L0 543Z" fill="#B7E7FB"/>
+<path d="M470 0H465L467.5 2.5L470 5V0Z" fill="#B7E7FB"/>
+<path d="M470 543L470 538L467.5 540.5L465 543L470 543Z" fill="#B7E7FB"/>
+<defs>
+<linearGradient id="paint0_linear_1036_22314" x1="470" y1="271.5" x2="0" y2="271.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2F85FF" stop-opacity="0"/>
+<stop offset="1" stop-color="#2F85FF" stop-opacity="0.1"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,292 @@
+[
+    {
+        "componentId": "7272851661943476224",
+        "fieldId": "7271715808743526400|DE|startTime",
+        "operator": "between",
+        "value": [
+            1733155200000,
+            1733155200000
+        ],
+        "parameters": [
+            {
+                "variableName": "startTime",
+                "alias": "",
+                "type": [
+                    "DATETIME",
+                    "YYYY-MM-DD HH:mm:ss"
+                ],
+                "deType": 1,
+                "details": "",
+                "defaultValue": "2024-12-08 00:00:00",
+                "defaultValueScope": "EDIT",
+                "id": "7271716439457796096|DE|startTime",
+                "datasetTableId": "7271716439457796096",
+                "datasetGroupId": "1062430704681488384",
+                "required": false,
+                "operator": null,
+                "value": null,
+                "datasetFullName": "测试环境/工抵/统计分析/欠款统计"
+            },
+            {
+                "variableName": "startTime",
+                "alias": "",
+                "type": [
+                    "DATETIME",
+                    "YYYY-MM-DD HH:mm:ss"
+                ],
+                "deType": 1,
+                "details": "",
+                "defaultValue": "2024-11-01 00:00:00",
+                "defaultValueScope": "EDIT",
+                "id": "7271709231655424000|DE|startTime",
+                "datasetTableId": "7271709231655424000",
+                "datasetGroupId": "1062431060752732160",
+                "required": false,
+                "operator": null,
+                "value": null,
+                "datasetFullName": "测试环境/工抵/统计分析/现有货值有风险"
+            },
+            {
+                "variableName": "startTime",
+                "alias": "",
+                "type": [
+                    "DATETIME",
+                    "YYYY-MM-DD HH:mm:ss"
+                ],
+                "deType": 1,
+                "details": "",
+                "defaultValue": "2024-12-08 00:00:00",
+                "defaultValueScope": "ALLSCOPE",
+                "id": "7271711494683758592|DE|startTime",
+                "datasetTableId": "7271711494683758592",
+                "datasetGroupId": "1062430983690784768",
+                "required": false,
+                "operator": null,
+                "value": null,
+                "datasetFullName": "测试环境/工抵/统计分析/现有货值-无风险"
+            },
+            {
+                "variableName": "startTime",
+                "alias": "",
+                "type": [
+                    "DATETIME",
+                    "YYYY-MM-DD HH:mm:ss"
+                ],
+                "deType": 1,
+                "details": "",
+                "defaultValue": "2024-12-08 00:00:00",
+                "defaultValueScope": "ALLSCOPE",
+                "id": "7271715808743526400|DE|startTime",
+                "datasetTableId": "7271715808743526400",
+                "datasetGroupId": "1062430855546408960",
+                "required": false,
+                "operator": null,
+                "value": null,
+                "datasetFullName": "测试环境/工抵/统计分析/去化统计"
+            },
+            {
+                "variableName": "startTime",
+                "alias": "",
+                "type": [
+                    "DATETIME",
+                    "YYYY-MM-DD HH:mm:ss"
+                ],
+                "deType": 1,
+                "details": "",
+                "defaultValue": "2024-11-01 00:00:00",
+                "defaultValueScope": "ALLSCOPE",
+                "id": "7272575058374037504|DE|startTime",
+                "datasetTableId": "7272575058374037504",
+                "datasetGroupId": "1064308622986711040",
+                "required": false,
+                "operator": null,
+                "value": null,
+                "datasetFullName": "测试环境/工抵/统计分析/去化统计-计划去化-业务驱动"
+            },
+            {
+                "variableName": "startTime",
+                "alias": "",
+                "type": [
+                    "DATETIME",
+                    "YYYY-MM-DD HH:mm:ss"
+                ],
+                "deType": 1,
+                "details": "",
+                "defaultValue": "",
+                "defaultValueScope": "ALLSCOPE",
+                "id": "7272570714576654338|DE|startTime",
+                "datasetTableId": "7272570714576654338",
+                "datasetGroupId": "1064302592542248960",
+                "required": false,
+                "operator": null,
+                "value": null,
+                "datasetFullName": "测试环境/工抵/统计分析/去化统计-图表-业务驱动"
+            },
+            {
+                "variableName": "startTime",
+                "alias": "",
+                "type": [
+                    "DATETIME",
+                    "YYYY-MM-DD HH:mm:ss"
+                ],
+                "deType": 1,
+                "details": "",
+                "defaultValue": "",
+                "defaultValueScope": "ALLSCOPE",
+                "id": "7272570227613765632|DE|startTime",
+                "datasetTableId": "7272570227613765632",
+                "datasetGroupId": "1064302300710965248",
+                "required": false,
+                "operator": null,
+                "value": null,
+                "datasetFullName": "测试环境/工抵/统计分析/去化统计-实际去化-业务驱动"
+            }
+        ],
+        "isTree": false
+    },
+    {
+        "componentId": "7272851661943476224",
+        "fieldId": "7271715808743526400|DE|endTime",
+        "operator": "between",
+        "value": [
+            1733760000000,
+            1733760000000
+        ],
+        "parameters": [
+            {
+                "variableName": "endTime",
+                "alias": "",
+                "type": [
+                    "DATETIME",
+                    "YYYY-MM-DD HH:mm:ss"
+                ],
+                "deType": 1,
+                "details": "",
+                "defaultValue": "2025-01-01 00:00:00",
+                "defaultValueScope": "EDIT",
+                "id": "7271716439457796096|DE|endTime",
+                "datasetTableId": "7271716439457796096",
+                "datasetGroupId": "1062430704681488384",
+                "required": false,
+                "operator": null,
+                "value": null,
+                "datasetFullName": "测试环境/工抵/统计分析/欠款统计"
+            },
+            {
+                "variableName": "endTime",
+                "alias": "",
+                "type": [
+                    "DATETIME",
+                    "YYYY-MM-DD HH:mm:ss"
+                ],
+                "deType": 1,
+                "details": "",
+                "defaultValue": "2025-01-31 00:00:00",
+                "defaultValueScope": "EDIT",
+                "id": "7271709231655424000|DE|endTime",
+                "datasetTableId": "7271709231655424000",
+                "datasetGroupId": "1062431060752732160",
+                "required": false,
+                "operator": null,
+                "value": null,
+                "datasetFullName": "测试环境/工抵/统计分析/现有货值有风险"
+            },
+            {
+                "variableName": "endTime",
+                "alias": "",
+                "type": [
+                    "DATETIME",
+                    "YYYY-MM-DD HH:mm:ss"
+                ],
+                "deType": 1,
+                "details": "",
+                "defaultValue": "2024-12-27 00:00:00",
+                "defaultValueScope": "ALLSCOPE",
+                "id": "7271711494683758592|DE|endTime",
+                "datasetTableId": "7271711494683758592",
+                "datasetGroupId": "1062430983690784768",
+                "required": false,
+                "operator": null,
+                "value": null,
+                "datasetFullName": "测试环境/工抵/统计分析/现有货值-无风险"
+            },
+            {
+                "variableName": "endTime",
+                "alias": "",
+                "type": [
+                    "DATETIME",
+                    "YYYY-MM-DD HH:mm:ss"
+                ],
+                "deType": 1,
+                "details": "",
+                "defaultValue": "2024-12-31 00:00:00",
+                "defaultValueScope": "ALLSCOPE",
+                "id": "7271715808743526400|DE|endTime",
+                "datasetTableId": "7271715808743526400",
+                "datasetGroupId": "1062430855546408960",
+                "required": false,
+                "operator": null,
+                "value": null,
+                "datasetFullName": "测试环境/工抵/统计分析/去化统计"
+            },
+            {
+                "variableName": "endTime",
+                "alias": "",
+                "type": [
+                    "DATETIME",
+                    "YYYY-MM-DD HH:mm:ss"
+                ],
+                "deType": 1,
+                "details": "",
+                "defaultValue": "2024-12-31 00:00:00",
+                "defaultValueScope": "ALLSCOPE",
+                "id": "7272575058374037504|DE|endTime",
+                "datasetTableId": "7272575058374037504",
+                "datasetGroupId": "1064308622986711040",
+                "required": false,
+                "operator": null,
+                "value": null,
+                "datasetFullName": "测试环境/工抵/统计分析/去化统计-计划去化-业务驱动"
+            },
+            {
+                "variableName": "endTime",
+                "alias": "",
+                "type": [
+                    "DATETIME",
+                    "YYYY-MM-DD HH:mm:ss"
+                ],
+                "deType": 1,
+                "details": "",
+                "defaultValue": "",
+                "defaultValueScope": "ALLSCOPE",
+                "id": "7272570714576654338|DE|endTime",
+                "datasetTableId": "7272570714576654338",
+                "datasetGroupId": "1064302592542248960",
+                "required": false,
+                "operator": null,
+                "value": null,
+                "datasetFullName": "测试环境/工抵/统计分析/去化统计-图表-业务驱动"
+            },
+            {
+                "variableName": "endTime",
+                "alias": "",
+                "type": [
+                    "DATETIME",
+                    "YYYY-MM-DD HH:mm:ss"
+                ],
+                "deType": 1,
+                "details": "",
+                "defaultValue": "",
+                "defaultValueScope": "ALLSCOPE",
+                "id": "7272570227613765632|DE|endTime",
+                "datasetTableId": "7272570227613765632",
+                "datasetGroupId": "1064302300710965248",
+                "required": false,
+                "operator": null,
+                "value": null,
+                "datasetFullName": "测试环境/工抵/统计分析/去化统计-实际去化-业务驱动"
+            }
+        ],
+        "isTree": false
+    }
+]

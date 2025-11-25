@@ -1,0 +1,69 @@
+<svg width="813.419922" height="531.745117" viewBox="0 0 813.42 531.745" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<filter id="filter_686_37550_dd" x="0.000000" y="0.000000" width="813.419922" height="531.745117" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+			<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+			<feOffset dx="0" dy="0"/>
+			<feGaussianBlur stdDeviation="6.66667"/>
+			<feComposite in2="hardAlpha" operator="out" k2="-1" k3="1"/>
+			<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.5 0"/>
+			<feBlend mode="normal" in2="BackgroundImageFix" result="effect_dropShadow_1"/>
+			<feBlend mode="normal" in="SourceGraphic" in2="effect_dropShadow_1" result="shape"/>
+		</filter>
+		<filter id="filter_686_37553_dd" x="-10.095703" y="7.911133" width="63.402344" height="78.474609" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+			<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+			<feGaussianBlur stdDeviation="6.66667" result="effect_layerBlur_1"/>
+		</filter>
+	</defs>
+	<path id="Vector 161" d="M746.84 30.84L735.01 10.4L799.03 10.4L799.03 30.84L746.84 30.84Z" fill="#070E2E" fill-opacity="1.000000" fill-rule="nonzero"/>
+	<path id="Vector 161" d="M746.84 30.84L799.03 30.84L799.03 10.4L735.01 10.4L746.84 30.84Z" stroke="#3197F6" stroke-opacity="1.000000" stroke-width="1.000000"/>
+	<g opacity="0.400000">
+		<mask id="mask686_37536" mask-type="alpha" maskUnits="userSpaceOnUse" x="734.914062" y="10.381836" width="63.683594" height="20.438477">
+			<path id="Vector 162" d="M746.61 30.82L734.91 10.38L798.59 10.38L798.59 30.82L746.61 30.82Z" fill="#3197F6" fill-opacity="1.000000" fill-rule="nonzero"/>
+			<path id="Vector 162" d="M746.61 30.82L798.59 30.82L798.59 10.38L734.91 10.38L746.61 30.82Z" stroke="#B3901E" stroke-opacity="0.600000" stroke-width="1.000000"/>
+		</mask>
+		<g mask="url(#mask686_37536)">
+			<g opacity="0.100000">
+				<path id="Rectangle 15" d="M722.61 2.29L732.93 2.29L709.1 30.34L698.78 30.34L722.61 2.29Z" fill="#1790FF" fill-opacity="1.000000" fill-rule="nonzero"/>
+				<path id="Rectangle 16" d="M742.46 2.29L752.79 2.29L728.96 30.34L718.63 30.34L742.46 2.29Z" fill="#1790FF" fill-opacity="1.000000" fill-rule="nonzero"/>
+				<path id="Rectangle 17" d="M762.32 2.29L772.65 2.29L748.82 30.34L738.49 30.34L762.32 2.29Z" fill="#1790FF" fill-opacity="1.000000" fill-rule="nonzero"/>
+				<path id="Rectangle 18" d="M782.18 2.29L792.51 2.29L768.68 30.34L758.35 30.34L782.18 2.29Z" fill="#1790FF" fill-opacity="1.000000" fill-rule="nonzero"/>
+				<path id="Rectangle 19" d="M802.04 2.29L812.37 2.29L788.54 30.34L778.21 30.34L802.04 2.29Z" fill="#1790FF" fill-opacity="1.000000" fill-rule="nonzero"/>
+				<path id="Rectangle 20" d="M821.9 2.29L832.23 2.29L808.4 30.34L798.07 30.34L821.9 2.29Z" fill="#1790FF" fill-opacity="1.000000" fill-rule="nonzero"/>
+				<path id="Rectangle 21" d="M841.76 2.29L852.09 2.29L828.26 30.34L817.93 30.34L841.76 2.29Z" fill="#1790FF" fill-opacity="1.000000" fill-rule="nonzero"/>
+				<path id="Rectangle 22" d="M861.62 2.29L871.94 2.29L848.11 30.34L837.79 30.34L861.62 2.29Z" fill="#1790FF" fill-opacity="1.000000" fill-rule="nonzero"/>
+			</g>
+		</g>
+	</g>
+	<rect id="关闭" width="13.201522" height="13.303039" transform="translate(764.914062 14.381836)" fill="#FFFFFF" fill-opacity="0"/>
+	<path id="形状结合" d="M765.979 14.3828L764.904 15.4648L770.432 21.0342L764.904 26.6045L765.979 27.6855L771.506 22.1152L777.033 27.6855L778.105 26.6045L772.578 21.0342L778.105 15.4639L777.033 14.3828L771.506 19.9531L765.979 14.3828Z" clip-rule="evenodd" fill="#9FD5FD" fill-opacity="1.000000" fill-rule="evenodd"/>
+	<g opacity="0.700000">
+		<path id="Subtract" d="M279.27 9.38L12.91 9.38L12.91 522.5L799.14 522.5L799.14 35.88L294.42 35.88L279.27 9.38Z" fill="#1EA7F3" fill-opacity="0.050000" fill-rule="nonzero"/>
+		<path id="Subtract" d="M294.42 35.88L279.27 9.38L12.91 9.38L12.91 522.5L799.14 522.5L799.14 35.88L294.42 35.88ZM797.14 37.88L293.26 37.88L278.11 11.38L14.91 11.38L14.91 520.5L797.14 520.5L797.14 37.88Z" fill="#1A3F81" fill-opacity="0.600000" fill-rule="evenodd"/>
+	</g>
+	<g filter="url(#filter_686_37550_dd)">
+		<path id="Subtract" d="M785.8 46.49L793.42 60.56L793.42 499.86L787.25 511.74L27.51 511.74L20 498.76C20 219.24 20 299.51 20 20L278.18 20L294.39 46.49L785.8 46.49Z" fill="#070E2E" fill-opacity="1.000000" fill-rule="nonzero"/>
+		<path id="Subtract" d="M294.39 46.49L278.18 20L20 20L20 498.76L27.51 511.74L787.25 511.74L793.42 499.86L793.42 60.56L785.8 46.49L294.39 46.49ZM784.61 48.49L293.27 48.49L277.06 22L22 22L22 498.22L28.66 509.74L786.03 509.74L791.42 499.37L791.42 61.06L784.61 48.49Z" fill="#1A3F81" fill-opacity="1.000000" fill-rule="evenodd"/>
+	</g>
+	<path id="Vector 375" d="M283.78 9.62L299.99 9.62L327.68 35.65L311.19 35.65L283.78 9.62Z" fill="#14FEFE" fill-opacity="1.000000" fill-rule="evenodd"/>
+	<g opacity="0.600000">
+		<path id="Vector 376" d="M311.4 9.62L327.61 9.62L355.31 35.65L338.82 35.65L311.4 9.62Z" fill="#14FEFE" fill-opacity="1.000000" fill-rule="evenodd"/>
+	</g>
+	<g opacity="0.300000">
+		<path id="Vector 377" d="M339.02 9.62L355.23 9.62L382.93 35.65L366.44 35.65L339.02 9.62Z" fill="#14FEFE" fill-opacity="1.000000" fill-rule="evenodd"/>
+	</g>
+	<g opacity="0.100000">
+		<path id="Vector 378" d="M366.65 9.62L382.86 9.62L410.55 35.65L394.06 35.65L366.65 9.62Z" fill="#14FEFE" fill-opacity="1.000000" fill-rule="evenodd"/>
+	</g>
+	<path id="Union" d="M789.205 38.373L797.707 53.0605L797.707 76.3047L799.023 77.6064L799.023 55.335L799.025 55.3369L799.025 36.4258L799.023 36.4258L799.023 36.0986L797.707 36.0986L797.707 36.0996L775.715 36.0996L774.961 38.373L789.205 38.373Z" clip-rule="evenodd" fill="#00FFF2" fill-opacity="1.000000" fill-rule="evenodd"/>
+	<path id="Union" d="M789.207 520.229L797.707 505.544L797.707 482.299L799.023 480.997L799.023 503.27L799.025 503.268L799.025 522.179L799.023 522.179L799.023 522.505L797.707 522.505L797.707 522.503L775.715 522.503L774.961 520.229L789.207 520.229Z" clip-rule="evenodd" fill="#00FFF2" fill-opacity="1.000000" fill-rule="evenodd"/>
+	<path id="Union" d="M22.7324 520.229L14.2324 505.544L14.2324 482.299L12.916 480.997L12.916 503.27L12.9141 503.268L12.9141 522.179L12.916 522.179L12.916 522.505L14.2324 522.505L14.2324 522.503L36.2227 522.503L36.9766 520.229L22.7324 520.229Z" clip-rule="evenodd" fill="#00FFF2" fill-opacity="1.000000" fill-rule="evenodd"/>
+	<path id="Rectangle 1428" d="M29.15 29.76L35.15 33.16L35.15 56.37L29.15 59.76L29.15 29.76Z" fill="#14FEFE" fill-opacity="1.000000" fill-rule="nonzero"/>
+	<g opacity="0.200000">
+		<path id="Union" d="M265.564 39.5342L262.906 39.5342L269.277 50.2607L271.137 50.2607L281.711 67.5488L29.1621 67.5488L29.1621 68.5488L283.494 68.5488L265.748 39.5342L265.613 39.6172L265.564 39.5342Z" clip-rule="evenodd" fill="#3197F6" fill-opacity="1.000000" fill-rule="evenodd"/>
+	</g>
+</svg>

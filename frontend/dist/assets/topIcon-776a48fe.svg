@@ -1,0 +1,168 @@
+<svg width="64.490234" height="61.467773" viewBox="0 0 64.4902 61.4678" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<filter id="filter_650_35906_dd" x="0.808594" y="22.685547" width="63.066406" height="23.721680" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+			<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+			<feGaussianBlur stdDeviation="0.434757" result="effect_layerBlur_1"/>
+		</filter>
+		<filter id="filter_650_35912_dd" x="0.107422" y="16.507812" width="63.992188" height="37.122070" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+			<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+			<feGaussianBlur stdDeviation="4.34757" result="effect_layerBlur_1"/>
+		</filter>
+		<filter id="filter_650_35914_dd" x="9.238281" y="28.996094" width="45.730469" height="18.862305" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+			<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+			<feGaussianBlur stdDeviation="1.30427" result="effect_layerBlur_1"/>
+		</filter>
+		<linearGradient x1="64.490234" y1="47.981621" x2="64.490234" y2="25.910154" id="paint_linear_650_35905_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#4FC0FF"/>
+			<stop offset="1.000000" stop-color="#4FEEFF" stop-opacity="0.203922"/>
+		</linearGradient>
+		<linearGradient x1="62.570309" y1="45.102074" x2="62.570309" y2="23.990236" id="paint_linear_650_35906_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#4FEEFF"/>
+			<stop offset="1.000000" stop-color="#4FEEFF" stop-opacity="0.203922"/>
+		</linearGradient>
+		<linearGradient x1="2.113680" y1="23.990234" x2="2.113680" y2="45.102074" id="paint_linear_650_35906_1" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#4FEEFF" stop-opacity="0.000000"/>
+			<stop offset="0.511626" stop-color="#4FD0FF" stop-opacity="0.592157"/>
+			<stop offset="1.000000" stop-color="#4FEEFF" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="64.490234" y1="40.586216" x2="64.490234" y2="0.000000" id="paint_linear_650_35907_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#59A4FF" stop-opacity="0.278431"/>
+			<stop offset="1.000000" stop-color="#62C3D9" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="64.490234" y1="40.586216" x2="64.490234" y2="0.000000" id="paint_linear_650_35907_1" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#4FEEFF"/>
+			<stop offset="1.000000" stop-color="#4FEEFF" stop-opacity="0.203922"/>
+		</linearGradient>
+		<linearGradient x1="0.239819" y1="0.000000" x2="0.239819" y2="40.586216" id="paint_linear_650_35907_2" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#4FEEFF" stop-opacity="0.000000"/>
+			<stop offset="0.511626" stop-color="#4FEEFF" stop-opacity="0.592157"/>
+			<stop offset="1.000000" stop-color="#4FEEFF" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="65.562378" y1="54.023457" x2="62.789352" y2="35.023117" id="paint_linear_650_35909_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#2A81D6" stop-opacity="0.000000"/>
+			<stop offset="1.000000" stop-color="#1C5195"/>
+		</linearGradient>
+		<linearGradient x1="64.273460" y1="60.582031" x2="64.273460" y2="37.111328" id="paint_linear_650_35909_1" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#4FEEFF"/>
+			<stop offset="1.000000" stop-color="#4FEEFF" stop-opacity="0.203922"/>
+		</linearGradient>
+		<linearGradient x1="11.715837" y1="57.015091" x2="14.300960" y2="38.849270" id="paint_linear_650_35910_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#2A81D6" stop-opacity="0.000000"/>
+			<stop offset="1.000000" stop-color="#1C5195"/>
+		</linearGradient>
+		<linearGradient x1="16.074217" y1="60.334961" x2="16.074217" y2="36.945312" id="paint_linear_650_35910_1" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#4FEEFF"/>
+			<stop offset="1.000000" stop-color="#4FEEFF" stop-opacity="0.203922"/>
+		</linearGradient>
+		<linearGradient x1="49.183594" y1="61.467773" x2="49.183594" y2="47.858398" id="paint_linear_650_35911_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#2A81D6" stop-opacity="0.000000"/>
+			<stop offset="1.000000" stop-color="#1C5195"/>
+		</linearGradient>
+		<linearGradient x1="49.183594" y1="61.467773" x2="49.183594" y2="47.858398" id="paint_linear_650_35911_1" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#4FEEFF"/>
+			<stop offset="1.000000" stop-color="#4FEEFF" stop-opacity="0.203922"/>
+		</linearGradient>
+		<linearGradient x1="51.056641" y1="40.586514" x2="51.056641" y2="29.550781" id="paint_linear_650_35912_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#4FEEFF"/>
+			<stop offset="1.000000" stop-color="#4FEEFF" stop-opacity="0.203922"/>
+		</linearGradient>
+		<linearGradient x1="13.151292" y1="29.550781" x2="13.151292" y2="40.586514" id="paint_linear_650_35912_1" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#4FEEFF" stop-opacity="0.000000"/>
+			<stop offset="0.511626" stop-color="#4FEEFF" stop-opacity="0.592157"/>
+			<stop offset="1.000000" stop-color="#4FEEFF" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="51.056641" y1="43.944912" x2="51.056641" y2="32.909180" id="paint_linear_650_35914_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#00C9FF"/>
+			<stop offset="1.000000" stop-color="#2588E0"/>
+		</linearGradient>
+		<linearGradient x1="51.056641" y1="43.944912" x2="51.056641" y2="32.909180" id="paint_linear_650_35914_1" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#4FEEFF"/>
+			<stop offset="1.000000" stop-color="#4FEEFF" stop-opacity="0.203922"/>
+		</linearGradient>
+		<linearGradient x1="13.151292" y1="32.909180" x2="13.151292" y2="43.944912" id="paint_linear_650_35914_2" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#4FEEFF" stop-opacity="0.000000"/>
+			<stop offset="0.511626" stop-color="#4FEEFF" stop-opacity="0.592157"/>
+			<stop offset="1.000000" stop-color="#4FEEFF" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="0.000320" y1="37.111328" x2="0.000320" y2="48.579102" id="paint_linear_650_35916_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#60B6FF"/>
+			<stop offset="1.000000" stop-color="#FFFFFF" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="15.834312" y1="48.087891" x2="15.834312" y2="58.000000" id="paint_linear_650_35917_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#60B6FF"/>
+			<stop offset="1.000000" stop-color="#FFFFFF" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="48.461266" y1="47.127930" x2="48.461266" y2="57.040039" id="paint_linear_650_35918_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#60B6FF"/>
+			<stop offset="1.000000" stop-color="#FFFFFF" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="63.814774" y1="36.666016" x2="63.814774" y2="48.578125" id="paint_linear_650_35919_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#60B6FF"/>
+			<stop offset="1.000000" stop-color="#FFFFFF" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="20.618008" y1="3.539113" x2="20.618008" y2="26.990595" id="paint_linear_650_35921_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#00FFED"/>
+			<stop offset="1.000000" stop-color="#00B2FF"/>
+		</linearGradient>
+	</defs>
+	<path id="多边形备份" d="M48.41 47.98L16.26 47.98L0.19 36.94L17.22 25.91L47.45 25.91L64.49 36.94L48.41 47.98Z" fill="#D8D8D8" fill-opacity="0" fill-rule="evenodd"/>
+	<path id="多边形备份" d="M16.49 47.26L1.49 36.96L17.44 26.62L47.24 26.62L63.19 36.96L48.19 47.26L16.49 47.26ZM16.26 47.98L0.83 37.38L0.19 36.94L0.84 36.52L17.22 25.91L47.45 25.91L63.83 36.52L64.49 36.94L63.84 37.38L48.41 47.98L16.26 47.98Z" fill="url(#paint_linear_650_35905_0)" fill-opacity="1.000000" fill-rule="evenodd"/>
+	<g filter="url(#filter_650_35906_dd)">
+		<path id="多边形备份 3" d="M47.45 45.1L17.22 45.1L2.11 34.54L18.13 23.99L46.55 23.99L62.57 34.54L47.45 45.1Z" fill="#59D2FF" fill-opacity="0.278431" fill-rule="evenodd"/>
+		<path id="多边形备份 3" d="M17.37 44.62L2.96 34.55L18.27 24.46L46.41 24.46L61.71 34.55L47.3 44.62L17.37 44.62ZM17.22 45.1L2.53 34.84L2.11 34.54L2.54 34.26L18.13 23.99L46.55 23.99L62.13 34.26L62.57 34.54L62.14 34.84L47.45 45.1L17.22 45.1Z" fill="url(#paint_linear_650_35906_0)" fill-opacity="0" fill-rule="evenodd"/>
+		<path id="多边形备份 3" d="M17.37 44.62L2.96 34.55L18.27 24.46L46.41 24.46L61.71 34.55L47.3 44.62L17.37 44.62ZM17.22 45.1L2.53 34.84L2.11 34.54L2.54 34.26L18.13 23.99L46.55 23.99L62.13 34.26L62.57 34.54L62.14 34.84L47.45 45.1L17.22 45.1Z" fill="url(#paint_linear_650_35906_1)" fill-opacity="1.000000" fill-rule="evenodd"/>
+	</g>
+	<path id="多边形备份 4" d="M41.58 40.58L22.62 40.58L13.15 36.46L0.24 0L64.49 0L51.05 35.14L41.58 40.58Z" fill="url(#paint_linear_650_35907_0)" fill-opacity="1.000000" fill-rule="evenodd"/>
+	<path id="多边形备份 4" d="M22.62 40.58L13.15 36.46L0.24 0L64.49 0L51.05 35.14L41.58 40.58L22.62 40.58Z" stroke="url(#paint_linear_650_35907_1)" stroke-opacity="0" stroke-width="0.000000"/>
+	<path id="多边形备份 4" d="M22.62 40.58L13.15 36.46L0.24 0L64.49 0L51.05 35.14L41.58 40.58L22.62 40.58Z" stroke="url(#paint_linear_650_35907_2)" stroke-opacity="0" stroke-width="0.000000"/>
+	<g opacity="0.500000" style="mix-blend-mode:normal">
+		<path id="多边形备份 10" d="M48.7 47.85L48.68 60.58L63.78 53.31L64.27 37.11L48.7 47.85Z" fill="url(#paint_linear_650_35909_0)" fill-opacity="1.000000" fill-rule="evenodd"/>
+		<path id="多边形备份 10" d="M48.68 60.58L63.78 53.31L64.27 37.11L48.7 47.85L48.68 60.58Z" stroke="url(#paint_linear_650_35909_1)" stroke-opacity="0" stroke-width="0.000000"/>
+	</g>
+	<g opacity="0.500000" style="mix-blend-mode:normal">
+		<path id="多边形备份 11" d="M0.24 36.94L0.19 52.86L16.07 60.33L16.07 47.7L0.24 36.94Z" fill="url(#paint_linear_650_35910_0)" fill-opacity="1.000000" fill-rule="evenodd"/>
+		<path id="多边形备份 11" d="M0.19 52.86L16.07 60.33L16.07 47.7L0.24 36.94L0.19 52.86Z" stroke="url(#paint_linear_650_35910_1)" stroke-opacity="0" stroke-width="0.000000"/>
+	</g>
+	<g opacity="0.500000" style="mix-blend-mode:normal">
+		<path id="多边形备份 12" d="M49.18 47.85L16.07 47.85L16.07 61.46L49.18 61.46L49.18 47.85Z" fill="url(#paint_linear_650_35911_0)" fill-opacity="1.000000" fill-rule="evenodd"/>
+		<path id="多边形备份 12" d="M16.07 47.85L16.07 61.46L49.18 61.46L49.18 47.85L16.07 47.85Z" stroke="url(#paint_linear_650_35911_1)" stroke-opacity="0" stroke-width="0.000000"/>
+	</g>
+	<g filter="url(#filter_650_35912_dd)">
+		<path id="蒙版" d="M41.58 40.58L22.62 40.58L13.15 36.46L23.19 29.55L41.01 29.55L51.05 35.06L41.58 40.58Z" fill="#0099FF" fill-opacity="1.000000" fill-rule="evenodd"/>
+		<path id="蒙版" d="M22.62 40.58L13.15 36.46L23.19 29.55L41.01 29.55L51.05 35.06L41.58 40.58L22.62 40.58Z" stroke="url(#paint_linear_650_35912_0)" stroke-opacity="0" stroke-width="0.000000"/>
+		<path id="蒙版" d="M22.62 40.58L13.15 36.46L23.19 29.55L41.01 29.55L51.05 35.06L41.58 40.58L22.62 40.58Z" stroke="url(#paint_linear_650_35912_1)" stroke-opacity="0" stroke-width="0.000000"/>
+	</g>
+	<mask id="mask650_35913" mask-type="alpha" maskUnits="userSpaceOnUse" x="13.150391" y="29.550781" width="37.906250" height="11.036133">
+		<path id="蒙版" d="M41.58 40.58L22.62 40.58L13.15 36.46L23.19 29.55L41.01 29.55L51.05 35.06L41.58 40.58Z" fill="#C4C4C4" fill-opacity="1.000000" fill-rule="evenodd"/>
+	</mask>
+	<g mask="url(#mask650_35913)">
+		<g filter="url(#filter_650_35914_dd)">
+			<path id="多边形备份 13" d="M41.58 43.94L22.62 43.94L13.15 38.42L23.19 32.9L41.01 32.9L51.05 38.42L41.58 43.94Z" fill="url(#paint_linear_650_35914_0)" fill-opacity="1.000000" fill-rule="evenodd"/>
+			<path id="多边形备份 13" d="M22.62 43.94L13.15 38.42L23.19 32.9L41.01 32.9L51.05 38.42L41.58 43.94L22.62 43.94Z" stroke="url(#paint_linear_650_35914_1)" stroke-opacity="0" stroke-width="0.000000"/>
+			<path id="多边形备份 13" d="M22.62 43.94L13.15 38.42L23.19 32.9L41.01 32.9L51.05 38.42L41.58 43.94L22.62 43.94Z" stroke="url(#paint_linear_650_35914_2)" stroke-opacity="0" stroke-width="0.000000"/>
+		</g>
+	</g>
+	<g opacity="0.390231" style="mix-blend-mode:normal">
+		<path id="路径 6备份 4" d="" fill="#D8D8D8" fill-opacity="0" fill-rule="nonzero"/>
+		<path id="路径 6备份 4" d="M0.24 37.11L0.24 48.57" stroke="url(#paint_linear_650_35916_0)" stroke-opacity="1.000000" stroke-width="0.479814"/>
+	</g>
+	<g opacity="0.390231" style="mix-blend-mode:normal">
+		<path id="路径 6备份 5" d="" fill="#D8D8D8" fill-opacity="0" fill-rule="nonzero"/>
+		<path id="路径 6备份 5" d="M16.07 48.08L16.07 58" stroke="url(#paint_linear_650_35917_0)" stroke-opacity="1.000000" stroke-width="0.479814"/>
+	</g>
+	<g opacity="0.390231" style="mix-blend-mode:normal">
+		<path id="路径 6备份 6" d="" fill="#D8D8D8" fill-opacity="0" fill-rule="nonzero"/>
+		<path id="路径 6备份 6" d="M48.7 47.12L48.7 57.04" stroke="url(#paint_linear_650_35918_0)" stroke-opacity="1.000000" stroke-width="0.479814"/>
+	</g>
+	<g opacity="0.390231" style="mix-blend-mode:normal">
+		<path id="路径 6备份 7" d="" fill="#D8D8D8" fill-opacity="0" fill-rule="nonzero"/>
+		<path id="路径 6备份 7" d="M64.05 36.66L64.05 48.57" stroke="url(#paint_linear_650_35919_0)" stroke-opacity="1.000000" stroke-width="0.479814"/>
+	</g>
+	<path id="Vector" d="M45.53 8.15L32.49 13.58L19.41 8.15L32.46 3L45.53 8.15ZM18.34 10.41L31.35 15.96L31.35 31C30.32 30.53 29.25 30.04 28.13 29.53C27.17 29.1 26.09 28.63 24.89 28.1C23.69 27.57 22.48 27.04 21.26 26.51C20.83 26.31 20.43 26.04 20.07 25.7C19.71 25.37 19.4 25 19.15 24.61C18.89 24.21 18.69 23.79 18.55 23.34C18.41 22.89 18.34 22.46 18.34 22.03L18.34 10.41L18.34 10.41ZM46.34 10.41L46.34 21.97C46.34 22.5 46.24 23.01 46.04 23.51C45.84 24.01 45.59 24.47 45.28 24.91C44.97 25.35 44.63 25.73 44.25 26.07C43.87 26.41 43.5 26.66 43.15 26.85C42.09 27.29 40.99 27.76 39.83 28.25C38.68 28.74 37.61 29.19 36.64 29.59C35.5 30.08 34.39 30.55 33.29 31L33.29 15.96L46.34 10.41Z" fill="url(#paint_linear_650_35921_0)" fill-opacity="1.000000" fill-rule="nonzero"/>
+</svg>

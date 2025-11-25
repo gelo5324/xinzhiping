@@ -1,0 +1,44 @@
+<svg width="400" height="50" viewBox="0 0 400 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_1036_22314" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="50">
+<rect width="400" height="50" fill="url(#paint0_linear_1036_22314)"/>
+</mask>
+<g mask="url(#mask0_1036_22314)">
+<g filter="url(#filter0_d_1036_22314)">
+<path d="M2 3L8.58779 25.1308C10.9859 33.187 18.3925 38.71 26.7981 38.71H410.21V20.36L412.21 17.62H397.05H204.162C200.283 17.62 196.577 16.01 193.929 13.1742L189.47 8.39846C186.255 4.95495 181.755 3 177.044 3H2Z" fill="url(#paint1_linear_1036_22314)"/>
+<path d="M409.806 20.0652L409.71 20.1969V20.36V38.21H26.7981C18.6137 38.21 11.402 32.8323 9.06701 24.9881L2.67052 3.5H177.044C181.617 3.5 185.984 5.39746 189.105 8.73968L193.564 13.5154C196.306 16.4525 200.144 18.12 204.162 18.12H397.05H411.226L409.806 20.0652Z" stroke="url(#paint2_linear_1036_22314)"/>
+</g>
+</g>
+<path opacity="0.5" d="M31 20.5L27.1531 26H25L28.8469 20.5L25 15H27.1531L31 20.5Z" fill="#3D91F3"/>
+<path d="M36 20.5L32.1531 26H30L33.8469 20.5L30 15H32.1531L36 20.5Z" fill="#3D91F3"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M298 8L302 15L301 15L297 8L298 8ZM294.5 8L298.5 15L297.5 15L293.5 8L294.5 8ZM295 15L291 8L290 8L294 15L295 15ZM287.5 8L291.5 15L290.5 15L286.5 8L287.5 8ZM288 15L284 8L283 8L287 15L288 15ZM280.5 8L284.5 15L283.5 15L279.5 8L280.5 8ZM281 15L277 8L276 8L280 15L281 15ZM273.5 8L277.5 15L276.5 15L272.5 8L273.5 8ZM274 15L270 8L269 8L273 15L274 15ZM266.5 8L270.5 15L269.5 15L265.5 8L266.5 8ZM267 15L263 8L262 8L266 15L267 15ZM259.5 8L263.5 15L262.5 15L258.5 8L259.5 8ZM260 15L256 8L255 8L259 15L260 15ZM252.5 8L256.5 15L255.5 15L251.5 8L252.5 8ZM253 15L249 8L248 8L252 15L253 15ZM245.5 8L249.5 15L248.5 15L244.5 8L245.5 8ZM246 15L242 8L241 8L245 15L246 15ZM238.5 8L242.5 15L241.5 15L237.5 8L238.5 8ZM239 15L235 8L234 8L238 15L239 15ZM231.5 8L235.5 15L234.5 15L230.5 8L231.5 8ZM232 15L228 8L227 8L231 15L232 15ZM224.5 8L228.5 15L227.5 15L223.5 8L224.5 8ZM225 15L221 8L220 8L224 15L225 15ZM217.5 8L221.5 15L220.5 15L216.5 8L217.5 8ZM218 15L214 8L213 8L217 15L218 15ZM210.5 8L214.5 15L213.5 15L209.5 8L210.5 8ZM211 15L207 8L206 8L210 15L211 15ZM203.5 8L207.5 15L206.5 15L202.5 8L203.5 8ZM204 15L200 8L199 8L203 15L204 15Z" fill="url(#paint3_linear_1036_22314)"/>
+<defs>
+<filter id="filter0_d_1036_22314" x="-4" y="-1" width="422.21" height="47.71" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="3"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.45 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1036_22314"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1036_22314" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_1036_22314" x1="227.5" y1="5.00001" x2="497.522" y2="46.6095" gradientUnits="userSpaceOnUse">
+<stop/>
+<stop offset="0.661458" stop-color="#D9D9D9" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1036_22314" x1="315.236" y1="11.6906" x2="315.236" y2="48.0894" gradientUnits="userSpaceOnUse">
+<stop stop-color="#012658"/>
+<stop offset="1" stop-color="#2985B6"/>
+<stop offset="1" stop-color="#0A3B91"/>
+</linearGradient>
+<linearGradient id="paint2_linear_1036_22314" x1="138" y1="-33.5" x2="195.5" y2="75.9999" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4AACF9"/>
+<stop offset="0.400039" stop-color="#4AACF9" stop-opacity="0"/>
+<stop offset="0.677917" stop-color="#4AACF9" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint3_linear_1036_22314" x1="-87" y1="8.07849" x2="321.5" y2="8.07991" gradientUnits="userSpaceOnUse">
+<stop offset="0.699101" stop-color="#3D91F3"/>
+<stop offset="1" stop-color="#3D91F3" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

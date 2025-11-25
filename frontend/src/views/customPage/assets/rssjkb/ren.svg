@@ -1,0 +1,35 @@
+<svg width="77.000000" height="77.000000" viewBox="0 0 77 77" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<radialGradient gradientTransform="translate(38.5 38.5) rotate(180) scale(31 31)" cx="0.000000" cy="0.000000" r="1.000000" id="paint_radial_1158_43969_0" gradientUnits="userSpaceOnUse">
+			<stop offset="0.396947" stop-color="#011431" stop-opacity="0.000000"/>
+			<stop offset="1.000000" stop-color="#297FFA" stop-opacity="0.596078"/>
+		</radialGradient>
+		<linearGradient x1="19.500000" y1="0.500000" x2="19.500000" y2="38.500000" id="paint_linear_1158_43974_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#FFFFFF"/>
+			<stop offset="1.000000" stop-color="#FFFFFF" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="76.500000" y1="57.500000" x2="38.500000" y2="57.500000" id="paint_linear_1158_43975_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#FFFFFF" stop-opacity="0.000000"/>
+			<stop offset="1.000000" stop-color="#FFFFFF"/>
+		</linearGradient>
+		<linearGradient x1="12.000009" y1="25.499996" x2="63.500000" y2="55.999996" id="paint_linear_1158_43970_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#FFFFFF"/>
+			<stop offset="0.150880" stop-color="#34C7F0" stop-opacity="0.345098"/>
+			<stop offset="0.809399" stop-color="#34C7F0" stop-opacity="0.129412"/>
+			<stop offset="1.000000" stop-color="#FFFFFF"/>
+		</linearGradient>
+		<linearGradient x1="38.666668" y1="53.500000" x2="38.666668" y2="27.500000" id="paint_linear_1158_43973_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#82B2F8"/>
+			<stop offset="0.992366" stop-color="#FFFFFF"/>
+		</linearGradient>
+	</defs>
+	<circle id="椭圆 69" cx="38.500000" cy="38.500000" r="31.000000" fill="url(#paint_radial_1158_43969_0)" fill-opacity="1.000000"/>
+	<circle id="椭圆 69" cx="38.500000" cy="38.500000" r="37.500000" stroke="#FFFFFF" stroke-opacity="0.060000" stroke-width="1.000000"/>
+	<path id="椭圆 69" d="M0 38.5C0 27.86 3.75 18.79 11.27 11.27C18.79 3.75 27.86 0 38.5 0L38.5 1C28.14 1 19.3 4.66 11.98 11.98C4.66 19.3 1 28.14 1 38.5L0 38.5Z" fill="url(#paint_linear_1158_43974_0)" fill-opacity="0.500000" fill-rule="evenodd"/>
+	<path id="椭圆 69" d="M38.5 77C49.13 77 58.2 73.24 65.72 65.72C73.24 58.2 77 49.13 77 38.5L76 38.5C76 48.85 72.33 57.69 65.01 65.01C57.69 72.33 48.85 76 38.5 76L38.5 77Z" fill="url(#paint_linear_1158_43975_0)" fill-opacity="0.500000" fill-rule="evenodd"/>
+	<circle id="椭圆 69" cx="38.500000" cy="38.500000" r="30.500000" stroke="url(#paint_linear_1158_43970_0)" stroke-opacity="1.000000" stroke-width="1.000000"/>
+	<path id="path" d="M32.66 39.08C32.33 38.41 32.09 37.73 31.93 37.01C31.76 36.3 31.68 35.58 31.68 34.84C31.68 32.56 32.49 30.47 33.82 28.8C33.57 28.76 33.32 28.74 33.07 28.74L33.02 28.73C32.82 28.73 32.63 28.74 32.44 28.76C32.25 28.78 32.06 28.81 31.87 28.84C31.68 28.88 31.49 28.93 31.31 28.98C31.12 29.04 30.94 29.1 30.76 29.17C30.58 29.25 30.41 29.33 30.24 29.41C30.07 29.5 29.9 29.6 29.74 29.71C29.58 29.81 29.43 29.92 29.28 30.04C29.13 30.16 28.99 30.29 28.85 30.42C28.71 30.56 28.58 30.7 28.46 30.84C28.34 30.99 28.22 31.14 28.12 31.3C28.01 31.46 27.91 31.62 27.82 31.79C27.73 31.95 27.65 32.12 27.57 32.3C27.5 32.47 27.43 32.65 27.38 32.83C27.32 33.01 27.27 33.2 27.24 33.38C27.2 33.57 27.17 33.75 27.15 33.94C27.13 34.13 27.12 34.32 27.12 34.51C27.12 36.1 27.78 37.54 28.84 38.58C25.68 39.72 23.5 42.11 23.5 44.88C23.5 45.96 24.91 47.2 27.07 48.06L27.07 48.04C27.07 44.5 29.18 41.2 32.66 39.08ZM47.02 40.03C47.37 39.69 47.68 39.32 47.95 38.92C48.23 38.52 48.46 38.09 48.65 37.65C48.83 37.2 48.98 36.75 49.07 36.27C49.16 35.8 49.21 35.33 49.21 34.84C49.21 30.81 45.89 27.53 41.78 27.5C41.75 27.5 41.74 27.5 41.71 27.5C37.57 27.5 34.21 30.78 34.21 34.84C34.21 36.87 35.05 38.7 36.4 40.03C32.37 41.48 29.59 44.52 29.59 48.05C29.59 50.48 35.15 53.5 41.71 53.5C48.42 53.49 53.83 50.54 53.83 48.04C53.83 44.52 51.05 41.48 47.02 40.03Z" fill="url(#paint_linear_1158_43973_0)" fill-opacity="1.000000" fill-rule="nonzero"/>
+</svg>

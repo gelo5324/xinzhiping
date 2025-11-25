@@ -1,0 +1,1447 @@
+{
+    "id": "7294646078803021824",
+    "title": "无风险资产-不可售-细分",
+    "sceneId": "1086378556793163776",
+    "tableId": "1086363779735883776",
+    "type": "table-info",
+    "render": "antv",
+    "resultCount": 1000,
+    "resultMode": "custom",
+    "extStack": [],
+    "extBubble": [],
+    "extLabel": [],
+    "extTooltip": [],
+    "customAttr": {
+        "basicStyle": {
+            "alpha": 100,
+            "tableBorderColor": "#E6E7E4",
+            "tableScrollBarColor": "#00000024",
+            "tableColumnMode": "adapt",
+            "tableColumnWidth": 100,
+            "tableFieldWidth": [],
+            "tablePageMode": "pull",
+            "tablePageStyle": "simple",
+            "tablePageSize": 20,
+            "gaugeStyle": "default",
+            "colorScheme": "default",
+            "colors": [
+                "#1E90FF",
+                "#90EE90",
+                "#00CED1",
+                "#E2BD84",
+                "#7A90E0",
+                "#3BA272",
+                "#2BE7FF",
+                "#0A8ADA",
+                "#FFD700"
+            ],
+            "mapVendor": "amap",
+            "gradient": false,
+            "lineWidth": 2,
+            "lineSymbol": "circle",
+            "lineSymbolSize": 4,
+            "lineSmooth": true,
+            "barDefault": true,
+            "radiusColumnBar": "rightAngle",
+            "columnBarRightAngleRadius": 20,
+            "barWidth": 40,
+            "barGap": 0.4,
+            "lineType": "solid",
+            "scatterSymbol": "circle",
+            "scatterSymbolSize": 8,
+            "radarShape": "polygon",
+            "mapStyle": "normal",
+            "heatMapType": "heatmap",
+            "heatMapIntensity": 2,
+            "heatMapRadius": 20,
+            "areaBorderColor": "#303133",
+            "areaBaseColor": "#FFFFFF",
+            "mapSymbolOpacity": 0.7,
+            "mapSymbolStrokeWidth": 2,
+            "mapSymbol": "circle",
+            "mapSymbolSize": 6,
+            "radius": 80,
+            "innerRadius": 60,
+            "showZoom": true,
+            "zoomButtonColor": "#aaa",
+            "zoomBackground": "#fff",
+            "tableLayoutMode": "grid",
+            "calcTopN": false,
+            "topN": 5,
+            "topNLabel": "其他",
+            "gaugeAxisLine": true,
+            "gaugePercentLabel": true,
+            "showSummary": false,
+            "summaryLabel": "总计",
+            "seriesColor": [],
+            "layout": "horizontal"
+        },
+        "misc": {
+            "pieInnerRadius": 0,
+            "pieOuterRadius": 80,
+            "radarShape": "polygon",
+            "radarSize": 80,
+            "gaugeMinType": "fix",
+            "gaugeMinField": {
+                "id": "",
+                "summary": ""
+            },
+            "gaugeMin": 0,
+            "gaugeMaxType": "fix",
+            "gaugeMaxField": {
+                "id": "",
+                "summary": ""
+            },
+            "gaugeMax": 1,
+            "gaugeStartAngle": 225,
+            "gaugeEndAngle": -45,
+            "nameFontSize": 18,
+            "valueFontSize": 18,
+            "nameValueSpace": 10,
+            "valueFontColor": "#5470c6",
+            "valueFontFamily": "Microsoft YaHei",
+            "valueFontIsBolder": false,
+            "valueFontIsItalic": false,
+            "valueLetterSpace": 0,
+            "valueFontShadow": false,
+            "showName": true,
+            "nameFontColor": "#000000",
+            "nameFontFamily": "Microsoft YaHei",
+            "nameFontIsBolder": false,
+            "nameFontIsItalic": false,
+            "nameLetterSpace": "0",
+            "nameFontShadow": false,
+            "treemapWidth": 80,
+            "treemapHeight": 80,
+            "liquidMax": 1,
+            "liquidMaxType": "fix",
+            "liquidMaxField": {
+                "id": "",
+                "summary": ""
+            },
+            "liquidSize": 80,
+            "liquidShape": "circle",
+            "hPosition": "center",
+            "vPosition": "center",
+            "mapPitch": 0,
+            "wordSizeRange": [
+                8,
+                32
+            ],
+            "wordSpacing": 6,
+            "mapAutoLegend": true,
+            "mapLegendMax": 0,
+            "mapLegendMin": 0,
+            "mapLegendNumber": 9,
+            "flowMapConfig": {
+                "lineConfig": {
+                    "mapLineAnimate": true,
+                    "mapLineType": "arc",
+                    "mapLineWidth": 1,
+                    "mapLineAnimateDuration": 3,
+                    "mapLineGradient": false,
+                    "mapLineSourceColor": "#146C94",
+                    "mapLineTargetColor": "#576CBC",
+                    "alpha": 100
+                },
+                "pointConfig": {
+                    "text": {
+                        "color": "#146C94",
+                        "fontSize": 10
+                    },
+                    "point": {
+                        "color": "#146C94",
+                        "size": 4,
+                        "animate": false,
+                        "speed": 0.01
+                    }
+                }
+            }
+        },
+        "label": {
+            "show": false,
+            "childrenShow": true,
+            "position": "top",
+            "color": "#000000",
+            "fontSize": 12,
+            "formatter": "",
+            "labelLine": {
+                "show": true
+            },
+            "labelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "reserveDecimalCount": 2,
+            "labelShadow": false,
+            "labelBgColor": "",
+            "labelShadowColor": "",
+            "quotaLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "showDimension": true,
+            "showQuota": false,
+            "showProportion": true,
+            "seriesLabelFormatter": []
+        },
+        "tooltip": {
+            "show": true,
+            "trigger": "item",
+            "confine": true,
+            "fontSize": 12,
+            "color": "#000000",
+            "tooltipFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "backgroundColor": "#FFFFFF",
+            "seriesTooltipFormatter": []
+        },
+        "tableTotal": {
+            "row": {
+                "showGrandTotals": true,
+                "showSubTotals": true,
+                "reverseLayout": false,
+                "reverseSubLayout": false,
+                "label": "总计",
+                "subLabel": "小计",
+                "subTotalsDimensions": [],
+                "calcTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "calcSubTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "totalSort": "none",
+                "totalSortField": ""
+            },
+            "col": {
+                "showGrandTotals": true,
+                "showSubTotals": true,
+                "reverseLayout": false,
+                "reverseSubLayout": false,
+                "label": "总计",
+                "subLabel": "小计",
+                "subTotalsDimensions": [],
+                "calcTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "calcSubTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "totalSort": "none",
+                "totalSortField": ""
+            }
+        },
+        "tableHeader": {
+            "indexLabel": "序号",
+            "showIndex": false,
+            "tableHeaderAlign": "left",
+            "tableHeaderBgColor": "#1E90FF",
+            "tableHeaderFontColor": "#000000",
+            "tableTitleFontSize": 12,
+            "tableTitleHeight": 36,
+            "tableHeaderSort": false,
+            "showColTooltip": false,
+            "showRowTooltip": false,
+            "showTableHeader": true,
+            "showHorizonBorder": true,
+            "showVerticalBorder": true,
+            "isItalic": false,
+            "isBolder": true
+        },
+        "tableCell": {
+            "tableFontColor": "#000000",
+            "tableItemAlign": "right",
+            "tableItemBgColor": "#FFFFFF",
+            "tableItemFontSize": 12,
+            "tableItemHeight": 36,
+            "enableTableCrossBG": false,
+            "tableItemSubBgColor": "#EEEEEE",
+            "showTooltip": false,
+            "showHorizonBorder": true,
+            "showVerticalBorder": true,
+            "isItalic": false,
+            "isBolder": false
+        },
+        "indicator": {
+            "show": true,
+            "fontSize": 20,
+            "color": "#5470C6ff",
+            "hPosition": "center",
+            "vPosition": "center",
+            "isItalic": false,
+            "isBolder": true,
+            "fontFamily": "Microsoft YaHei",
+            "letterSpace": 0,
+            "fontShadow": false,
+            "backgroundColor": "",
+            "suffixEnable": true,
+            "suffix": "",
+            "suffixFontSize": 14,
+            "suffixColor": "#5470C6ff",
+            "suffixIsItalic": false,
+            "suffixIsBolder": true,
+            "suffixFontFamily": "Microsoft YaHei",
+            "suffixLetterSpace": 0,
+            "suffixFontShadow": false
+        },
+        "indicatorName": {
+            "show": true,
+            "fontSize": 18,
+            "color": "#000000",
+            "isItalic": false,
+            "isBolder": true,
+            "fontFamily": "Microsoft YaHei",
+            "letterSpace": 0,
+            "fontShadow": false,
+            "nameValueSpacing": 0
+        },
+        "map": {
+            "id": "",
+            "level": "world"
+        }
+    },
+    "customStyle": {
+        "text": {
+            "show": true,
+            "fontSize": 16,
+            "hPosition": "left",
+            "vPosition": "top",
+            "isItalic": false,
+            "isBolder": true,
+            "remarkShow": false,
+            "remark": "",
+            "fontFamily": "Microsoft YaHei",
+            "letterSpace": "0",
+            "fontShadow": false,
+            "color": "#000000",
+            "remarkBackgroundColor": "#ffffff"
+        },
+        "legend": {
+            "show": true,
+            "hPosition": "center",
+            "vPosition": "bottom",
+            "orient": "horizontal",
+            "icon": "circle",
+            "color": "#000000",
+            "fontSize": 12
+        },
+        "xAxis": {
+            "show": true,
+            "position": "bottom",
+            "name": "",
+            "color": "#000000",
+            "fontSize": 12,
+            "axisLabel": {
+                "show": true,
+                "color": "#000000",
+                "fontSize": 12,
+                "rotate": 0,
+                "formatter": "{value}"
+            },
+            "axisLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#cccccc",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "splitLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "axisValue": {
+                "auto": true,
+                "min": 10,
+                "max": 100,
+                "split": 10,
+                "splitCount": 10
+            },
+            "axisLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            }
+        },
+        "yAxis": {
+            "show": true,
+            "position": "left",
+            "name": "",
+            "color": "#000000",
+            "fontSize": 12,
+            "axisLabel": {
+                "show": true,
+                "color": "#000000",
+                "fontSize": 12,
+                "rotate": 0,
+                "formatter": "{value}"
+            },
+            "axisLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#cccccc",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "axisValue": {
+                "auto": true,
+                "min": 10,
+                "max": 100,
+                "split": 10,
+                "splitCount": 10
+            },
+            "axisLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            }
+        },
+        "yAxisExt": {
+            "show": true,
+            "position": "right",
+            "name": "",
+            "color": "#000000",
+            "fontSize": 12,
+            "axisLabel": {
+                "show": true,
+                "color": "#000000",
+                "fontSize": 12,
+                "rotate": 0,
+                "formatter": "{value}"
+            },
+            "axisLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#cccccc",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "splitLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "axisValue": {
+                "auto": true,
+                "min": 10,
+                "max": 100,
+                "split": 10,
+                "splitCount": 10
+            },
+            "axisLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            }
+        },
+        "misc": {
+            "showName": false,
+            "color": "#000000",
+            "fontSize": 12,
+            "axisColor": "#999",
+            "splitNumber": 5,
+            "axisLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "type": "solid"
+                }
+            },
+            "axisTick": {
+                "show": false,
+                "length": 5,
+                "lineStyle": {
+                    "color": "#000000",
+                    "width": 1,
+                    "type": "solid"
+                }
+            },
+            "axisLabel": {
+                "show": false,
+                "rotate": 0,
+                "margin": 8,
+                "color": "#000000",
+                "fontSize": "12",
+                "formatter": "{value}"
+            },
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "type": "solid"
+                }
+            },
+            "splitArea": {
+                "show": true
+            }
+        }
+    },
+    "customFilter": {
+        "logic": null,
+        "items": null
+    },
+    "drillFields": [],
+    "senior": {
+        "functionCfg": {
+            "sliderShow": false,
+            "sliderRange": [
+                0,
+                10
+            ],
+            "sliderBg": "#FFFFFF",
+            "sliderFillBg": "#BCD6F1",
+            "sliderTextColor": "#999999",
+            "emptyDataStrategy": "breakLine",
+            "emptyDataFieldCtrl": []
+        },
+        "assistLineCfg": {
+            "enable": false,
+            "assistLine": []
+        },
+        "threshold": {
+            "enable": false,
+            "gaugeThreshold": "",
+            "liquidThreshold": "",
+            "labelThreshold": [],
+            "tableThreshold": [],
+            "textLabelThreshold": []
+        },
+        "scrollCfg": {
+            "open": false,
+            "row": 1,
+            "interval": 2000,
+            "step": 50
+        },
+        "areaMapping": {},
+        "bubbleCfg": {
+            "enable": false,
+            "speed": 1,
+            "rings": 1,
+            "type": "wave"
+        }
+    },
+    "createBy": null,
+    "createTime": null,
+    "updateTime": null,
+    "snapshot": null,
+    "stylePriority": "panel",
+    "chartType": "private",
+    "isPlugin": false,
+    "dataFrom": "calc",
+    "viewFields": [],
+    "refreshViewEnable": false,
+    "refreshUnit": "minute",
+    "refreshTime": 5,
+    "linkageActive": false,
+    "jumpActive": false,
+    "aggregate": null,
+    "flowMapStartName": null,
+    "flowMapEndName": null,
+    "privileges": null,
+    "isLeaf": null,
+    "pid": null,
+    "sql": null,
+    "drill": false,
+    "drillFilters": null,
+    "position": null,
+    "totalPage": 0,
+    "totalItems": 0,
+    "datasetMode": 0,
+    "datasourceType": null,
+    "chartExtRequest": {
+        "user": "1",
+        "filter": [
+            {
+                "componentId": "7294643567979401216",
+                "fieldId": "7294631901988392965|DE|start_time",
+                "operator": "eq",
+                "value": [
+                    "2024-01-01"
+                ],
+                "parameters": [
+                    {
+                        "variableName": "start_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2024-01-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294602658147471360|DE|start_time",
+                        "datasetTableId": "7294602658147471360",
+                        "datasetGroupId": "1086336642819690496",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/欠款统计-累计工抵"
+                    },
+                    {
+                        "variableName": "start_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2024-01-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294605485670404096|DE|start_time",
+                        "datasetTableId": "7294605485670404096",
+                        "datasetGroupId": "1086337744751431680",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/欠款统计-累计去化"
+                    },
+                    {
+                        "variableName": "start_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2024-01-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294606267962626048|DE|start_time",
+                        "datasetTableId": "7294606267962626048",
+                        "datasetGroupId": "1086339584809373696",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/欠款统计-货值损益"
+                    },
+                    {
+                        "variableName": "start_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2024-01-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294608058599084032|DE|start_time",
+                        "datasetTableId": "7294608058599084032",
+                        "datasetGroupId": "1086340220238041088",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/欠款统计-现有货值"
+                    },
+                    {
+                        "variableName": "startTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-01-27 00:00:00",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7293462403210022912|DE|startTime",
+                        "datasetTableId": "7293462403210022912",
+                        "datasetGroupId": "1085199530888138752",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/计划去化弹窗"
+                    },
+                    {
+                        "variableName": "startTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2024-01-01 00:00:00",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7293511377186983936|DE|startTime",
+                        "datasetTableId": "7293511377186983936",
+                        "datasetGroupId": "1085244173541576704",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/实际去化弹窗"
+                    },
+                    {
+                        "variableName": "start_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "",
+                        "defaultValueScope": "EDIT",
+                        "id": "7294610804869959680|DE|start_time",
+                        "datasetTableId": "7294610804869959680",
+                        "datasetGroupId": "1086351521660145664",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/有风险资产-风险资产"
+                    },
+                    {
+                        "variableName": "start_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2024-01-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294620260584394752|DE|start_time",
+                        "datasetTableId": "7294620260584394752",
+                        "datasetGroupId": "1086353389501157376",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/有风险资产-风险资产细分"
+                    },
+                    {
+                        "variableName": "start_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2024-01-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294621597632040960|DE|start_time",
+                        "datasetTableId": "7294621597632040960",
+                        "datasetGroupId": "1086354433136267264",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/有风险资产-置换补齐资产"
+                    },
+                    {
+                        "variableName": "start_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2024-01-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294622871656075268|DE|start_time",
+                        "datasetTableId": "7294622871656075268",
+                        "datasetGroupId": "1086354749516812288",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/有风险资产-置换补齐资产细分"
+                    },
+                    {
+                        "variableName": "start_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2024-01-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294624677723377664|DE|start_time",
+                        "datasetTableId": "7294624677723377664",
+                        "datasetGroupId": "1086357033764130816",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/无风险资产-可售"
+                    },
+                    {
+                        "variableName": "start_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "",
+                        "defaultValueScope": "EDIT",
+                        "id": "7294630685363408896|DE|start_time",
+                        "datasetTableId": "7294630685363408896",
+                        "datasetGroupId": "1086363577830477824",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/无风险资产-不可售"
+                    },
+                    {
+                        "variableName": "start_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2024-01-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294628012832591878|DE|start_time",
+                        "datasetTableId": "7294628012832591878",
+                        "datasetGroupId": "1086359890802380800",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/无风险资产-可售细分"
+                    },
+                    {
+                        "variableName": "start_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2024-01-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294631901988392965|DE|start_time",
+                        "datasetTableId": "7294631901988392965",
+                        "datasetGroupId": "1086363779735883776",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/无风险资产-不可售细分"
+                    }
+                ],
+                "isTree": false
+            },
+            {
+                "componentId": "7294643567979401216",
+                "fieldId": "7294631901988392965|DE|end_time",
+                "operator": "eq",
+                "value": [
+                    "2026-01-01"
+                ],
+                "parameters": [
+                    {
+                        "variableName": "end_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-01-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294602658147471360|DE|end_time",
+                        "datasetTableId": "7294602658147471360",
+                        "datasetGroupId": "1086336642819690496",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/欠款统计-累计工抵"
+                    },
+                    {
+                        "variableName": "end_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-01-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294605485670404096|DE|end_time",
+                        "datasetTableId": "7294605485670404096",
+                        "datasetGroupId": "1086337744751431680",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/欠款统计-累计去化"
+                    },
+                    {
+                        "variableName": "end_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-01-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294606267962626048|DE|end_time",
+                        "datasetTableId": "7294606267962626048",
+                        "datasetGroupId": "1086339584809373696",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/欠款统计-货值损益"
+                    },
+                    {
+                        "variableName": "end_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-01-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294608058599084032|DE|end_time",
+                        "datasetTableId": "7294608058599084032",
+                        "datasetGroupId": "1086340220238041088",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/欠款统计-现有货值"
+                    },
+                    {
+                        "variableName": "endTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-02-02 00:00:00",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7293462403210022912|DE|endTime",
+                        "datasetTableId": "7293462403210022912",
+                        "datasetGroupId": "1085199530888138752",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/计划去化弹窗"
+                    },
+                    {
+                        "variableName": "endTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-01-01 00:00:00",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7293511377186983936|DE|endTime",
+                        "datasetTableId": "7293511377186983936",
+                        "datasetGroupId": "1085244173541576704",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/实际去化弹窗"
+                    },
+                    {
+                        "variableName": "end_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "",
+                        "defaultValueScope": "EDIT",
+                        "id": "7294610804869959680|DE|end_time",
+                        "datasetTableId": "7294610804869959680",
+                        "datasetGroupId": "1086351521660145664",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/有风险资产-风险资产"
+                    },
+                    {
+                        "variableName": "end_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-01-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294620260584394752|DE|end_time",
+                        "datasetTableId": "7294620260584394752",
+                        "datasetGroupId": "1086353389501157376",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/有风险资产-风险资产细分"
+                    },
+                    {
+                        "variableName": "end_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-01-01",
+                        "defaultValueScope": "EDIT",
+                        "id": "7294621597632040960|DE|end_time",
+                        "datasetTableId": "7294621597632040960",
+                        "datasetGroupId": "1086354433136267264",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/有风险资产-置换补齐资产"
+                    },
+                    {
+                        "variableName": "end_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-01-01",
+                        "defaultValueScope": "EDIT",
+                        "id": "7294622871656075268|DE|end_time",
+                        "datasetTableId": "7294622871656075268",
+                        "datasetGroupId": "1086354749516812288",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/有风险资产-置换补齐资产细分"
+                    },
+                    {
+                        "variableName": "end_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-01-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294624677723377664|DE|end_time",
+                        "datasetTableId": "7294624677723377664",
+                        "datasetGroupId": "1086357033764130816",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/无风险资产-可售"
+                    },
+                    {
+                        "variableName": "end_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "",
+                        "defaultValueScope": "EDIT",
+                        "id": "7294630685363408896|DE|end_time",
+                        "datasetTableId": "7294630685363408896",
+                        "datasetGroupId": "1086363577830477824",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/无风险资产-不可售"
+                    },
+                    {
+                        "variableName": "end_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-01-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294628012832591878|DE|end_time",
+                        "datasetTableId": "7294628012832591878",
+                        "datasetGroupId": "1086359890802380800",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/无风险资产-可售细分"
+                    },
+                    {
+                        "variableName": "end_time",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-01-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294631901988392965|DE|end_time",
+                        "datasetTableId": "7294631901988392965",
+                        "datasetGroupId": "1086363779735883776",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "工低资产/统计分析/弹窗/无风险资产-不可售细分"
+                    }
+                ],
+                "isTree": false
+            }
+        ],
+        "linkageFilters": [],
+        "drill": [],
+        "resultCount": 1000,
+        "resultMode": "all"
+    },
+    "isExcelExport": false,
+    "cache": false,
+    "sourceTableId": null,
+    "xAxis": [
+        {
+            "id": "7294631901984198656",
+            "datasourceId": "1062430544429715456",
+            "datasetTableId": "7294631901988392965",
+            "datasetGroupId": "1086363779735883776",
+            "chartId": null,
+            "originName": "sum(quantity_)",
+            "name": "sum(quantity_)",
+            "dbFieldName": null,
+            "description": "sum(quantity_)",
+            "dataeaseName": "f_32dcd37c844ece63",
+            "groupType": "d",
+            "type": "DECIMAL",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_32dcd37c844ece63",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "7294631901988392960",
+            "datasourceId": "1062430544429715456",
+            "datasetTableId": "7294631901988392965",
+            "datasetGroupId": "1086363779735883776",
+            "chartId": null,
+            "originName": "sum(amount_)",
+            "name": "sum(amount_)",
+            "dbFieldName": null,
+            "description": "sum(amount_)",
+            "dataeaseName": "f_4eb8add9d9eb3dc5",
+            "groupType": "d",
+            "type": "DECIMAL",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_4eb8add9d9eb3dc5",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "7294631901988392961",
+            "datasourceId": "1062430544429715456",
+            "datasetTableId": "7294631901988392965",
+            "datasetGroupId": "1086363779735883776",
+            "chartId": null,
+            "originName": "project_name_",
+            "name": "项目名",
+            "dbFieldName": null,
+            "description": "project_name_",
+            "dataeaseName": "f_7d943e30185a4b3a",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_7d943e30185a4b3a",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "7294631901988392962",
+            "datasourceId": "1062430544429715456",
+            "datasetTableId": "7294631901988392965",
+            "datasetGroupId": "1086363779735883776",
+            "chartId": null,
+            "originName": "change_type_",
+            "name": "变更分类",
+            "dbFieldName": null,
+            "description": "change_type_",
+            "dataeaseName": "f_5004762ed57b9d05",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_5004762ed57b9d05",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "7294631901988392963",
+            "datasourceId": "1062430544429715456",
+            "datasetTableId": "7294631901988392965",
+            "datasetGroupId": "1086363779735883776",
+            "chartId": null,
+            "originName": "tendency_",
+            "name": "趋势",
+            "dbFieldName": null,
+            "description": "tendency_",
+            "dataeaseName": "f_3a230999cdaa3847",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_3a230999cdaa3847",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "7294631901988392964",
+            "datasourceId": "1062430544429715456",
+            "datasetTableId": "7294631901988392965",
+            "datasetGroupId": "1086363779735883776",
+            "chartId": null,
+            "originName": "statistics_time_",
+            "name": "统计日期",
+            "dbFieldName": null,
+            "description": "statistics_time_",
+            "dataeaseName": "f_49396ea4d307e1e9",
+            "groupType": "d",
+            "type": "DATETIME",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_49396ea4d307e1e9",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        }
+    ],
+    "xAxisExt": [],
+    "yAxis": [],
+    "yAxisExt": []
+}

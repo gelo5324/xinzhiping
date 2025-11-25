@@ -1,0 +1,72 @@
+<svg width="1920.000000" height="60.000000"  fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<clipPath id="clip289_32864">
+			<rect id="Frame 10277" width="1920.000000" height="60.000000" fill="white" fill-opacity="0"/>
+		</clipPath>
+		<linearGradient x1="1920.000000" y1="60.000000" x2="1920.000000" y2="0.000000" id="paint_linear_289_32864_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#002144"/>
+			<stop offset="0.250765" stop-color="#071E3B"/>
+			<stop offset="1.000000" stop-color="#002144" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="1910.999878" y1="51.000000" x2="1910.999878" y2="11.000000" id="paint_linear_289_32866_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#05223C" stop-opacity="0.000000"/>
+			<stop offset="0.652553" stop-color="#0B294F"/>
+			<stop offset="1.000000" stop-color="#063284"/>
+		</linearGradient>
+		<linearGradient x1="1797.831787" y1="15.762573" x2="123.167725" y2="15.762573" id="paint_linear_289_32866_1" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#33EEFC" stop-opacity="0.000000"/>
+			<stop offset="0.504862" stop-color="#1AF1FA"/>
+			<stop offset="1.000000" stop-color="#01F4F8" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="246.830933" y1="20.468254" x2="246.830933" y2="49.000000" id="paint_linear_289_32867_0" gradientUnits="userSpaceOnUse">
+			<stop offset="0.148573" stop-color="#38DFF0" stop-opacity="0.000000"/>
+			<stop offset="1.000000" stop-color="#1ABBDE" stop-opacity="0.364706"/>
+		</linearGradient>
+		<linearGradient x1="1797.831787" y1="15.524292" x2="123.167847" y2="15.524292" id="paint_linear_289_32867_1" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#02FAFC" stop-opacity="0.000000"/>
+			<stop offset="0.129753" stop-color="#52FDF2" stop-opacity="0.000000"/>
+			<stop offset="0.483255" stop-color="#4E9EFF"/>
+			<stop offset="0.809604" stop-color="#7EFEF1" stop-opacity="0.000000"/>
+			<stop offset="1.000000" stop-color="#3DFCFF" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="840.000000" y1="19.000000" x2="529.500000" y2="19.000000" id="paint_linear_289_32868_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#72FEFF"/>
+			<stop offset="1.000000" stop-color="#3EFCFF" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="1086.500000" y1="19.000000" x2="1397.000000" y2="19.000000" id="paint_linear_289_32869_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#72FEFF"/>
+			<stop offset="1.000000" stop-color="#3EFCFF" stop-opacity="0.000000"/>
+		</linearGradient>
+	</defs>
+	<g style="mix-blend-mode:plus-lighter">
+		<rect id="Frame 10277" width="1920.000000" height="60.000000" fill="url(#paint_linear_289_32864_0)" fill-opacity="1.000000"/>
+		<g clip-path="url(#clip289_32864)">
+			<g opacity="0.357331" style="mix-blend-mode:normal">
+				<path id="路径 7" d="M10 51L851 33.47L880.5 11L1051 11L1080.5 33.47C1080.5 33.47 1892 51 1911 51M10.04 51.97L10.02 52C9.46 52.01 9.01 51.58 9 51.02C8.98 50.46 9.41 50.01 9.97 50L10 50.01L10.04 51.97ZM1910.98 50.01L1911 50C1911.56 50 1912 50.43 1912 51C1912 51.56 1911.56 52 1911 52L1910.98 51.98L1910.98 50.01Z" fill="url(#paint_linear_289_32866_0)" fill-opacity="1.000000" fill-rule="nonzero"/>
+				<path id="路径 7" d="M10 51L851 33.47L880.5 11L1051 11L1080.5 33.47C1080.5 33.47 1892 51 1911 51" stroke="url(#paint_linear_289_32866_1)" stroke-opacity="1.000000" stroke-width="2.000000" stroke-linecap="round"/>
+			</g>
+			<path id="路径 7备份" d="M10.03 49.97L10.01 50C9.45 50 9 49.57 9 49.01C8.99 48.45 9.42 48.01 9.98 48L10 48.01L10.03 49.97ZM1910.98 48.01L1911 48C1911.56 48 1912 48.43 1912 49C1912 49.56 1911.56 50 1911 50L1910.98 49.98L1910.98 48.01Z" fill="url(#paint_linear_289_32867_0)" fill-opacity="0" fill-rule="nonzero"/>
+			<path id="路径 7备份" d="M10 49L849.69 33.5C850.54 33.48 851.36 33.19 852.04 32.68L880.5 11L1051 11L1079.46 32.68C1080.14 33.19 1080.96 33.48 1081.81 33.5C1117.97 34.19 1892.44 49 1911 49" stroke="url(#paint_linear_289_32867_1)" stroke-opacity="1.000000" stroke-width="2.000000" stroke-linecap="round"/>
+			<path id="路径 8" d="" fill="#D8D8D8" fill-opacity="0" fill-rule="nonzero"/>
+			<path id="路径 8" d="M529.5 27.5L840 19" stroke="url(#paint_linear_289_32868_0)" stroke-opacity="1.000000" stroke-width="3.000000" stroke-dasharray="2 6"/>
+			<path id="路径 8备份" d="" fill="#D8D8D8" fill-opacity="0" fill-rule="nonzero"/>
+			<path id="路径 8备份" d="M1397 27.5L1086.5 19" stroke="url(#paint_linear_289_32869_0)" stroke-opacity="1.000000" stroke-width="3.000000" stroke-dasharray="2 6"/>
+			<path id="矩形" d="M904 20.5L1027 20.5L1045 35.5L886 35.5L904 20.5Z" fill="#0C3764" fill-opacity="1.000000" fill-rule="evenodd"/>
+			<path id="矩形" d="M1027 20.5L1045 35.5L886 35.5L904 20.5L1027 20.5Z" stroke="#979797" stroke-opacity="0" stroke-width="0.000000"/>
+			<path id="路径 9" d="" fill="#D8D8D8" fill-opacity="0" fill-rule="nonzero"/>
+			<path id="路径 9" d="M874 23L883.5 16L897.5 16" stroke="#FFCD3E" stroke-opacity="1.000000" stroke-width="1.000000"/>
+			<circle id="椭圆形" cx="898.500000" cy="16.000000" r="1.500000" fill="#FFCD3E" fill-opacity="1.000000"/>
+			<circle id="椭圆形" cx="898.500000" cy="16.000000" r="1.500000" stroke="#979797" stroke-opacity="0" stroke-width="0.000000"/>
+			<path id="路径 9" d="" fill="#D8D8D8" fill-opacity="0" fill-rule="nonzero"/>
+			<path id="路径 9" d="M1059 23L1049.5 16L1035.5 16" stroke="#FFCD3E" stroke-opacity="1.000000" stroke-width="1.000000"/>
+			<circle id="椭圆形" r="1.500000" transform="matrix(-1 0 0 1 1034.5 16)" fill="#FFCD3E" fill-opacity="1.000000"/>
+			<circle id="椭圆形" r="1.500000" transform="matrix(-1 0 0 1 1034.5 16)" stroke="#979797" stroke-opacity="0" stroke-width="0.000000"/>
+			<path id="矩形备份 6" d="M921 24L1014 24L1023 31L912 31L921 24Z" fill="#FFBE3B" fill-opacity="1.000000" fill-rule="evenodd"/>
+			<path id="矩形备份 6" d="M1014 24L1023 31L912 31L921 24L1014 24Z" stroke="#979797" stroke-opacity="0" stroke-width="0.000000"/>
+		</g>
+		<rect id="Frame 10277" width="1920.000000" height="60.000000" stroke="#979797" stroke-opacity="0" stroke-width="0.000000"/>
+	</g>
+</svg>

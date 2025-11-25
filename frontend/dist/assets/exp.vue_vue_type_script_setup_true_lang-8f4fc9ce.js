@@ -1,0 +1,1 @@
+import{E as e}from"./EmptyBackground-13bbb4c9.js";import{d as o,o as t,c as n}from"./embedded-6178575d.js";const m=o({__name:"exp",setup(r){return(p,c)=>(t(),n(e,{"img-type":"noneWhite",description:"链接已过期"}))}});export{m as _};

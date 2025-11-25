@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600.000000" height="129.000000" fill="none" customFrame="#000000">
+	<defs>
+		<linearGradient id="paint_linear_6" x1="0" x2="373.458038" y1="129.000015" y2="129.000015" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(32.8135,62.8345,115.812)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(3.75417,93.0283,112.625)" offset="1" stop-opacity="0.200000003" />
+		</linearGradient>
+		<linearGradient id="paint_linear_7" x1="1.16809082" x2="372.289795" y1="128.193054" y2="128.193054" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(4,63,135)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(12.2557,71.3843,154.647)" offset="1" stop-opacity="9.99999975e-05" />
+		</linearGradient>
+		<clipPath id="clipPath_2">
+			<rect width="600.000000" height="4.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<radialGradient id="paint_radial_0" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,14.25,-635.76,0,300,4.5)">
+			<stop stop-color="rgb(23.1442,247.653,193.771)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(77.0292,224.278,206.659)" offset="0.126591444" stop-opacity="1" />
+			<stop stop-color="rgb(0,175.7,251)" offset="0.400303304" stop-opacity="1" />
+		</radialGradient>
+		<linearGradient id="paint_linear_8" x1="1.5" x2="18.5" y1="3.93749428" y2="3.93749428" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(0,255,255)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(28.8582,168.048,246.343)" offset="1" stop-opacity="1" />
+		</linearGradient>
+		<linearGradient id="paint_linear_9" x1="1.5" x2="18.5" y1="3.93749428" y2="3.93749428" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(0,255,255)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(28.8582,168.048,246.343)" offset="1" stop-opacity="1" />
+		</linearGradient>
+	</defs>
+	<g id="组合 588">
+		<g id="组合 586">
+			<rect id="Rectangle 3762" width="600.000000" height="129.000000" x="0.000000" y="0.000000" fill="url(#paint_linear_6)" fill-opacity="0.300000012" />
+			<rect id="Rectangle 3762" width="599.000000" height="128.000000" x="0.500000" y="0.500000" stroke="url(#paint_linear_7)" stroke-width="1" />
+		</g>
+		<g id="装饰线" customFrame="url(#clipPath_2)">
+			<rect id="装饰线" width="600.000000" height="4.000000" x="0.000000" y="0.000000" />
+			<path id="Line" d="M4 3.4L596 3.4L596 4.6L4 4.6L4 3.4Z" fill="url(#paint_radial_0)" fill-rule="nonzero" />
+			<g id="组合 587">
+				<path id="Vector" d="M0 0L16.25 0L20 4.5L3.75 4.5L0 0Z" fill="url(#paint_linear_8)" fill-rule="nonzero" />
+				<path id="Vector" d="M0 0L16.25 0L20 4.5L3.75 4.5L0 0Z" fill="url(#paint_linear_9)" fill-rule="nonzero" transform="matrix(-1,0,0,1,600,0)" />
+			</g>
+		</g>
+	</g>
+</svg>

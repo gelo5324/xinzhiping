@@ -1,0 +1,1 @@
+import{E as e}from"./EmptyBackground-13bbb4c9.js";import{d as o,o as r,c as t}from"./embedded-6178575d.js";const s=o({__name:"TicketError",setup(c){return(n,p)=>(r(),t(e,{"img-type":"noneWhite",description:"Ticket参数错误"}))}});export{s as _};

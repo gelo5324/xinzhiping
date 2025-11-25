@@ -1,0 +1,1 @@
+.ed-vl__wrapper{position:relative}.ed-vl__wrapper:hover .ed-virtual-scrollbar,.ed-vl__wrapper.always-on .ed-virtual-scrollbar{opacity:1}.ed-vl__window{scrollbar-width:none}.ed-vl__window::-webkit-scrollbar{display:none}.ed-virtual-scrollbar{opacity:0;transition:opacity .34s ease-out}.ed-virtual-scrollbar.always-on{opacity:1}.ed-vg__wrapper{position:relative}

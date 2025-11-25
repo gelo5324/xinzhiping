@@ -1,0 +1,27 @@
+<svg width="52" height="70" viewBox="0 0 52 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_4207_6808" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="1" y="2" width="49" height="66">
+<rect x="1.70703" y="2.23926" width="47.7867" height="65.5238" fill="white"/>
+</mask>
+<g mask="url(#mask0_4207_6808)">
+<g opacity="0.102541">
+<path d="M7.17631 -25.8498L-86.0265 85.1644" stroke="#09BDDC" stroke-width="0.8"/>
+<path d="M66.9087 -25.8498L-26.2941 85.1643" stroke="#09BDDC" stroke-width="0.8"/>
+<path d="M126.642 -25.8498L33.4393 85.1644" stroke="#09BDDC" stroke-width="0.8"/>
+<path d="M32.7759 -25.8498L-60.4269 85.1644" stroke="#09BDDC" stroke-width="0.8"/>
+<path d="M92.5083 -25.8498L-0.694486 85.1644" stroke="#09BDDC" stroke-width="0.8"/>
+<path d="M15.7085 -25.8498L-77.4943 85.1644" stroke="#09BDDC" stroke-width="0.8"/>
+<path d="M75.4419 -25.8498L-17.7609 85.1643" stroke="#09BDDC" stroke-width="0.8"/>
+<path d="M135.176 -25.8498L41.9735 85.1643" stroke="#09BDDC" stroke-width="0.8"/>
+<path d="M41.3091 -25.8498L-51.8937 85.1644" stroke="#09BDDC" stroke-width="0.8"/>
+<path d="M101.043 -25.8498L7.8397 85.1643" stroke="#09BDDC" stroke-width="0.8"/>
+<path d="M24.2427 -25.8498L-68.9601 85.1643" stroke="#09BDDC" stroke-width="0.8"/>
+<path d="M83.9761 -25.8498L-9.22671 85.1644" stroke="#09BDDC" stroke-width="0.8"/>
+<path d="M49.8423 -25.8498L-43.3605 85.1644" stroke="#09BDDC" stroke-width="0.8"/>
+<path d="M109.576 -25.8498L16.3729 85.1643" stroke="#09BDDC" stroke-width="0.8"/>
+<path d="M58.3755 -25.8498L-34.8273 85.1644" stroke="#09BDDC" stroke-width="0.8"/>
+<path d="M118.109 -25.8498L24.9061 85.1644" stroke="#09BDDC" stroke-width="0.8"/>
+</g>
+</g>
+<path d="M49.4937 54.6572V67.762H1.70703V54.6572" stroke="#0660A1" stroke-width="1.6"/>
+<path d="M49.4937 15.3438V2.23899H1.70703V15.3438" stroke="#0660A1" stroke-width="1.6"/>
+</svg>

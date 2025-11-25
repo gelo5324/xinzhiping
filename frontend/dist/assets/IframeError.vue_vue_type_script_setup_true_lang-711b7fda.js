@@ -1,0 +1,1 @@
+import{E as e}from"./EmptyBackground-13bbb4c9.js";import{d as r,o,c as t}from"./embedded-6178575d.js";const s=r({__name:"IframeError",setup(n){return(a,c)=>(o(),t(e,{"img-type":"noneWhite",description:"仅嵌入式版和企业版支持iframe方式内嵌公共链接"}))}});export{s as _};

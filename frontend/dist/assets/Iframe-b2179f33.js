@@ -1,0 +1,1 @@
+import{d as o,e as t,n as s,o as _,I as a}from"./embedded-6178575d.js";import{_ as c}from"./_plugin-vue_export-helper-c27b6911.js";const n=["src"],d=o({__name:"Iframe",setup(m){const e=t(),r=s(()=>e.outerUrl);return(u,f)=>(_(),a("iframe",{class:"de-jump_outer_url",src:r.value,frameborder:"0"},null,8,n))}});const i=c(d,[["__scopeId","data-v-f528884f"]]);export{i as default};

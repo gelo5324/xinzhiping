@@ -1,0 +1,17 @@
+import request from '@/config/axios'
+
+export const regionTree = data => request.post({ url: '/bi/userPortrait/RegionTree', data })
+export const getTagTree = data => request.post({ url: '/bi/userPortrait/getTagTree', data })
+export const getNationwideCustomerDistributionInfo = data => request.post({ url: '/bi/userPortrait/getNationwideCustomerDistributionInfo', data })
+export const getTop15Tag = data => request.post({ url: '/bi/userPortrait/getTop15Tag', data })
+export const ageDistribution = data => request.post({ url: '/bi/userPortrait/getLabelData/ageDistribution', data })
+export const householdPersonnelInfo = data => request.post({ url: '/bi/userPortrait/getLabelData/householdPersonnelInfo', data })
+export const ageDistributionChildrenInfo = data => request.post({ url: '/bi/userPortrait/getLabelData/ageDistributionChildrenInfo', data })
+export const occupationalDistributionInfo = data => request.post({ url: '/bi/userPortrait/getLabelData/occupationalDistributionInfo', data })
+export const carPurchaseInfo = data => request.post({ url: '/bi/userPortrait/getLabelData/carPurchaseInfo', data })
+export const raisePetsInfo = data => request.post({ url: '/bi/userPortrait/getLabelData/raisePetsInfo', data })
+export const getUserList = data => request.post({ url: '/bi/userPortrait/getUserList', data })
+export const getUserPortraitInfo = data => request.get({ url: '/bi/userPortrait/getUserPortraitInfo/'+data, data })
+export const getFamilyMembersInfo = data => request.post({ url: '/bi/userPortrait/getFamilyMembersInfo', data })
+export const getMemberByHouseId = data => request.post({ url: '/bi/userPortrait/getMemberByHouseId', data })
+export const getFamilyPortrait = data => request.post({ url: '/bi/userPortrait/getFamilyPortrait', data })

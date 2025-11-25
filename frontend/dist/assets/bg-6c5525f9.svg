@@ -1,0 +1,33 @@
+<svg width="600.000000" height="350.000000"  fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<clipPath id="clip1135_44010">
+			<rect id="box" rx="0.000000" width="599.000000" height="349.000000" transform="translate(0.500000 0.500000)" fill="white" fill-opacity="0"/>
+		</clipPath>
+		<linearGradient x1="65.874359" y1="0.000000" x2="323.938110" y2="349.999969" id="paint_linear_1135_44010_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#0094FF"/>
+			<stop offset="1.000000" stop-color="#0057FF"/>
+		</linearGradient>
+		<linearGradient x1="0.000000" y1="-792.041016" x2="600.000000" y2="-792.041016" id="paint_linear_1135_44014_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#0094FF" stop-opacity="0.000000"/>
+			<stop offset="0.505208" stop-color="#0085FF"/>
+			<stop offset="1.000000" stop-color="#0047FF" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="-22.100525" y1="-38.464508" x2="177.966583" y2="111.557373" id="paint_linear_1135_44016_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#0075FF"/>
+			<stop offset="0.234375" stop-color="#00A3FF"/>
+			<stop offset="0.234475" stop-color="#0085FF" stop-opacity="0.000000"/>
+			<stop offset="0.671875" stop-color="#0075FF" stop-opacity="0.211765"/>
+			<stop offset="0.671975" stop-color="#0066FF" stop-opacity="0.000000"/>
+		</linearGradient>
+	</defs>
+	<rect id="box" rx="0.000000" width="599.000000" height="349.000000" transform="translate(0.500000 0.500000)" fill="url(#paint_linear_1135_44010_0)" fill-opacity="0.100000"/>
+	<g clip-path="url(#clip1135_44010)">
+		<path id="Union" d="M0 331.94L0 329.94L2 327.94L2 329.94L0 331.94ZM0 333.21L0 335.21L2 333.21L2 331.21L0 333.21ZM0 338.55L0 336.55L2 334.55L2 336.55L0 338.55ZM0 350L0 340L2 338L2 350L0 350Z" fill="#00B2FF" fill-opacity="1.000000" fill-rule="evenodd"/>
+		<path id="Union" d="M600 183.02L599.99 185.02L597.99 187.02L598 185.02L600 183.02ZM599.99 181.76L600 179.76L598 181.76L598 183.76L599.99 181.76ZM600 176.41L599.99 178.41L598 180.41L598 178.41L600 176.41ZM600 162.97L600 174.97L598 176.97L598 164.97L600 162.97Z" fill="#00B2FF" fill-opacity="1.000000" fill-rule="evenodd"/>
+		<path id="Union" d="M600 350L600 337.99L598 339.99L598 350L600 350Z" fill="#00B2FF" fill-opacity="1.000000" fill-rule="nonzero"/>
+	</g>
+	<rect id="box" rx="0.000000" width="599.000000" height="349.000000" transform="translate(0.500000 0.500000)" stroke="#0057FF" stroke-opacity="0.100000" stroke-width="1.000000"/>
+</svg>

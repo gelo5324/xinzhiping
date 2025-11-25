@@ -1,0 +1,1 @@
+import{d as o}from"./dvMain-c60b56c8.js";import{C as s}from"./CommonAttr-0214a21e.js";import{d as n,dQ as r,o as a,I as c,k as m,a as l}from"./embedded-6178575d.js";const i={class:"attr-list de-collapse-style"},h=n({__name:"Attr",setup(p){const e=o(),{curComponent:t}=r(e);return(_,d)=>(a(),c("div",i,[m(s,{element:l(t)},null,8,["element"])]))}});export{h as _};

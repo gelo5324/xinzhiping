@@ -1,0 +1,1 @@
+import{_ as e}from"./_plugin-vue_export-helper-c27b6911.js";import{o,I as t}from"./embedded-6178575d.js";const _={},s={class:"not-support"};function c(a,r){return o(),t("div",s,"请在电脑端查看")}const p=e(_,[["render",c],["__scopeId","data-v-23d4febb"]]);export{p as default};

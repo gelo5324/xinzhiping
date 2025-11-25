@@ -1,0 +1,42 @@
+<svg width="1920" height="103" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1 34H76.2891L104.797 61H632.422L672.246 102.5H1252.25L1293.04 61H1794.17L1811.64 34L1921.57 34" stroke="#2ABAFF" stroke-linecap="square"/>
+<path d="M642.4 46.6426H553.133L539.9 33H332.65L305 59.9121" stroke="#2ABAFF" stroke-linecap="square"/>
+<path d="M1279 46.6426H1368.27L1381.5 33H1465.79L1493.44 59.9121" stroke="#2ABAFF" stroke-linecap="square"/>
+<path d="M507 33H541L554.5 47.1816H579.721" stroke="#2ABAFF" stroke-width="4" stroke-linecap="square"/>
+<path d="M1414.72 33H1380.72L1367.22 47.1816H1342" stroke="#2ABAFF" stroke-width="4" stroke-linecap="square"/>
+<rect x="556" y="33" width="7" height="7" fill="#2A84FF"/>
+<rect width="7" height="7" transform="matrix(-1 0 0 1 1286 33)" fill="#28A9FF"/>
+<rect x="567" y="33" width="7" height="7" fill="#28A9FF"/>
+<rect width="7" height="7" transform="matrix(-1 0 0 1 1297 33)" fill="#28A9FF"/>
+<rect x="578" y="33" width="7" height="7" fill="#28A9FF"/>
+<rect width="7" height="7" transform="matrix(-1 0 0 1 1308 33)" fill="#28A9FF"/>
+<rect x="589" y="33" width="7" height="7" fill="#28A9FF"/>
+<rect width="7" height="7" transform="matrix(-1 0 0 1 1319 33)" fill="#28A9FF"/>
+<rect x="600" y="33" width="7" height="7" fill="#28A9FF"/>
+<rect width="7" height="7" transform="matrix(-1 0 0 1 1330 33)" fill="#28A9FF"/>
+<rect x="611" y="33" width="7" height="7" fill="#28A9FF"/>
+<rect width="7" height="7" transform="matrix(-1 0 0 1 1341 33)" fill="#28A9FF"/>
+<rect x="622" y="33" width="7" height="7" fill="#28A9FF"/>
+<rect width="7" height="7" transform="matrix(-1 0 0 1 1352 33)" fill="#28A9FF"/>
+<rect x="633" y="33" width="7" height="7" fill="#28A9FF"/>
+<rect width="7" height="7" transform="matrix(-1 0 0 1 1363 33)" fill="#28A9FF"/>
+<rect width="7" height="7" transform="matrix(-1 0 0 1 1499 33)" fill="#28A9FF"/>
+<path d="M1498.5 35.2549H1521.41L1550.89 60.5547" stroke="#2ABAFF" stroke-linecap="square"/>
+<ellipse cx="966.5" cy="78.5" rx="204.5" ry="1.5" fill="url(#paint0_linear_1036_22314)"/>
+<rect width="1921" height="31" fill="url(#paint1_linear_1036_22314)"/>
+<path d="M629.217 60.9751H680.49L723.422 102.067" stroke="#2ABAFF" stroke-linecap="square"/>
+<path d="M1293.12 61H1241.85L1200 102.088" stroke="#2ABAFF" stroke-linecap="square"/>
+<rect x="711" y="46" width="7" height="7" fill="#419EFF"/>
+<rect x="1197" y="46" width="7" height="7" fill="#419EFF"/>
+<defs>
+<linearGradient id="paint0_linear_1036_22314" x1="1171" y1="78.5" x2="762" y2="78.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#03161C"/>
+<stop offset="0.499255" stop-color="#5FADFF"/>
+<stop offset="1" stop-color="#03191D"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1036_22314" x1="37.8232" y1="1.22074" x2="37.8232" y2="31" gradientUnits="userSpaceOnUse">
+<stop stop-color="#051A3C"/>
+<stop offset="1" stop-color="#00102F" stop-opacity="0.01"/>
+</linearGradient>
+</defs>
+</svg>

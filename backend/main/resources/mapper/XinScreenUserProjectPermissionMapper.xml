@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.dstz.bi.mapper.XinScreenUserProjectPermissionMapper">
+	
+	
+	<select id="selectUserPermissionsOrderBy" resultType="com.dstz.bi.model.XinScreenUserProjectPermission">
+		select u.id_,
+		       u.projectname_,
+		       u.project_region_,
+		       u.regional_company_,
+		       u.city_company_,
+		       u.prefectural_company_,
+		       u.user_name_,
+		       u.user_id_,
+		       u.province_,
+		       u.city_,
+		       u.county_,
+		       u.user_account_,
+		       u.project_id_,
+		       u.project_alias_property_,
+		       u.city_company_alias_property_,
+		       u.project_alias_400_
+		from xin_screen_user_project_permission u
+			     left join xin_screen_permission_project p on u.project_id_ = p.id_
+		where u.user_id_ = '${userId}'
+		<if test="modelName == 'property'">
+			AND u.project_alias_property_ is not null
+		</if>
+		<if test="modelName == '400'">
+			AND u.project_alias_400_ is not null
+		</if>
+		order by p.order_by_
+	</select>
+</mapper>

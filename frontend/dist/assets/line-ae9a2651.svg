@@ -1,0 +1,13 @@
+<svg width="81.000000" height="2.000000" viewBox="0 0 81 2" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<linearGradient x1="81.000000" y1="2.000000" x2="0.000000" y2="2.000000" id="paint_linear_799_37662_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#1D6891" stop-opacity="0.000000"/>
+			<stop offset="0.473282" stop-color="#00F6FF"/>
+			<stop offset="1.000000" stop-color="#1D6891" stop-opacity="0.000000"/>
+		</linearGradient>
+	</defs>
+	<path id="矢量 35" d="M0 1L81 1" stroke="url(#paint_linear_799_37662_0)" stroke-opacity="1.000000" stroke-width="2.000000"/>
+</svg>

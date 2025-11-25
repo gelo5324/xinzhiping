@@ -1,0 +1,1 @@
+import{a8 as n}from"./index-1c14325a.js";import{d as s,H as i}from"./embedded-6178575d.js";import"./user-d1a8bf6c.js";const l=s({__name:"SharePanel",emits:["loaded"],setup(m,{emit:e}){const{t}=n(),o=e,a={title:t("visualization.share_out"),name:"share"};return i(()=>{o("loaded",a)}),()=>{}}});export{l as default};

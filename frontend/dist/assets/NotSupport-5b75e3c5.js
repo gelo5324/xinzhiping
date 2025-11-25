@@ -1,0 +1,1 @@
+import{_ as e}from"./_plugin-vue_export-helper-c27b6911.js";import{o,I as t}from"./embedded-6178575d.js";const _={},s={class:"not-support"};function c(r,n){return o(),t("div",s,"请注意，数据大屏不支持在移动端查阅！")}const d=e(_,[["render",c],["__scopeId","data-v-b8a9fd2e"]]);export{d as default};

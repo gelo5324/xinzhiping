@@ -1,0 +1,1444 @@
+{
+    "id": "7287764648911179776",
+    "title": "插座运维分析",
+    "sceneId": "1079495578716606464",
+    "tableId": "1079485750963212288",
+    "type": "table-info",
+    "render": "antv",
+    "resultCount": 1000,
+    "resultMode": "custom",
+    "extStack": [],
+    "extBubble": [],
+    "extLabel": [],
+    "extTooltip": [],
+    "customAttr": {
+        "basicStyle": {
+            "alpha": 100,
+            "tableBorderColor": "#E6E7E4",
+            "tableScrollBarColor": "#00000024",
+            "tableColumnMode": "adapt",
+            "tableColumnWidth": 100,
+            "tableFieldWidth": [
+                {
+                    "fieldId": "f_bc9af91e6e31a308",
+                    "name": "项目ID",
+                    "width": 11.11
+                },
+                {
+                    "fieldId": "f_bc317a658ca7d29f",
+                    "name": "项目名",
+                    "width": 11.11
+                },
+                {
+                    "fieldId": "f_abb05370bf3f01bc",
+                    "name": "设备编号",
+                    "width": 11.11
+                },
+                {
+                    "fieldId": "f_a4ce5a9646a4dc42",
+                    "name": "设备名",
+                    "width": 11.11
+                },
+                {
+                    "fieldId": "f_c772196383194a3f",
+                    "name": "设备品牌",
+                    "width": 11.11
+                },
+                {
+                    "fieldId": "f_63ea78cacabf7548",
+                    "name": "下单次数",
+                    "width": 11.11
+                },
+                {
+                    "fieldId": "f_7eadf85a7fe89694",
+                    "name": "有效订单数",
+                    "width": 11.11
+                },
+                {
+                    "fieldId": "f_be692d7db5174ce2",
+                    "name": "设备状态",
+                    "width": 11.11
+                },
+                {
+                    "fieldId": "f_92566a66a739dea7",
+                    "name": "有效订单率",
+                    "width": 11.11
+                }
+            ],
+            "tablePageMode": "pull",
+            "tablePageStyle": "simple",
+            "tablePageSize": 20,
+            "gaugeStyle": "default",
+            "colorScheme": "default",
+            "colors": [
+                "#1E90FF",
+                "#90EE90",
+                "#00CED1",
+                "#E2BD84",
+                "#7A90E0",
+                "#3BA272",
+                "#2BE7FF",
+                "#0A8ADA",
+                "#FFD700"
+            ],
+            "mapVendor": "amap",
+            "gradient": false,
+            "lineWidth": 2,
+            "lineSymbol": "circle",
+            "lineSymbolSize": 4,
+            "lineSmooth": true,
+            "barDefault": true,
+            "radiusColumnBar": "rightAngle",
+            "columnBarRightAngleRadius": 20,
+            "barWidth": 40,
+            "barGap": 0.4,
+            "lineType": "solid",
+            "scatterSymbol": "circle",
+            "scatterSymbolSize": 8,
+            "radarShape": "polygon",
+            "mapStyle": "normal",
+            "heatMapType": "heatmap",
+            "heatMapIntensity": 2,
+            "heatMapRadius": 20,
+            "areaBorderColor": "#303133",
+            "areaBaseColor": "#FFFFFF",
+            "mapSymbolOpacity": 0.7,
+            "mapSymbolStrokeWidth": 2,
+            "mapSymbol": "circle",
+            "mapSymbolSize": 6,
+            "radius": 80,
+            "innerRadius": 60,
+            "showZoom": true,
+            "zoomButtonColor": "#aaa",
+            "zoomBackground": "#fff",
+            "tableLayoutMode": "grid",
+            "calcTopN": false,
+            "topN": 5,
+            "topNLabel": "其他",
+            "gaugeAxisLine": true,
+            "gaugePercentLabel": true,
+            "showSummary": false,
+            "summaryLabel": "总计",
+            "seriesColor": [],
+            "layout": "horizontal"
+        },
+        "misc": {
+            "pieInnerRadius": 0,
+            "pieOuterRadius": 80,
+            "radarShape": "polygon",
+            "radarSize": 80,
+            "gaugeMinType": "fix",
+            "gaugeMinField": {
+                "id": "",
+                "summary": ""
+            },
+            "gaugeMin": 0,
+            "gaugeMaxType": "fix",
+            "gaugeMaxField": {
+                "id": "",
+                "summary": ""
+            },
+            "gaugeMax": 1,
+            "gaugeStartAngle": 225,
+            "gaugeEndAngle": -45,
+            "nameFontSize": 18,
+            "valueFontSize": 18,
+            "nameValueSpace": 10,
+            "valueFontColor": "#5470c6",
+            "valueFontFamily": "Microsoft YaHei",
+            "valueFontIsBolder": false,
+            "valueFontIsItalic": false,
+            "valueLetterSpace": 0,
+            "valueFontShadow": false,
+            "showName": true,
+            "nameFontColor": "#000000",
+            "nameFontFamily": "Microsoft YaHei",
+            "nameFontIsBolder": false,
+            "nameFontIsItalic": false,
+            "nameLetterSpace": "0",
+            "nameFontShadow": false,
+            "treemapWidth": 80,
+            "treemapHeight": 80,
+            "liquidMax": 1,
+            "liquidMaxType": "fix",
+            "liquidMaxField": {
+                "id": "",
+                "summary": ""
+            },
+            "liquidSize": 80,
+            "liquidShape": "circle",
+            "hPosition": "center",
+            "vPosition": "center",
+            "mapPitch": 0,
+            "wordSizeRange": [
+                8,
+                32
+            ],
+            "wordSpacing": 6,
+            "mapAutoLegend": true,
+            "mapLegendMax": 0,
+            "mapLegendMin": 0,
+            "mapLegendNumber": 9,
+            "flowMapConfig": {
+                "lineConfig": {
+                    "mapLineAnimate": true,
+                    "mapLineType": "arc",
+                    "mapLineWidth": 1,
+                    "mapLineAnimateDuration": 3,
+                    "mapLineGradient": false,
+                    "mapLineSourceColor": "#146C94",
+                    "mapLineTargetColor": "#576CBC",
+                    "alpha": 100
+                },
+                "pointConfig": {
+                    "text": {
+                        "color": "#146C94",
+                        "fontSize": 10
+                    },
+                    "point": {
+                        "color": "#146C94",
+                        "size": 4,
+                        "animate": false,
+                        "speed": 0.01
+                    }
+                }
+            }
+        },
+        "label": {
+            "show": false,
+            "childrenShow": true,
+            "position": "top",
+            "color": "#000000",
+            "fontSize": 12,
+            "formatter": "",
+            "labelLine": {
+                "show": true
+            },
+            "labelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "reserveDecimalCount": 2,
+            "labelShadow": false,
+            "labelBgColor": "",
+            "labelShadowColor": "",
+            "quotaLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "showDimension": true,
+            "showQuota": false,
+            "showProportion": true,
+            "seriesLabelFormatter": []
+        },
+        "tooltip": {
+            "show": true,
+            "trigger": "item",
+            "confine": true,
+            "fontSize": 12,
+            "color": "#000000",
+            "tooltipFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "backgroundColor": "#FFFFFF",
+            "seriesTooltipFormatter": []
+        },
+        "tableTotal": {
+            "row": {
+                "showGrandTotals": true,
+                "showSubTotals": true,
+                "reverseLayout": false,
+                "reverseSubLayout": false,
+                "label": "总计",
+                "subLabel": "小计",
+                "subTotalsDimensions": [],
+                "calcTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "calcSubTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "totalSort": "none",
+                "totalSortField": ""
+            },
+            "col": {
+                "showGrandTotals": true,
+                "showSubTotals": true,
+                "reverseLayout": false,
+                "reverseSubLayout": false,
+                "label": "总计",
+                "subLabel": "小计",
+                "subTotalsDimensions": [],
+                "calcTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "calcSubTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "totalSort": "none",
+                "totalSortField": ""
+            }
+        },
+        "tableHeader": {
+            "indexLabel": "序号",
+            "showIndex": false,
+            "tableHeaderAlign": "left",
+            "tableHeaderBgColor": "#1E90FF",
+            "tableHeaderFontColor": "#000000",
+            "tableTitleFontSize": 12,
+            "tableTitleHeight": 36,
+            "tableHeaderSort": false,
+            "showColTooltip": false,
+            "showRowTooltip": false,
+            "showTableHeader": true,
+            "showHorizonBorder": true,
+            "showVerticalBorder": true,
+            "isItalic": false,
+            "isBolder": true
+        },
+        "tableCell": {
+            "tableFontColor": "#000000",
+            "tableItemAlign": "right",
+            "tableItemBgColor": "#FFFFFF",
+            "tableItemFontSize": 12,
+            "tableItemHeight": 36,
+            "enableTableCrossBG": false,
+            "tableItemSubBgColor": "#EEEEEE",
+            "showTooltip": false,
+            "showHorizonBorder": true,
+            "showVerticalBorder": true,
+            "isItalic": false,
+            "isBolder": false
+        },
+        "indicator": {
+            "show": true,
+            "fontSize": 20,
+            "color": "#5470C6ff",
+            "hPosition": "center",
+            "vPosition": "center",
+            "isItalic": false,
+            "isBolder": true,
+            "fontFamily": "Microsoft YaHei",
+            "letterSpace": 0,
+            "fontShadow": false,
+            "backgroundColor": "",
+            "suffixEnable": true,
+            "suffix": "",
+            "suffixFontSize": 14,
+            "suffixColor": "#5470C6ff",
+            "suffixIsItalic": false,
+            "suffixIsBolder": true,
+            "suffixFontFamily": "Microsoft YaHei",
+            "suffixLetterSpace": 0,
+            "suffixFontShadow": false
+        },
+        "indicatorName": {
+            "show": true,
+            "fontSize": 18,
+            "color": "#000000",
+            "isItalic": false,
+            "isBolder": true,
+            "fontFamily": "Microsoft YaHei",
+            "letterSpace": 0,
+            "fontShadow": false,
+            "nameValueSpacing": 0
+        },
+        "map": {
+            "id": "",
+            "level": "world"
+        }
+    },
+    "customStyle": {
+        "text": {
+            "show": true,
+            "fontSize": 16,
+            "hPosition": "left",
+            "vPosition": "top",
+            "isItalic": false,
+            "isBolder": true,
+            "remarkShow": false,
+            "remark": "",
+            "fontFamily": "Microsoft YaHei",
+            "letterSpace": "0",
+            "fontShadow": false,
+            "color": "#000000",
+            "remarkBackgroundColor": "#ffffff"
+        },
+        "legend": {
+            "show": true,
+            "hPosition": "center",
+            "vPosition": "bottom",
+            "orient": "horizontal",
+            "icon": "circle",
+            "color": "#000000",
+            "fontSize": 12
+        },
+        "xAxis": {
+            "show": true,
+            "position": "bottom",
+            "name": "",
+            "color": "#000000",
+            "fontSize": 12,
+            "axisLabel": {
+                "show": true,
+                "color": "#000000",
+                "fontSize": 12,
+                "rotate": 0,
+                "formatter": "{value}"
+            },
+            "axisLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#cccccc",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "splitLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "axisValue": {
+                "auto": true,
+                "min": 10,
+                "max": 100,
+                "split": 10,
+                "splitCount": 10
+            },
+            "axisLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            }
+        },
+        "yAxis": {
+            "show": true,
+            "position": "left",
+            "name": "",
+            "color": "#000000",
+            "fontSize": 12,
+            "axisLabel": {
+                "show": true,
+                "color": "#000000",
+                "fontSize": 12,
+                "rotate": 0,
+                "formatter": "{value}"
+            },
+            "axisLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#cccccc",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "axisValue": {
+                "auto": true,
+                "min": 10,
+                "max": 100,
+                "split": 10,
+                "splitCount": 10
+            },
+            "axisLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            }
+        },
+        "yAxisExt": {
+            "show": true,
+            "position": "right",
+            "name": "",
+            "color": "#000000",
+            "fontSize": 12,
+            "axisLabel": {
+                "show": true,
+                "color": "#000000",
+                "fontSize": 12,
+                "rotate": 0,
+                "formatter": "{value}"
+            },
+            "axisLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#cccccc",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "splitLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "axisValue": {
+                "auto": true,
+                "min": 10,
+                "max": 100,
+                "split": 10,
+                "splitCount": 10
+            },
+            "axisLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            }
+        },
+        "misc": {
+            "showName": false,
+            "color": "#000000",
+            "fontSize": 12,
+            "axisColor": "#999",
+            "splitNumber": 5,
+            "axisLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "type": "solid"
+                }
+            },
+            "axisTick": {
+                "show": false,
+                "length": 5,
+                "lineStyle": {
+                    "color": "#000000",
+                    "width": 1,
+                    "type": "solid"
+                }
+            },
+            "axisLabel": {
+                "show": false,
+                "rotate": 0,
+                "margin": 8,
+                "color": "#000000",
+                "fontSize": "12",
+                "formatter": "{value}"
+            },
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "type": "solid"
+                }
+            },
+            "splitArea": {
+                "show": true
+            }
+        }
+    },
+    "customFilter": {
+        "logic": null,
+        "items": null
+    },
+    "drillFields": [],
+    "senior": {
+        "functionCfg": {
+            "sliderShow": false,
+            "sliderRange": [
+                0,
+                10
+            ],
+            "sliderBg": "#FFFFFF",
+            "sliderFillBg": "#BCD6F1",
+            "sliderTextColor": "#999999",
+            "emptyDataStrategy": "breakLine",
+            "emptyDataFieldCtrl": []
+        },
+        "assistLineCfg": {
+            "enable": false,
+            "assistLine": []
+        },
+        "threshold": {
+            "enable": false,
+            "gaugeThreshold": "",
+            "liquidThreshold": "",
+            "labelThreshold": [],
+            "tableThreshold": [],
+            "textLabelThreshold": []
+        },
+        "scrollCfg": {
+            "open": false,
+            "row": 1,
+            "interval": 2000,
+            "step": 50
+        },
+        "areaMapping": {},
+        "bubbleCfg": {
+            "enable": false,
+            "speed": 1,
+            "rings": 1,
+            "type": "wave"
+        }
+    },
+    "createBy": null,
+    "createTime": null,
+    "updateTime": null,
+    "snapshot": null,
+    "stylePriority": "panel",
+    "chartType": "private",
+    "isPlugin": false,
+    "dataFrom": "calc",
+    "viewFields": [],
+    "refreshViewEnable": false,
+    "refreshUnit": "minute",
+    "refreshTime": 5,
+    "linkageActive": false,
+    "jumpActive": false,
+    "aggregate": null,
+    "flowMapStartName": null,
+    "flowMapEndName": null,
+    "privileges": null,
+    "isLeaf": null,
+    "pid": null,
+    "sql": null,
+    "drill": false,
+    "drillFilters": null,
+    "position": null,
+    "totalPage": 0,
+    "totalItems": 0,
+    "datasetMode": 0,
+    "datasourceType": null,
+    "chartExtRequest": {
+        "user": "1",
+        "filter": [
+            {
+                "componentId": "7287764844827119616",
+                "fieldId": "7287753802575253504|DE|day",
+                "operator": "eq",
+                "value": [
+                    "7"
+                ],
+                "parameters": [
+                    {
+                        "variableName": "day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "7",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7287060218020630528|DE|day",
+                        "datasetTableId": "7287060218020630528",
+                        "datasetGroupId": "1078796107468902400",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "充电桩运维大屏/数据分析-项目故障分析"
+                    },
+                    {
+                        "variableName": "day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "7",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7287068989132378112|DE|day",
+                        "datasetTableId": "7287068989132378112",
+                        "datasetGroupId": "1078800956860272640",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "充电桩运维大屏/数据分析-项目闲置分析"
+                    },
+                    {
+                        "variableName": "day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "7",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7287379704393240576|DE|day",
+                        "datasetTableId": "7287379704393240576",
+                        "datasetGroupId": "1079112458796404736",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "充电桩运维大屏/数据分析-设备数据分析"
+                    },
+                    {
+                        "variableName": "day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "7",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7287386272471977984|DE|day",
+                        "datasetTableId": "7287386272471977984",
+                        "datasetGroupId": "1079124777077182464",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "充电桩运维大屏/数据分析-项目运维数据"
+                    },
+                    {
+                        "variableName": "day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "7",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7287394509191647232|DE|day",
+                        "datasetTableId": "7287394509191647232",
+                        "datasetGroupId": "1079129071625048064",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "充电桩运维大屏/数据分析-离线设备预警"
+                    },
+                    {
+                        "variableName": "day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "7",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7287753802575253504|DE|day",
+                        "datasetTableId": "7287753802575253504",
+                        "datasetGroupId": "1079485750963212288",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "充电桩运维大屏/数据分析-设备运维分析"
+                    }
+                ],
+                "isTree": false
+            },
+            {
+                "componentId": "7287764844827119616",
+                "fieldId": "7287753802575253504|DE|currentMonth",
+                "operator": "eq",
+                "value": [
+                    "202501"
+                ],
+                "parameters": [
+                    {
+                        "variableName": "currentMonth",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "202501",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7287060218020630528|DE|currentMonth",
+                        "datasetTableId": "7287060218020630528",
+                        "datasetGroupId": "1078796107468902400",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "充电桩运维大屏/数据分析-项目故障分析"
+                    },
+                    {
+                        "variableName": "currentMonth",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "202501",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7287068989132378112|DE|currentMonth",
+                        "datasetTableId": "7287068989132378112",
+                        "datasetGroupId": "1078800956860272640",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "充电桩运维大屏/数据分析-项目闲置分析"
+                    },
+                    {
+                        "variableName": "currentMonth",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "202501",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7287379704393240576|DE|currentMonth",
+                        "datasetTableId": "7287379704393240576",
+                        "datasetGroupId": "1079112458796404736",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "充电桩运维大屏/数据分析-设备数据分析"
+                    },
+                    {
+                        "variableName": "currentMonth",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "202501",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7287386272471977984|DE|currentMonth",
+                        "datasetTableId": "7287386272471977984",
+                        "datasetGroupId": "1079124777077182464",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "充电桩运维大屏/数据分析-项目运维数据"
+                    },
+                    {
+                        "variableName": "currentMonth",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "202501",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7287753802575253504|DE|currentMonth",
+                        "datasetTableId": "7287753802575253504",
+                        "datasetGroupId": "1079485750963212288",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "充电桩运维大屏/数据分析-设备运维分析"
+                    }
+                ],
+                "isTree": false
+            },
+            {
+                "componentId": "7287764844827119616",
+                "fieldId": "7287753802575253504|DE|lastMonth",
+                "operator": "eq",
+                "value": [
+                    "202412"
+                ],
+                "parameters": [
+                    {
+                        "variableName": "lastMonth",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "202412",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7287060218020630528|DE|lastMonth",
+                        "datasetTableId": "7287060218020630528",
+                        "datasetGroupId": "1078796107468902400",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "充电桩运维大屏/数据分析-项目故障分析"
+                    },
+                    {
+                        "variableName": "lastMonth",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "202412",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7287068989132378112|DE|lastMonth",
+                        "datasetTableId": "7287068989132378112",
+                        "datasetGroupId": "1078800956860272640",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "充电桩运维大屏/数据分析-项目闲置分析"
+                    },
+                    {
+                        "variableName": "lastMonth",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "202412",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7287379704393240576|DE|lastMonth",
+                        "datasetTableId": "7287379704393240576",
+                        "datasetGroupId": "1079112458796404736",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "充电桩运维大屏/数据分析-设备数据分析"
+                    },
+                    {
+                        "variableName": "lastMonth",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "202412",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7287386272471977984|DE|lastMonth",
+                        "datasetTableId": "7287386272471977984",
+                        "datasetGroupId": "1079124777077182464",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "充电桩运维大屏/数据分析-项目运维数据"
+                    },
+                    {
+                        "variableName": "lastMonth",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "202412",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7287753802575253504|DE|lastMonth",
+                        "datasetTableId": "7287753802575253504",
+                        "datasetGroupId": "1079485750963212288",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "充电桩运维大屏/数据分析-设备运维分析"
+                    }
+                ],
+                "isTree": false
+            }
+        ],
+        "linkageFilters": [],
+        "drill": [],
+        "resultCount": 1000,
+        "resultMode": "all"
+    },
+    "isExcelExport": false,
+    "cache": false,
+    "sourceTableId": null,
+    "xAxis": [
+        {
+            "id": "1737537625870",
+            "datasourceId": "1074783567537639424",
+            "datasetTableId": "7287753802575253504",
+            "datasetGroupId": "1079485750963212288",
+            "chartId": null,
+            "originName": "项目ID",
+            "name": "项目ID",
+            "dbFieldName": null,
+            "description": "项目ID",
+            "dataeaseName": "f_bc9af91e6e31a308",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_bc9af91e6e31a308",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "1737537625871",
+            "datasourceId": "1074783567537639424",
+            "datasetTableId": "7287753802575253504",
+            "datasetGroupId": "1079485750963212288",
+            "chartId": null,
+            "originName": "项目名",
+            "name": "项目名",
+            "dbFieldName": null,
+            "description": "项目名",
+            "dataeaseName": "f_bc317a658ca7d29f",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_bc317a658ca7d29f",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "1737537625872",
+            "datasourceId": "1074783567537639424",
+            "datasetTableId": "7287753802575253504",
+            "datasetGroupId": "1079485750963212288",
+            "chartId": null,
+            "originName": "设备编号",
+            "name": "设备编号",
+            "dbFieldName": null,
+            "description": "设备编号",
+            "dataeaseName": "f_abb05370bf3f01bc",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_abb05370bf3f01bc",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "1737537625873",
+            "datasourceId": "1074783567537639424",
+            "datasetTableId": "7287753802575253504",
+            "datasetGroupId": "1079485750963212288",
+            "chartId": null,
+            "originName": "设备名",
+            "name": "设备名",
+            "dbFieldName": null,
+            "description": "设备名",
+            "dataeaseName": "f_a4ce5a9646a4dc42",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_a4ce5a9646a4dc42",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "1737537625874",
+            "datasourceId": "1074783567537639424",
+            "datasetTableId": "7287753802575253504",
+            "datasetGroupId": "1079485750963212288",
+            "chartId": null,
+            "originName": "设备品牌",
+            "name": "设备品牌",
+            "dbFieldName": null,
+            "description": "设备品牌",
+            "dataeaseName": "f_c772196383194a3f",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_c772196383194a3f",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "1737537625875",
+            "datasourceId": "1074783567537639424",
+            "datasetTableId": "7287753802575253504",
+            "datasetGroupId": "1079485750963212288",
+            "chartId": null,
+            "originName": "下单次数",
+            "name": "下单次数",
+            "dbFieldName": null,
+            "description": "下单次数",
+            "dataeaseName": "f_63ea78cacabf7548",
+            "groupType": "d",
+            "type": "BIGINT",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_63ea78cacabf7548",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "1737537625876",
+            "datasourceId": "1074783567537639424",
+            "datasetTableId": "7287753802575253504",
+            "datasetGroupId": "1079485750963212288",
+            "chartId": null,
+            "originName": "有效订单数",
+            "name": "有效订单数",
+            "dbFieldName": null,
+            "description": "有效订单数",
+            "dataeaseName": "f_7eadf85a7fe89694",
+            "groupType": "d",
+            "type": "DECIMAL",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_7eadf85a7fe89694",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "1737537625877",
+            "datasourceId": "1074783567537639424",
+            "datasetTableId": "7287753802575253504",
+            "datasetGroupId": "1079485750963212288",
+            "chartId": null,
+            "originName": "设备状态",
+            "name": "设备状态",
+            "dbFieldName": null,
+            "description": "设备状态",
+            "dataeaseName": "f_be692d7db5174ce2",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_be692d7db5174ce2",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "7287761876753059840",
+            "datasourceId": null,
+            "datasetTableId": null,
+            "datasetGroupId": "1079485750963212288",
+            "chartId": null,
+            "originName": "[1737537625876]/[1737537625875]",
+            "name": "有效订单率",
+            "dbFieldName": null,
+            "description": null,
+            "dataeaseName": "f_92566a66a739dea7",
+            "groupType": "q",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 2,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": "",
+            "dateFormatType": "",
+            "fieldShortName": "f_92566a66a739dea7",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        }
+    ],
+    "xAxisExt": [],
+    "yAxis": [],
+    "yAxisExt": []
+}

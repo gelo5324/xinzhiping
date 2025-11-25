@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./dataease.svg" />
+    <meta name="viewport" id="viewport" content="width=device-width, initial-scale=1.0" />
+    <title></title>
+    <style>
+      .init-loading{
+        width: 90px;
+        height: 90px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        animation: loading-dash1 1.5s ease-in-out infinite;
+        stroke-dasharray: 90,150;
+        stroke-dashoffset: 0;
+        stroke-width: 2;
+        stroke: #409eff;
+        stroke-linecap: round;
+        font-size: 12px;
+        margin-left: -45px;
+        margin-top: -45px;
+        color: #409eff;
+      }
+      @keyframes loading-dash1{
+        0% {
+    stroke-dasharray: 1,200;
+    stroke-dashoffset: 0;
+}
+50% {
+    stroke-dasharray: 90,150;
+    stroke-dashoffset: -40px;
+}
+100% {
+    stroke-dasharray: 90,150;
+    stroke-dashoffset: -120px;
+}
+      }
+
+    </style>
+    <script type="module" crossorigin src="./assets/index-65d80bcc.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/embedded-6178575d.js">
+    <link rel="modulepreload" crossorigin href="./assets/user-d1a8bf6c.js">
+    <link rel="modulepreload" crossorigin href="./assets/index-1c14325a.js">
+    <link rel="modulepreload" crossorigin href="./assets/app-51366198.js">
+    <link rel="modulepreload" crossorigin href="./assets/common-f233f694.js">
+    <link rel="modulepreload" crossorigin href="./assets/dataVisualization-0bff2550.js">
+    <link rel="modulepreload" crossorigin href="./assets/dataset-f9cc9be8.js">
+    <link rel="modulepreload" crossorigin href="./assets/datasource-02c56aa9.js">
+    <link rel="modulepreload" crossorigin href="./assets/interactive-bec0be1b.js">
+    <link rel="modulepreload" crossorigin href="./assets/index-20cb6e07.js">
+    <link rel="modulepreload" crossorigin href="./assets/tslib.es6-5e8f8067.js">
+    <link rel="modulepreload" crossorigin href="./assets/appearance-ee961c15.js">
+    <link rel="modulepreload" crossorigin href="./assets/js.cookie-edb2da2a.js">
+    <link rel="modulepreload" crossorigin href="./assets/_commonjs-dynamic-modules-302442b1.js">
+    <link rel="stylesheet" href="./assets/embedded-768e3343.css">
+    <link rel="stylesheet" href="./assets/index-595f71bc.css">
+    <link rel="stylesheet" href="./assets/common-5466ebbd.css">
+  </head>
+  <body>
+    <div class="init-loading">
+      <svg viewBox="25 25 50 50" class="circular"><circle cx="50" cy="50" r="20" fill="none" class="init-loading-path"></circle></svg>
+      拼命加载中...
+    </div>
+    <div id="app"></div>
+    <audio id="audioPlayer" ></audio>
+
+    
+  </body>
+  <script>
+    window.onload = function() {
+      let l= document.querySelector(".init-loading");
+      if(l){
+        l.remove()
+      }
+  };
+  </script>
+  <script>
+    var _hmt = _hmt || [];
+    (function() {
+      var hm = document.createElement("script");
+      hm.src = "https://hm.baidu.com/hm.js?21cc5b51a98b7f40c77504f92c9265c4";
+      var s = document.getElementsByTagName("script")[0]; 
+      s.parentNode.insertBefore(hm, s);
+    })();
+    </script>
+    
+</html>

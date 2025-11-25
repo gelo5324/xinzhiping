@@ -1,0 +1,1173 @@
+{
+    "id": "7280056440775450501",
+    "title": "活跃度统计-卡片",
+    "sceneId": "1076557736621248512",
+    "tableId": "1076199272883556352",
+    "type": "table-info",
+    "render": "antv",
+    "resultCount": 1000,
+    "resultMode": "custom",
+    "extStack": [],
+    "extBubble": [],
+    "extLabel": [],
+    "extTooltip": [],
+    "customAttr": {
+        "basicStyle": {
+            "alpha": 100,
+            "tableBorderColor": "#E6E7E4",
+            "tableScrollBarColor": "#00000024",
+            "tableColumnMode": "adapt",
+            "tableColumnWidth": 100,
+            "tableFieldWidth": [],
+            "tablePageMode": "page",
+            "tablePageStyle": "simple",
+            "tablePageSize": 20,
+            "gaugeStyle": "default",
+            "colorScheme": "default",
+            "colors": [
+                "#1E90FF",
+                "#90EE90",
+                "#00CED1",
+                "#E2BD84",
+                "#7A90E0",
+                "#3BA272",
+                "#2BE7FF",
+                "#0A8ADA",
+                "#FFD700"
+            ],
+            "mapVendor": "amap",
+            "gradient": false,
+            "lineWidth": 2,
+            "lineSymbol": "circle",
+            "lineSymbolSize": 4,
+            "lineSmooth": true,
+            "barDefault": true,
+            "radiusColumnBar": "rightAngle",
+            "columnBarRightAngleRadius": 20,
+            "barWidth": 40,
+            "barGap": 0.4,
+            "lineType": "solid",
+            "scatterSymbol": "circle",
+            "scatterSymbolSize": 8,
+            "radarShape": "polygon",
+            "mapStyle": "normal",
+            "heatMapType": "heatmap",
+            "heatMapIntensity": 2,
+            "heatMapRadius": 20,
+            "areaBorderColor": "#303133",
+            "areaBaseColor": "#FFFFFF",
+            "mapSymbolOpacity": 0.7,
+            "mapSymbolStrokeWidth": 2,
+            "mapSymbol": "circle",
+            "mapSymbolSize": 6,
+            "radius": 80,
+            "innerRadius": 60,
+            "showZoom": true,
+            "zoomButtonColor": "#aaa",
+            "zoomBackground": "#fff",
+            "tableLayoutMode": "grid",
+            "calcTopN": false,
+            "topN": 5,
+            "topNLabel": "其他",
+            "gaugeAxisLine": true,
+            "gaugePercentLabel": true,
+            "showSummary": false,
+            "summaryLabel": "总计",
+            "seriesColor": [],
+            "layout": "horizontal"
+        },
+        "misc": {
+            "pieInnerRadius": 0,
+            "pieOuterRadius": 80,
+            "radarShape": "polygon",
+            "radarSize": 80,
+            "gaugeMinType": "fix",
+            "gaugeMinField": {
+                "id": "",
+                "summary": ""
+            },
+            "gaugeMin": 0,
+            "gaugeMaxType": "fix",
+            "gaugeMaxField": {
+                "id": "",
+                "summary": ""
+            },
+            "gaugeMax": 1,
+            "gaugeStartAngle": 225,
+            "gaugeEndAngle": -45,
+            "nameFontSize": 18,
+            "valueFontSize": 18,
+            "nameValueSpace": 10,
+            "valueFontColor": "#5470c6",
+            "valueFontFamily": "Microsoft YaHei",
+            "valueFontIsBolder": false,
+            "valueFontIsItalic": false,
+            "valueLetterSpace": 0,
+            "valueFontShadow": false,
+            "showName": true,
+            "nameFontColor": "#000000",
+            "nameFontFamily": "Microsoft YaHei",
+            "nameFontIsBolder": false,
+            "nameFontIsItalic": false,
+            "nameLetterSpace": "0",
+            "nameFontShadow": false,
+            "treemapWidth": 80,
+            "treemapHeight": 80,
+            "liquidMax": 1,
+            "liquidMaxType": "fix",
+            "liquidMaxField": {
+                "id": "",
+                "summary": ""
+            },
+            "liquidSize": 80,
+            "liquidShape": "circle",
+            "hPosition": "center",
+            "vPosition": "center",
+            "mapPitch": 0,
+            "wordSizeRange": [
+                8,
+                32
+            ],
+            "wordSpacing": 6,
+            "mapAutoLegend": true,
+            "mapLegendMax": 0,
+            "mapLegendMin": 0,
+            "mapLegendNumber": 9,
+            "flowMapConfig": {
+                "lineConfig": {
+                    "mapLineAnimate": true,
+                    "mapLineType": "arc",
+                    "mapLineWidth": 1,
+                    "mapLineAnimateDuration": 3,
+                    "mapLineGradient": false,
+                    "mapLineSourceColor": "#146C94",
+                    "mapLineTargetColor": "#576CBC",
+                    "alpha": 100
+                },
+                "pointConfig": {
+                    "text": {
+                        "color": "#146C94",
+                        "fontSize": 10
+                    },
+                    "point": {
+                        "color": "#146C94",
+                        "size": 4,
+                        "animate": false,
+                        "speed": 0.01
+                    }
+                }
+            }
+        },
+        "label": {
+            "show": false,
+            "childrenShow": true,
+            "position": "top",
+            "color": "#000000",
+            "fontSize": 12,
+            "formatter": "",
+            "labelLine": {
+                "show": true
+            },
+            "labelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "reserveDecimalCount": 2,
+            "labelShadow": false,
+            "labelBgColor": "",
+            "labelShadowColor": "",
+            "quotaLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "showDimension": true,
+            "showQuota": false,
+            "showProportion": true,
+            "seriesLabelFormatter": []
+        },
+        "tooltip": {
+            "show": true,
+            "trigger": "item",
+            "confine": true,
+            "fontSize": 12,
+            "color": "#000000",
+            "tooltipFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "backgroundColor": "#FFFFFF",
+            "seriesTooltipFormatter": []
+        },
+        "tableTotal": {
+            "row": {
+                "showGrandTotals": true,
+                "showSubTotals": true,
+                "reverseLayout": false,
+                "reverseSubLayout": false,
+                "label": "总计",
+                "subLabel": "小计",
+                "subTotalsDimensions": [],
+                "calcTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "calcSubTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "totalSort": "none",
+                "totalSortField": ""
+            },
+            "col": {
+                "showGrandTotals": true,
+                "showSubTotals": true,
+                "reverseLayout": false,
+                "reverseSubLayout": false,
+                "label": "总计",
+                "subLabel": "小计",
+                "subTotalsDimensions": [],
+                "calcTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "calcSubTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "totalSort": "none",
+                "totalSortField": ""
+            }
+        },
+        "tableHeader": {
+            "indexLabel": "序号",
+            "showIndex": false,
+            "tableHeaderAlign": "left",
+            "tableHeaderBgColor": "#1E90FF",
+            "tableHeaderFontColor": "#000000",
+            "tableTitleFontSize": 12,
+            "tableTitleHeight": 36,
+            "tableHeaderSort": false,
+            "showColTooltip": false,
+            "showRowTooltip": false,
+            "showTableHeader": true,
+            "showHorizonBorder": true,
+            "showVerticalBorder": true,
+            "isItalic": false,
+            "isBolder": true
+        },
+        "tableCell": {
+            "tableFontColor": "#000000",
+            "tableItemAlign": "right",
+            "tableItemBgColor": "#FFFFFF",
+            "tableItemFontSize": 12,
+            "tableItemHeight": 36,
+            "enableTableCrossBG": false,
+            "tableItemSubBgColor": "#EEEEEE",
+            "showTooltip": false,
+            "showHorizonBorder": true,
+            "showVerticalBorder": true,
+            "isItalic": false,
+            "isBolder": false
+        },
+        "indicator": {
+            "show": true,
+            "fontSize": 20,
+            "color": "#5470C6ff",
+            "hPosition": "center",
+            "vPosition": "center",
+            "isItalic": false,
+            "isBolder": true,
+            "fontFamily": "Microsoft YaHei",
+            "letterSpace": 0,
+            "fontShadow": false,
+            "backgroundColor": "",
+            "suffixEnable": true,
+            "suffix": "",
+            "suffixFontSize": 14,
+            "suffixColor": "#5470C6ff",
+            "suffixIsItalic": false,
+            "suffixIsBolder": true,
+            "suffixFontFamily": "Microsoft YaHei",
+            "suffixLetterSpace": 0,
+            "suffixFontShadow": false
+        },
+        "indicatorName": {
+            "show": true,
+            "fontSize": 18,
+            "color": "#000000",
+            "isItalic": false,
+            "isBolder": true,
+            "fontFamily": "Microsoft YaHei",
+            "letterSpace": 0,
+            "fontShadow": false,
+            "nameValueSpacing": 0
+        },
+        "map": {
+            "id": "",
+            "level": "world"
+        }
+    },
+    "customStyle": {
+        "text": {
+            "show": true,
+            "fontSize": 16,
+            "hPosition": "left",
+            "vPosition": "top",
+            "isItalic": false,
+            "isBolder": true,
+            "remarkShow": false,
+            "remark": "",
+            "fontFamily": "Microsoft YaHei",
+            "letterSpace": "0",
+            "fontShadow": false,
+            "color": "#000000",
+            "remarkBackgroundColor": "#ffffff"
+        },
+        "legend": {
+            "show": true,
+            "hPosition": "center",
+            "vPosition": "bottom",
+            "orient": "horizontal",
+            "icon": "circle",
+            "color": "#000000",
+            "fontSize": 12
+        },
+        "xAxis": {
+            "show": true,
+            "position": "bottom",
+            "name": "",
+            "color": "#000000",
+            "fontSize": 12,
+            "axisLabel": {
+                "show": true,
+                "color": "#000000",
+                "fontSize": 12,
+                "rotate": 0,
+                "formatter": "{value}"
+            },
+            "axisLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#cccccc",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "splitLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "axisValue": {
+                "auto": true,
+                "min": 10,
+                "max": 100,
+                "split": 10,
+                "splitCount": 10
+            },
+            "axisLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            }
+        },
+        "yAxis": {
+            "show": true,
+            "position": "left",
+            "name": "",
+            "color": "#000000",
+            "fontSize": 12,
+            "axisLabel": {
+                "show": true,
+                "color": "#000000",
+                "fontSize": 12,
+                "rotate": 0,
+                "formatter": "{value}"
+            },
+            "axisLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#cccccc",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "axisValue": {
+                "auto": true,
+                "min": 10,
+                "max": 100,
+                "split": 10,
+                "splitCount": 10
+            },
+            "axisLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            }
+        },
+        "yAxisExt": {
+            "show": true,
+            "position": "right",
+            "name": "",
+            "color": "#000000",
+            "fontSize": 12,
+            "axisLabel": {
+                "show": true,
+                "color": "#000000",
+                "fontSize": 12,
+                "rotate": 0,
+                "formatter": "{value}"
+            },
+            "axisLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#cccccc",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "splitLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "axisValue": {
+                "auto": true,
+                "min": 10,
+                "max": 100,
+                "split": 10,
+                "splitCount": 10
+            },
+            "axisLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            }
+        },
+        "misc": {
+            "showName": false,
+            "color": "#000000",
+            "fontSize": 12,
+            "axisColor": "#999",
+            "splitNumber": 5,
+            "axisLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "type": "solid"
+                }
+            },
+            "axisTick": {
+                "show": false,
+                "length": 5,
+                "lineStyle": {
+                    "color": "#000000",
+                    "width": 1,
+                    "type": "solid"
+                }
+            },
+            "axisLabel": {
+                "show": false,
+                "rotate": 0,
+                "margin": 8,
+                "color": "#000000",
+                "fontSize": "12",
+                "formatter": "{value}"
+            },
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "type": "solid"
+                }
+            },
+            "splitArea": {
+                "show": true
+            }
+        }
+    },
+    "customFilter": {
+        "logic": null,
+        "items": null
+    },
+    "drillFields": [],
+    "senior": {
+        "functionCfg": {
+            "sliderShow": false,
+            "sliderRange": [
+                0,
+                10
+            ],
+            "sliderBg": "#FFFFFF",
+            "sliderFillBg": "#BCD6F1",
+            "sliderTextColor": "#999999",
+            "emptyDataStrategy": "breakLine",
+            "emptyDataFieldCtrl": []
+        },
+        "assistLineCfg": {
+            "enable": false,
+            "assistLine": []
+        },
+        "threshold": {
+            "enable": false,
+            "gaugeThreshold": "",
+            "liquidThreshold": "",
+            "labelThreshold": [],
+            "tableThreshold": [],
+            "textLabelThreshold": []
+        },
+        "scrollCfg": {
+            "open": false,
+            "row": 1,
+            "interval": 2000,
+            "step": 50
+        },
+        "areaMapping": {},
+        "bubbleCfg": {
+            "enable": false,
+            "speed": 1,
+            "rings": 1,
+            "type": "wave"
+        }
+    },
+    "createBy": null,
+    "createTime": null,
+    "updateTime": null,
+    "snapshot": null,
+    "stylePriority": "panel",
+    "chartType": "private",
+    "isPlugin": false,
+    "dataFrom": "calc",
+    "viewFields": [],
+    "refreshViewEnable": false,
+    "refreshUnit": "minute",
+    "refreshTime": 5,
+    "linkageActive": false,
+    "jumpActive": false,
+    "aggregate": null,
+    "flowMapStartName": null,
+    "flowMapEndName": null,
+    "privileges": null,
+    "isLeaf": null,
+    "pid": null,
+    "sql": null,
+    "drill": false,
+    "drillFilters": null,
+    "position": null,
+    "totalPage": 0,
+    "totalItems": 0,
+    "datasetMode": 0,
+    "datasourceType": null,
+    "chartExtRequest": {
+        "user": "1",
+        "filter": [
+            {
+                "componentId": "7288325577813467013",
+                "fieldId": "7284457270094598144|DE|dateType",
+                "operator": "eq",
+                "value": [
+                    "M"
+                ],
+                "parameters": [
+                    {
+                        "variableName": "dateType",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "M",
+                        "defaultValueScope": "EDIT",
+                        "id": "7284457270094598144|DE|dateType",
+                        "datasetTableId": "7284457270094598144",
+                        "datasetGroupId": "1076199272883556352",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫一家/v2/活跃度统计-总计"
+                    },
+                    {
+                        "variableName": "dateType",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "M",
+                        "defaultValueScope": "EDIT",
+                        "id": "7284518036860571648|DE|dateType",
+                        "datasetTableId": "7284518036860571648",
+                        "datasetGroupId": "1076251234240958464",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫一家/v2/房屋租售分析-详情"
+                    },
+                    {
+                        "variableName": "dateType",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "M",
+                        "defaultValueScope": "EDIT",
+                        "id": "7284467537482354688|DE|dateType",
+                        "datasetTableId": "7284467537482354688",
+                        "datasetGroupId": "1076246099276206080",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫一家/v2/活跃度统计-详情"
+                    },
+                    {
+                        "variableName": "dateType",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "",
+                        "defaultValueScope": "EDIT",
+                        "id": "7284538276885565440|DE|dateType",
+                        "datasetTableId": "7284538276885565440",
+                        "datasetGroupId": "1076270464231411712",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫一家/v2/社区活动分析-详情"
+                    },
+                    {
+                        "variableName": "dateType",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "",
+                        "defaultValueScope": "EDIT",
+                        "id": "7284536985367089152|DE|dateType",
+                        "datasetTableId": "7284536985367089152",
+                        "datasetGroupId": "1076269177133731840",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫一家/v2/社区活动分析-总计"
+                    }
+                ],
+                "isTree": false
+            },
+            {
+                "componentId": "7288325577813467013",
+                "fieldId": "7284457270094598144|DE|projectName",
+                "operator": "eq",
+                "value": [
+                    "all"
+                ],
+                "parameters": [
+                    {
+                        "variableName": "projectName",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "all",
+                        "defaultValueScope": "EDIT",
+                        "id": "7284457270094598144|DE|projectName",
+                        "datasetTableId": "7284457270094598144",
+                        "datasetGroupId": "1076199272883556352",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫一家/v2/活跃度统计-总计"
+                    },
+                    {
+                        "variableName": "projectName",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "all",
+                        "defaultValueScope": "EDIT",
+                        "id": "7284467537482354688|DE|projectName",
+                        "datasetTableId": "7284467537482354688",
+                        "datasetGroupId": "1076246099276206080",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫一家/v2/活跃度统计-详情"
+                    }
+                ],
+                "isTree": false
+            }
+        ],
+        "linkageFilters": [],
+        "drill": [],
+        "resultCount": 1000,
+        "resultMode": "all"
+    },
+    "isExcelExport": false,
+    "cache": false,
+    "sourceTableId": null,
+    "xAxis": [
+        {
+            "id": "1736748086305",
+            "datasourceId": "1076132891773243392",
+            "datasetTableId": "7284457270094598144",
+            "datasetGroupId": "1076199272883556352",
+            "chartId": null,
+            "originName": "环比情况",
+            "name": "环比情况",
+            "dbFieldName": null,
+            "description": "环比情况",
+            "dataeaseName": "f_2c1daf3ff942dd71",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_2c1daf3ff942dd71",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "1736748086306",
+            "datasourceId": "1076132891773243392",
+            "datasetTableId": "7284457270094598144",
+            "datasetGroupId": "1076199272883556352",
+            "chartId": null,
+            "originName": "环比率",
+            "name": "环比率",
+            "dbFieldName": null,
+            "description": "环比率",
+            "dataeaseName": "f_7334b5bb146f830a",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_7334b5bb146f830a",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "1736748086302",
+            "datasourceId": "1076132891773243392",
+            "datasetTableId": "7284457270094598144",
+            "datasetGroupId": "1076199272883556352",
+            "chartId": null,
+            "originName": "同期访客数",
+            "name": "同期访客数",
+            "dbFieldName": null,
+            "description": "同期访客数",
+            "dataeaseName": "f_2f81a2924cb97d6b",
+            "groupType": "d",
+            "type": "DECIMAL",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_2f81a2924cb97d6b",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "1736748086299",
+            "datasourceId": "1076132891773243392",
+            "datasetTableId": "7284457270094598144",
+            "datasetGroupId": "1076199272883556352",
+            "chartId": null,
+            "originName": "指标名",
+            "name": "指标名",
+            "dbFieldName": null,
+            "description": "指标名",
+            "dataeaseName": "f_59fde9edb9e5026d",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_59fde9edb9e5026d",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "1736748086300",
+            "datasourceId": "1076132891773243392",
+            "datasetTableId": "7284457270094598144",
+            "datasetGroupId": "1076199272883556352",
+            "chartId": null,
+            "originName": "统计纬度",
+            "name": "统计纬度",
+            "dbFieldName": null,
+            "description": "统计纬度",
+            "dataeaseName": "f_8d80225f44088d95",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_8d80225f44088d95",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "1736748086301",
+            "datasourceId": "1076132891773243392",
+            "datasetTableId": "7284457270094598144",
+            "datasetGroupId": "1076199272883556352",
+            "chartId": null,
+            "originName": "统计日期",
+            "name": "统计日期",
+            "dbFieldName": null,
+            "description": "统计日期",
+            "dataeaseName": "f_26a31a23c8edeb96",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_26a31a23c8edeb96",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "1736748086303",
+            "datasourceId": "1076132891773243392",
+            "datasetTableId": "7284457270094598144",
+            "datasetGroupId": "1076199272883556352",
+            "chartId": null,
+            "originName": "环比统计日期",
+            "name": "环比统计日期",
+            "dbFieldName": null,
+            "description": "环比统计日期",
+            "dataeaseName": "f_706078b61f8edef5",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_706078b61f8edef5",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "1736748086304",
+            "datasourceId": "1076132891773243392",
+            "datasetTableId": "7284457270094598144",
+            "datasetGroupId": "1076199272883556352",
+            "chartId": null,
+            "originName": "环比访客数",
+            "name": "环比访客数",
+            "dbFieldName": null,
+            "description": "环比访客数",
+            "dataeaseName": "f_8ead0be213b24e74",
+            "groupType": "d",
+            "type": "DECIMAL",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_8ead0be213b24e74",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        }
+    ],
+    "xAxisExt": [],
+    "yAxis": [],
+    "yAxisExt": []
+}

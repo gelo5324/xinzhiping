@@ -1,0 +1,1 @@
+import{_ as e}from"./_plugin-vue_export-helper-c27b6911.js";import{o as t,I as o}from"./embedded-6178575d.js";const r={};function c(n,a){return t(),o("div",null,"auth")}const f=e(r,[["render",c]]);export{f as default};

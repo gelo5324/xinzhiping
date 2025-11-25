@@ -1,0 +1,34 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.30492 12.7361C5.89836 12.3296 5.89836 11.6704 6.30492 11.2639L11.2639 6.30492C11.6704 5.89836 12.3296 5.89836 12.7361 6.30492L17.6951 11.2639C18.1016 11.6704 18.1016 12.3296 17.6951 12.7361L12.7361 17.6951C12.3296 18.1016 11.6704 18.1016 11.2639 17.6951L6.30492 12.7361Z" fill="url(#paint0_linear_1297_23549)"/>
+<path d="M22.6068 5.63607L22.6068 1.39343L18.3641 1.39343L22.6068 5.63607Z" fill="url(#paint1_linear_1297_23549)"/>
+<path d="M1.39355 18.364V22.6067H5.6362L1.39355 18.364Z" fill="url(#paint2_linear_1297_23549)"/>
+<path d="M1.39356 5.63609L1.39356 1.39345L5.6362 1.39345L1.39356 5.63609Z" fill="url(#paint3_linear_1297_23549)"/>
+<path d="M22.6068 18.3639V22.6066H18.3642L22.6068 18.3639Z" fill="url(#paint4_linear_1297_23549)"/>
+<defs>
+<linearGradient id="paint0_linear_1297_23549" x1="6.91634" y1="23.0837" x2="20.1464" y2="9.85356" gradientUnits="userSpaceOnUse">
+<stop offset="0.25" stop-color="#1693FF"/>
+<stop offset="0.629162" stop-color="#00FFF8"/>
+<stop offset="1" stop-color="#1693FF"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1297_23549" x1="10.0001" y1="23" x2="22.6068" y2="12" gradientUnits="userSpaceOnUse">
+<stop stop-color="#17E5E5"/>
+<stop offset="1" stop-color="#98FF32"/>
+<stop offset="1" stop-color="#8CFF1A"/>
+</linearGradient>
+<linearGradient id="paint2_linear_1297_23549" x1="10.0001" y1="23" x2="22.6068" y2="12" gradientUnits="userSpaceOnUse">
+<stop stop-color="#17E5E5"/>
+<stop offset="1" stop-color="#98FF32"/>
+<stop offset="1" stop-color="#8CFF1A"/>
+</linearGradient>
+<linearGradient id="paint3_linear_1297_23549" x1="10.0001" y1="23" x2="22.6068" y2="12" gradientUnits="userSpaceOnUse">
+<stop stop-color="#17E5E5"/>
+<stop offset="1" stop-color="#98FF32"/>
+<stop offset="1" stop-color="#8CFF1A"/>
+</linearGradient>
+<linearGradient id="paint4_linear_1297_23549" x1="10.0001" y1="23" x2="22.6068" y2="12" gradientUnits="userSpaceOnUse">
+<stop stop-color="#17E5E5"/>
+<stop offset="1" stop-color="#98FF32"/>
+<stop offset="1" stop-color="#8CFF1A"/>
+</linearGradient>
+</defs>
+</svg>

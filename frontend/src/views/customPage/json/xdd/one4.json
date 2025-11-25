@@ -1,0 +1,1163 @@
+{
+    "id": "7277888071335415808",
+    "title": "营收统计-图表",
+    "sceneId": "1069621472978407424",
+    "tableId": "1069612160851775488",
+    "type": "table-info",
+    "render": "antv",
+    "resultCount": 1000,
+    "resultMode": "custom",
+    "extStack": [],
+    "extBubble": [],
+    "extLabel": [],
+    "extTooltip": [],
+    "customAttr": {
+        "basicStyle": {
+            "alpha": 100,
+            "tableBorderColor": "#E6E7E4",
+            "tableScrollBarColor": "#00000024",
+            "tableColumnMode": "adapt",
+            "tableColumnWidth": 100,
+            "tableFieldWidth": [
+                {
+                    "fieldId": "f_974126396ddba7e6",
+                    "name": "销售额",
+                    "width": 33.33
+                },
+                {
+                    "fieldId": "f_fd0e6c0ba0e1cf1d",
+                    "name": "订单数",
+                    "width": 33.33
+                },
+                {
+                    "fieldId": "f_429c929f34e83261",
+                    "name": "下单人数",
+                    "width": 33.33
+                }
+            ],
+            "tablePageMode": "pull",
+            "tablePageStyle": "simple",
+            "tablePageSize": 20,
+            "gaugeStyle": "default",
+            "colorScheme": "default",
+            "colors": [
+                "#1E90FF",
+                "#90EE90",
+                "#00CED1",
+                "#E2BD84",
+                "#7A90E0",
+                "#3BA272",
+                "#2BE7FF",
+                "#0A8ADA",
+                "#FFD700"
+            ],
+            "mapVendor": "amap",
+            "gradient": false,
+            "lineWidth": 2,
+            "lineSymbol": "circle",
+            "lineSymbolSize": 4,
+            "lineSmooth": true,
+            "barDefault": true,
+            "radiusColumnBar": "rightAngle",
+            "columnBarRightAngleRadius": 20,
+            "barWidth": 40,
+            "barGap": 0.4,
+            "lineType": "solid",
+            "scatterSymbol": "circle",
+            "scatterSymbolSize": 8,
+            "radarShape": "polygon",
+            "mapStyle": "normal",
+            "heatMapType": "heatmap",
+            "heatMapIntensity": 2,
+            "heatMapRadius": 20,
+            "areaBorderColor": "#303133",
+            "areaBaseColor": "#FFFFFF",
+            "mapSymbolOpacity": 0.7,
+            "mapSymbolStrokeWidth": 2,
+            "mapSymbol": "circle",
+            "mapSymbolSize": 6,
+            "radius": 80,
+            "innerRadius": 60,
+            "showZoom": true,
+            "zoomButtonColor": "#aaa",
+            "zoomBackground": "#fff",
+            "tableLayoutMode": "grid",
+            "calcTopN": false,
+            "topN": 5,
+            "topNLabel": "其他",
+            "gaugeAxisLine": true,
+            "gaugePercentLabel": true,
+            "showSummary": false,
+            "summaryLabel": "总计",
+            "seriesColor": [],
+            "layout": "horizontal"
+        },
+        "misc": {
+            "pieInnerRadius": 0,
+            "pieOuterRadius": 80,
+            "radarShape": "polygon",
+            "radarSize": 80,
+            "gaugeMinType": "fix",
+            "gaugeMinField": {
+                "id": "",
+                "summary": ""
+            },
+            "gaugeMin": 0,
+            "gaugeMaxType": "fix",
+            "gaugeMaxField": {
+                "id": "",
+                "summary": ""
+            },
+            "gaugeMax": 1,
+            "gaugeStartAngle": 225,
+            "gaugeEndAngle": -45,
+            "nameFontSize": 18,
+            "valueFontSize": 18,
+            "nameValueSpace": 10,
+            "valueFontColor": "#5470c6",
+            "valueFontFamily": "Microsoft YaHei",
+            "valueFontIsBolder": false,
+            "valueFontIsItalic": false,
+            "valueLetterSpace": 0,
+            "valueFontShadow": false,
+            "showName": true,
+            "nameFontColor": "#000000",
+            "nameFontFamily": "Microsoft YaHei",
+            "nameFontIsBolder": false,
+            "nameFontIsItalic": false,
+            "nameLetterSpace": "0",
+            "nameFontShadow": false,
+            "treemapWidth": 80,
+            "treemapHeight": 80,
+            "liquidMax": 1,
+            "liquidMaxType": "fix",
+            "liquidMaxField": {
+                "id": "",
+                "summary": ""
+            },
+            "liquidSize": 80,
+            "liquidShape": "circle",
+            "hPosition": "center",
+            "vPosition": "center",
+            "mapPitch": 0,
+            "wordSizeRange": [
+                8,
+                32
+            ],
+            "wordSpacing": 6,
+            "mapAutoLegend": true,
+            "mapLegendMax": 0,
+            "mapLegendMin": 0,
+            "mapLegendNumber": 9,
+            "flowMapConfig": {
+                "lineConfig": {
+                    "mapLineAnimate": true,
+                    "mapLineType": "arc",
+                    "mapLineWidth": 1,
+                    "mapLineAnimateDuration": 3,
+                    "mapLineGradient": false,
+                    "mapLineSourceColor": "#146C94",
+                    "mapLineTargetColor": "#576CBC",
+                    "alpha": 100
+                },
+                "pointConfig": {
+                    "text": {
+                        "color": "#146C94",
+                        "fontSize": 10
+                    },
+                    "point": {
+                        "color": "#146C94",
+                        "size": 4,
+                        "animate": false,
+                        "speed": 0.01
+                    }
+                }
+            }
+        },
+        "label": {
+            "show": false,
+            "childrenShow": true,
+            "position": "top",
+            "color": "#000000",
+            "fontSize": 12,
+            "formatter": "",
+            "labelLine": {
+                "show": true
+            },
+            "labelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "reserveDecimalCount": 2,
+            "labelShadow": false,
+            "labelBgColor": "",
+            "labelShadowColor": "",
+            "quotaLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "showDimension": true,
+            "showQuota": false,
+            "showProportion": true,
+            "seriesLabelFormatter": []
+        },
+        "tooltip": {
+            "show": true,
+            "trigger": "item",
+            "confine": true,
+            "fontSize": 12,
+            "color": "#000000",
+            "tooltipFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "backgroundColor": "#FFFFFF",
+            "seriesTooltipFormatter": []
+        },
+        "tableTotal": {
+            "row": {
+                "showGrandTotals": true,
+                "showSubTotals": true,
+                "reverseLayout": false,
+                "reverseSubLayout": false,
+                "label": "总计",
+                "subLabel": "小计",
+                "subTotalsDimensions": [],
+                "calcTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "calcSubTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "totalSort": "none",
+                "totalSortField": ""
+            },
+            "col": {
+                "showGrandTotals": true,
+                "showSubTotals": true,
+                "reverseLayout": false,
+                "reverseSubLayout": false,
+                "label": "总计",
+                "subLabel": "小计",
+                "subTotalsDimensions": [],
+                "calcTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "calcSubTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "totalSort": "none",
+                "totalSortField": ""
+            }
+        },
+        "tableHeader": {
+            "indexLabel": "序号",
+            "showIndex": false,
+            "tableHeaderAlign": "left",
+            "tableHeaderBgColor": "#1E90FF",
+            "tableHeaderFontColor": "#000000",
+            "tableTitleFontSize": 12,
+            "tableTitleHeight": 36,
+            "tableHeaderSort": false,
+            "showColTooltip": false,
+            "showRowTooltip": false,
+            "showTableHeader": true,
+            "showHorizonBorder": true,
+            "showVerticalBorder": true,
+            "isItalic": false,
+            "isBolder": true
+        },
+        "tableCell": {
+            "tableFontColor": "#000000",
+            "tableItemAlign": "right",
+            "tableItemBgColor": "#FFFFFF",
+            "tableItemFontSize": 12,
+            "tableItemHeight": 36,
+            "enableTableCrossBG": false,
+            "tableItemSubBgColor": "#EEEEEE",
+            "showTooltip": false,
+            "showHorizonBorder": true,
+            "showVerticalBorder": true,
+            "isItalic": false,
+            "isBolder": false
+        },
+        "indicator": {
+            "show": true,
+            "fontSize": 20,
+            "color": "#5470C6ff",
+            "hPosition": "center",
+            "vPosition": "center",
+            "isItalic": false,
+            "isBolder": true,
+            "fontFamily": "Microsoft YaHei",
+            "letterSpace": 0,
+            "fontShadow": false,
+            "backgroundColor": "",
+            "suffixEnable": true,
+            "suffix": "",
+            "suffixFontSize": 14,
+            "suffixColor": "#5470C6ff",
+            "suffixIsItalic": false,
+            "suffixIsBolder": true,
+            "suffixFontFamily": "Microsoft YaHei",
+            "suffixLetterSpace": 0,
+            "suffixFontShadow": false
+        },
+        "indicatorName": {
+            "show": true,
+            "fontSize": 18,
+            "color": "#000000",
+            "isItalic": false,
+            "isBolder": true,
+            "fontFamily": "Microsoft YaHei",
+            "letterSpace": 0,
+            "fontShadow": false,
+            "nameValueSpacing": 0
+        },
+        "map": {
+            "id": "",
+            "level": "world"
+        }
+    },
+    "customStyle": {
+        "text": {
+            "show": true,
+            "fontSize": 16,
+            "hPosition": "left",
+            "vPosition": "top",
+            "isItalic": false,
+            "isBolder": true,
+            "remarkShow": false,
+            "remark": "",
+            "fontFamily": "Microsoft YaHei",
+            "letterSpace": "0",
+            "fontShadow": false,
+            "color": "#000000",
+            "remarkBackgroundColor": "#ffffff"
+        },
+        "legend": {
+            "show": true,
+            "hPosition": "center",
+            "vPosition": "bottom",
+            "orient": "horizontal",
+            "icon": "circle",
+            "color": "#000000",
+            "fontSize": 12
+        },
+        "xAxis": {
+            "show": true,
+            "position": "bottom",
+            "name": "",
+            "color": "#000000",
+            "fontSize": 12,
+            "axisLabel": {
+                "show": true,
+                "color": "#000000",
+                "fontSize": 12,
+                "rotate": 0,
+                "formatter": "{value}"
+            },
+            "axisLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#cccccc",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "splitLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "axisValue": {
+                "auto": true,
+                "min": 10,
+                "max": 100,
+                "split": 10,
+                "splitCount": 10
+            },
+            "axisLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            }
+        },
+        "yAxis": {
+            "show": true,
+            "position": "left",
+            "name": "",
+            "color": "#000000",
+            "fontSize": 12,
+            "axisLabel": {
+                "show": true,
+                "color": "#000000",
+                "fontSize": 12,
+                "rotate": 0,
+                "formatter": "{value}"
+            },
+            "axisLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#cccccc",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "axisValue": {
+                "auto": true,
+                "min": 10,
+                "max": 100,
+                "split": 10,
+                "splitCount": 10
+            },
+            "axisLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            }
+        },
+        "yAxisExt": {
+            "show": true,
+            "position": "right",
+            "name": "",
+            "color": "#000000",
+            "fontSize": 12,
+            "axisLabel": {
+                "show": true,
+                "color": "#000000",
+                "fontSize": 12,
+                "rotate": 0,
+                "formatter": "{value}"
+            },
+            "axisLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#cccccc",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "splitLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "axisValue": {
+                "auto": true,
+                "min": 10,
+                "max": 100,
+                "split": 10,
+                "splitCount": 10
+            },
+            "axisLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            }
+        },
+        "misc": {
+            "showName": false,
+            "color": "#000000",
+            "fontSize": 12,
+            "axisColor": "#999",
+            "splitNumber": 5,
+            "axisLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "type": "solid"
+                }
+            },
+            "axisTick": {
+                "show": false,
+                "length": 5,
+                "lineStyle": {
+                    "color": "#000000",
+                    "width": 1,
+                    "type": "solid"
+                }
+            },
+            "axisLabel": {
+                "show": false,
+                "rotate": 0,
+                "margin": 8,
+                "color": "#000000",
+                "fontSize": "12",
+                "formatter": "{value}"
+            },
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "type": "solid"
+                }
+            },
+            "splitArea": {
+                "show": true
+            }
+        }
+    },
+    "customFilter": {
+        "logic": null,
+        "items": null
+    },
+    "drillFields": [],
+    "senior": {
+        "functionCfg": {
+            "sliderShow": false,
+            "sliderRange": [
+                0,
+                10
+            ],
+            "sliderBg": "#FFFFFF",
+            "sliderFillBg": "#BCD6F1",
+            "sliderTextColor": "#999999",
+            "emptyDataStrategy": "breakLine",
+            "emptyDataFieldCtrl": []
+        },
+        "assistLineCfg": {
+            "enable": false,
+            "assistLine": []
+        },
+        "threshold": {
+            "enable": false,
+            "gaugeThreshold": "",
+            "liquidThreshold": "",
+            "labelThreshold": [],
+            "tableThreshold": [],
+            "textLabelThreshold": []
+        },
+        "scrollCfg": {
+            "open": false,
+            "row": 1,
+            "interval": 2000,
+            "step": 50
+        },
+        "areaMapping": {},
+        "bubbleCfg": {
+            "enable": false,
+            "speed": 1,
+            "rings": 1,
+            "type": "wave"
+        }
+    },
+    "createBy": null,
+    "createTime": null,
+    "updateTime": null,
+    "snapshot": null,
+    "stylePriority": "panel",
+    "chartType": "private",
+    "isPlugin": false,
+    "dataFrom": "calc",
+    "viewFields": [],
+    "refreshViewEnable": false,
+    "refreshUnit": "minute",
+    "refreshTime": 5,
+    "linkageActive": false,
+    "jumpActive": false,
+    "aggregate": null,
+    "flowMapStartName": null,
+    "flowMapEndName": null,
+    "privileges": null,
+    "isLeaf": null,
+    "pid": null,
+    "sql": null,
+    "drill": false,
+    "drillFilters": null,
+    "position": null,
+    "totalPage": 0,
+    "totalItems": 0,
+    "datasetMode": 0,
+    "datasourceType": null,
+    "chartExtRequest": {
+        "user": "1",
+        "filter": [
+            {
+                "componentId": "7277889138680926208",
+                "fieldId": "7277879959790555136|DE|start_day",
+                "operator": "eq",
+                "value": [
+                    "2025-02-01"
+                ],
+                "parameters": [
+                    {
+                        "variableName": "start_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2024-12-25",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7277877259589914624|DE|start_day",
+                        "datasetTableId": "7277877259589914624",
+                        "datasetGroupId": "1069609592075456512",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/用户统计-数量"
+                    },
+                    {
+                        "variableName": "start_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2024-12-25",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7277879747013513216|DE|start_day",
+                        "datasetTableId": "7277879747013513216",
+                        "datasetGroupId": "1069611772937375744",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/营收统计-数量"
+                    },
+                    {
+                        "variableName": "start_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-01-13",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7277881087861198848|DE|start_day",
+                        "datasetTableId": "7277881087861198848",
+                        "datasetGroupId": "1069613471445946368",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/运营分析-流量转化"
+                    },
+                    {
+                        "variableName": "start_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7277881743309279232|DE|start_day",
+                        "datasetTableId": "7277881743309279232",
+                        "datasetGroupId": "1069614921261649920",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/运营分析-退款分析"
+                    },
+                    {
+                        "variableName": "start_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2024-12-25",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294975629332582403|DE|start_day",
+                        "datasetTableId": "7294975629332582403",
+                        "datasetGroupId": "1086707508103483392",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/员工订单"
+                    },
+                    {
+                        "variableName": "start_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294976645595664384|DE|start_day",
+                        "datasetTableId": "7294976645595664384",
+                        "datasetGroupId": "1086709251851816960",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/新增员工数"
+                    },
+                    {
+                        "variableName": "start_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7277879959790555136|DE|start_day",
+                        "datasetTableId": "7277879959790555136",
+                        "datasetGroupId": "1069612160851775488",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/营收统计-图表"
+                    },
+                    {
+                        "variableName": "start_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "",
+                        "defaultValueScope": "EDIT",
+                        "id": "7277883702829387776|DE|start_day",
+                        "datasetTableId": "7277883702829387776",
+                        "datasetGroupId": "1069615643373998080",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/销售排名-商户排名"
+                    },
+                    {
+                        "variableName": "start_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "",
+                        "defaultValueScope": "EDIT",
+                        "id": "7277885474922827776|DE|start_day",
+                        "datasetTableId": "7277885474922827776",
+                        "datasetGroupId": "1069617479304744960",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/项目排名TOP5"
+                    },
+                    {
+                        "variableName": "start_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "",
+                        "defaultValueScope": "EDIT",
+                        "id": "7277884483255144448|DE|start_day",
+                        "datasetTableId": "7277884483255144448",
+                        "datasetGroupId": "1069616673788661760",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/销售排名-商品排名"
+                    }
+                ],
+                "isTree": false
+            },
+            {
+                "componentId": "7277889138680926208",
+                "fieldId": "7277879959790555136|DE|end_day",
+                "operator": "eq",
+                "value": [
+                    "2025-02-17"
+                ],
+                "parameters": [
+                    {
+                        "variableName": "end_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2024-12-25",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7277877259589914624|DE|end_day",
+                        "datasetTableId": "7277877259589914624",
+                        "datasetGroupId": "1069609592075456512",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/用户统计-数量"
+                    },
+                    {
+                        "variableName": "end_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2024-12-25",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7277879747013513216|DE|end_day",
+                        "datasetTableId": "7277879747013513216",
+                        "datasetGroupId": "1069611772937375744",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/营收统计-数量"
+                    },
+                    {
+                        "variableName": "end_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-01-13",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7277881087861198848|DE|end_day",
+                        "datasetTableId": "7277881087861198848",
+                        "datasetGroupId": "1069613471445946368",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/运营分析-流量转化"
+                    },
+                    {
+                        "variableName": "end_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7277881743309279232|DE|end_day",
+                        "datasetTableId": "7277881743309279232",
+                        "datasetGroupId": "1069614921261649920",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/运营分析-退款分析"
+                    },
+                    {
+                        "variableName": "end_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2024-12-25",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294975629332582403|DE|end_day",
+                        "datasetTableId": "7294975629332582403",
+                        "datasetGroupId": "1086707508103483392",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/员工订单"
+                    },
+                    {
+                        "variableName": "end_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7294976645595664384|DE|end_day",
+                        "datasetTableId": "7294976645595664384",
+                        "datasetGroupId": "1086709251851816960",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/新增员工数"
+                    },
+                    {
+                        "variableName": "end_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7277879959790555136|DE|end_day",
+                        "datasetTableId": "7277879959790555136",
+                        "datasetGroupId": "1069612160851775488",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/营收统计-图表"
+                    },
+                    {
+                        "variableName": "end_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "",
+                        "defaultValueScope": "EDIT",
+                        "id": "7277883702829387776|DE|end_day",
+                        "datasetTableId": "7277883702829387776",
+                        "datasetGroupId": "1069615643373998080",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/销售排名-商户排名"
+                    },
+                    {
+                        "variableName": "end_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "",
+                        "defaultValueScope": "EDIT",
+                        "id": "7277885474922827776|DE|end_day",
+                        "datasetTableId": "7277885474922827776",
+                        "datasetGroupId": "1069617479304744960",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/项目排名TOP5"
+                    },
+                    {
+                        "variableName": "end_day",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "",
+                        "defaultValueScope": "EDIT",
+                        "id": "7277884483255144448|DE|end_day",
+                        "datasetTableId": "7277884483255144448",
+                        "datasetGroupId": "1069616673788661760",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-科技事业部/鑫多多/销售排名-商品排名"
+                    }
+                ],
+                "isTree": false
+            }
+        ],
+        "linkageFilters": [],
+        "drill": [],
+        "resultCount": 1000,
+        "resultMode": "all"
+    },
+    "isExcelExport": false,
+    "cache": false,
+    "sourceTableId": null,
+    "xAxis": [
+        {
+            "id": "1735181788602",
+            "datasourceId": "1053730340927049728",
+            "datasetTableId": "7277879959790555136",
+            "datasetGroupId": "1069612160851775488",
+            "chartId": null,
+            "originName": "time",
+            "name": "time",
+            "dbFieldName": null,
+            "description": "time",
+            "dataeaseName": "f_5ad14aa950011db4",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_5ad14aa950011db4",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "1735181788603",
+            "datasourceId": "1053730340927049728",
+            "datasetTableId": "7277879959790555136",
+            "datasetGroupId": "1069612160851775488",
+            "chartId": null,
+            "originName": "销售额",
+            "name": "销售额",
+            "dbFieldName": null,
+            "description": "销售额",
+            "dataeaseName": "f_974126396ddba7e6",
+            "groupType": "d",
+            "type": "DECIMAL",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_974126396ddba7e6",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "1735181788604",
+            "datasourceId": "1053730340927049728",
+            "datasetTableId": "7277879959790555136",
+            "datasetGroupId": "1069612160851775488",
+            "chartId": null,
+            "originName": "订单数",
+            "name": "订单数",
+            "dbFieldName": null,
+            "description": "订单数",
+            "dataeaseName": "f_fd0e6c0ba0e1cf1d",
+            "groupType": "d",
+            "type": "BIGINT",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_fd0e6c0ba0e1cf1d",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        }
+    ],
+    "xAxisExt": [],
+    "yAxis": [],
+    "yAxisExt": []
+}

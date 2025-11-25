@@ -1,0 +1,53 @@
+<svg width="594.000000" height="316.000000" viewBox="0 0 594 316" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<filter id="filter_799_37624_dd" x="16.500000" y="52.500000" width="561.000000" height="241.000000" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+			<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+			<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+			<feOffset dx="0" dy="0"/>
+			<feGaussianBlur stdDeviation="3.33333"/>
+			<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+			<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0.79216 0 0 0 0 1 0 0 0 1 0"/>
+			<feBlend mode="normal" in2="shape" result="effect_innerShadow_1"/>
+		</filter>
+		<linearGradient x1="209.484375" y1="38.648438" x2="81.484375" y2="38.648438" id="paint_linear_799_37616_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#1D6891" stop-opacity="0.000000"/>
+			<stop offset="0.473282" stop-color="#00F6FF"/>
+			<stop offset="1.000000" stop-color="#1D6891" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="4.000000" y1="69.000000" x2="4.000000" y2="240.000000" id="paint_linear_799_37617_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#1D6891" stop-opacity="0.000000"/>
+			<stop offset="0.160305" stop-color="#00F6FF"/>
+			<stop offset="1.000000" stop-color="#1D6891" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="384.515625" y1="307.351562" x2="512.515625" y2="307.351562" id="paint_linear_799_37621_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#1D6891" stop-opacity="0.000000"/>
+			<stop offset="0.473282" stop-color="#00F6FF"/>
+			<stop offset="1.000000" stop-color="#1D6891" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="590.000000" y1="277.000000" x2="590.000000" y2="106.000000" id="paint_linear_799_37622_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#1D6891" stop-opacity="0.000000"/>
+			<stop offset="0.160305" stop-color="#00F6FF"/>
+			<stop offset="1.000000" stop-color="#1D6891" stop-opacity="0.000000"/>
+		</linearGradient>
+	</defs>
+	<path id="矢量 32" d="M414 9L325.5 9L302.5 36.5L32 36.5C15.43 36.5 2 49.93 2 66.5L2 278C2 294.56 15.43 308 32 308L97 308" stroke="#1D6891" stroke-opacity="1.000000" stroke-width="4.000000"/>
+	<circle id="椭圆 55" cx="103.000000" cy="308.000000" r="6.000000" stroke="#1D6891" stroke-opacity="1.000000" stroke-width="4.000000"/>
+	<path id="矢量 33" d="M81.48 36.64L209.48 36.64" stroke="url(#paint_linear_799_37616_0)" stroke-opacity="1.000000" stroke-width="4.000000"/>
+	<path id="矢量 34" d="M2 240L2 69" stroke="url(#paint_linear_799_37617_0)" stroke-opacity="1.000000" stroke-width="4.000000"/>
+	<path id="矢量 32" d="M167.5 309.5L562 309.5C578.56 309.5 592 296.06 592 279.5L592 68C592 51.43 578.56 38 562 38L489 38" stroke="#1D6891" stroke-opacity="1.000000" stroke-width="4.000000"/>
+	<circle id="椭圆 55" r="8.500000" transform="matrix(-1 0 0 -1 480.5 37.5)" stroke="#1D6891" stroke-opacity="1.000000" stroke-width="4.000000"/>
+	<path id="矢量 33" d="M512.51 309.35L384.51 309.35" stroke="url(#paint_linear_799_37621_0)" stroke-opacity="1.000000" stroke-width="4.000000"/>
+	<path id="矢量 34" d="M592 106L592 277" stroke="url(#paint_linear_799_37622_0)" stroke-opacity="1.000000" stroke-width="4.000000"/>
+	<g filter="url(#filter_799_37624_dd)">
+		<path id="矩形 83" d="M51 53L543 53C561.77 53 577 68.22 577 87L577 259C577 277.77 561.77 293 543 293L51 293C32.22 293 17 277.77 17 259L17 87C17 68.22 32.22 53 51 53Z" fill="#061129" fill-opacity="0.005747" fill-rule="evenodd"/>
+	</g>
+	<path id="矩形 83" d="M543 53C561.77 53 577 68.22 577 87L577 259C577 277.77 561.77 293 543 293L51 293C32.22 293 17 277.77 17 259L17 87C17 68.22 32.22 53 51 53L543 53Z" stroke="#1D6891" stroke-opacity="0.500000" stroke-width="1.000000"/>
+	<rect id="矩形 84" x="25.500000" y="14.500000" width="36.000000" height="5.000000" stroke="#1D6891" stroke-opacity="1.000000" stroke-width="1.000000"/>
+	<rect id="矩形 85" x="69.500000" y="14.500000" width="15.000000" height="5.000000" stroke="#1D6891" stroke-opacity="1.000000" stroke-width="1.000000"/>
+	<rect id="矩形 86" x="92.500000" y="14.500000" width="15.000000" height="5.000000" stroke="#1D6891" stroke-opacity="1.000000" stroke-width="1.000000"/>
+	<rect id="矩形 87" x="115.500000" y="14.500000" width="15.000000" height="5.000000" stroke="#1D6891" stroke-opacity="1.000000" stroke-width="1.000000"/>
+</svg>

@@ -1,0 +1,1708 @@
+{
+    "id": "7338651760118155386",
+    "title": "信息处理-处理数",
+    "sceneId": "1145445299540594688",
+    "tableId": "1145067427575500800",
+    "type": "table-info",
+    "render": "antv",
+    "resultCount": 1000,
+    "resultMode": "all",
+    "extStack": [],
+    "extBubble": [],
+    "extLabel": [],
+    "extTooltip": [],
+    "customAttr": {
+        "basicStyle": {
+            "alpha": 100,
+            "tableBorderColor": "#E6E7E4",
+            "tableScrollBarColor": "#00000024",
+            "tableColumnMode": "adapt",
+            "tableColumnWidth": 100,
+            "tableFieldWidth": [
+                {
+                    "fieldId": "f_2f00afb64872bc02",
+                    "name": "项目名称",
+                    "width": 9.09
+                },
+                {
+                    "fieldId": "f_7821f58e49d0580a",
+                    "name": "工单编号",
+                    "width": 9.09
+                },
+                {
+                    "fieldId": "f_3373732b257b73e6",
+                    "name": "工单内容",
+                    "width": 9.09
+                },
+                {
+                    "fieldId": "f_f0467ccf53698883",
+                    "name": "联系电话",
+                    "width": 9.09
+                },
+                {
+                    "fieldId": "f_a1e34e9a410327fc",
+                    "name": "工单类型",
+                    "width": 9.09
+                },
+                {
+                    "fieldId": "f_028e5301e7b0e223",
+                    "name": "一级类型名称",
+                    "width": 9.09
+                },
+                {
+                    "fieldId": "f_531e9f6b0800e1da",
+                    "name": "二级工单类型名称",
+                    "width": 9.09
+                },
+                {
+                    "fieldId": "f_241aa8e777589923",
+                    "name": "制单时间",
+                    "width": 9.09
+                },
+                {
+                    "fieldId": "f_c3908c1c20d949c9",
+                    "name": "按期应完成时间",
+                    "width": 9.09
+                },
+                {
+                    "fieldId": "f_686ea73b52250e73",
+                    "name": "工单来源",
+                    "width": 9.09
+                },
+                {
+                    "fieldId": "f_f66115862977e623",
+                    "name": "模块",
+                    "width": 9.09
+                }
+            ],
+            "tablePageMode": "page",
+            "tablePageStyle": "simple",
+            "tablePageSize": 20,
+            "gaugeStyle": "default",
+            "colorScheme": "default",
+            "colors": [
+                "#1E90FF",
+                "#90EE90",
+                "#00CED1",
+                "#E2BD84",
+                "#7A90E0",
+                "#3BA272",
+                "#2BE7FF",
+                "#0A8ADA",
+                "#FFD700"
+            ],
+            "mapVendor": "amap",
+            "gradient": false,
+            "lineWidth": 2,
+            "lineSymbol": "circle",
+            "lineSymbolSize": 4,
+            "lineSmooth": true,
+            "barDefault": true,
+            "radiusColumnBar": "rightAngle",
+            "columnBarRightAngleRadius": 20,
+            "barWidth": 40,
+            "barGap": 0.4,
+            "lineType": "solid",
+            "scatterSymbol": "circle",
+            "scatterSymbolSize": 8,
+            "radarShape": "polygon",
+            "mapStyle": "normal",
+            "heatMapType": "heatmap",
+            "heatMapIntensity": 2,
+            "heatMapRadius": 20,
+            "areaBorderColor": "#303133",
+            "areaBaseColor": "#FFFFFF",
+            "mapSymbolOpacity": 0.7,
+            "mapSymbolStrokeWidth": 2,
+            "mapSymbol": "circle",
+            "mapSymbolSize": 6,
+            "radius": 80,
+            "innerRadius": 60,
+            "showZoom": true,
+            "zoomButtonColor": "#aaa",
+            "zoomBackground": "#fff",
+            "tableLayoutMode": "grid",
+            "calcTopN": false,
+            "topN": 5,
+            "topNLabel": "其他",
+            "gaugeAxisLine": true,
+            "gaugePercentLabel": true,
+            "showSummary": false,
+            "summaryLabel": "总计",
+            "seriesColor": [],
+            "layout": "horizontal"
+        },
+        "misc": {
+            "pieInnerRadius": 0,
+            "pieOuterRadius": 80,
+            "radarShape": "polygon",
+            "radarSize": 80,
+            "gaugeMinType": "fix",
+            "gaugeMinField": {
+                "id": "",
+                "summary": ""
+            },
+            "gaugeMin": 0,
+            "gaugeMaxType": "fix",
+            "gaugeMaxField": {
+                "id": "",
+                "summary": ""
+            },
+            "gaugeMax": 1,
+            "gaugeStartAngle": 225,
+            "gaugeEndAngle": -45,
+            "nameFontSize": 18,
+            "valueFontSize": 18,
+            "nameValueSpace": 10,
+            "valueFontColor": "#5470c6",
+            "valueFontFamily": "Microsoft YaHei",
+            "valueFontIsBolder": false,
+            "valueFontIsItalic": false,
+            "valueLetterSpace": 0,
+            "valueFontShadow": false,
+            "showName": true,
+            "nameFontColor": "#000000",
+            "nameFontFamily": "Microsoft YaHei",
+            "nameFontIsBolder": false,
+            "nameFontIsItalic": false,
+            "nameLetterSpace": "0",
+            "nameFontShadow": false,
+            "treemapWidth": 80,
+            "treemapHeight": 80,
+            "liquidMax": 1,
+            "liquidMaxType": "fix",
+            "liquidMaxField": {
+                "id": "",
+                "summary": ""
+            },
+            "liquidSize": 80,
+            "liquidShape": "circle",
+            "hPosition": "center",
+            "vPosition": "center",
+            "mapPitch": 0,
+            "wordSizeRange": [
+                8,
+                32
+            ],
+            "wordSpacing": 6,
+            "mapAutoLegend": true,
+            "mapLegendMax": 0,
+            "mapLegendMin": 0,
+            "mapLegendNumber": 9,
+            "flowMapConfig": {
+                "lineConfig": {
+                    "mapLineAnimate": true,
+                    "mapLineType": "arc",
+                    "mapLineWidth": 1,
+                    "mapLineAnimateDuration": 3,
+                    "mapLineGradient": false,
+                    "mapLineSourceColor": "#146C94",
+                    "mapLineTargetColor": "#576CBC",
+                    "alpha": 100
+                },
+                "pointConfig": {
+                    "text": {
+                        "color": "#146C94",
+                        "fontSize": 10
+                    },
+                    "point": {
+                        "color": "#146C94",
+                        "size": 4,
+                        "animate": false,
+                        "speed": 0.01
+                    }
+                }
+            }
+        },
+        "label": {
+            "show": false,
+            "childrenShow": true,
+            "position": "top",
+            "color": "#000000",
+            "fontSize": 12,
+            "formatter": "",
+            "labelLine": {
+                "show": true
+            },
+            "labelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "reserveDecimalCount": 2,
+            "labelShadow": false,
+            "labelBgColor": "",
+            "labelShadowColor": "",
+            "quotaLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "showDimension": true,
+            "showQuota": false,
+            "showProportion": true,
+            "seriesLabelFormatter": []
+        },
+        "tooltip": {
+            "show": true,
+            "trigger": "item",
+            "confine": true,
+            "fontSize": 12,
+            "color": "#000000",
+            "tooltipFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "backgroundColor": "#FFFFFF",
+            "seriesTooltipFormatter": []
+        },
+        "tableTotal": {
+            "row": {
+                "showGrandTotals": true,
+                "showSubTotals": true,
+                "reverseLayout": false,
+                "reverseSubLayout": false,
+                "label": "总计",
+                "subLabel": "小计",
+                "subTotalsDimensions": [],
+                "calcTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "calcSubTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "totalSort": "none",
+                "totalSortField": ""
+            },
+            "col": {
+                "showGrandTotals": true,
+                "showSubTotals": true,
+                "reverseLayout": false,
+                "reverseSubLayout": false,
+                "label": "总计",
+                "subLabel": "小计",
+                "subTotalsDimensions": [],
+                "calcTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "calcSubTotals": {
+                    "aggregation": "SUM",
+                    "cfg": []
+                },
+                "totalSort": "none",
+                "totalSortField": ""
+            }
+        },
+        "tableHeader": {
+            "indexLabel": "序号",
+            "showIndex": false,
+            "tableHeaderAlign": "left",
+            "tableHeaderBgColor": "#1E90FF",
+            "tableHeaderFontColor": "#000000",
+            "tableTitleFontSize": 12,
+            "tableTitleHeight": 36,
+            "tableHeaderSort": false,
+            "showColTooltip": false,
+            "showRowTooltip": false,
+            "showTableHeader": true,
+            "showHorizonBorder": true,
+            "showVerticalBorder": true,
+            "isItalic": false,
+            "isBolder": true
+        },
+        "tableCell": {
+            "tableFontColor": "#000000",
+            "tableItemAlign": "right",
+            "tableItemBgColor": "#FFFFFF",
+            "tableItemFontSize": 12,
+            "tableItemHeight": 36,
+            "enableTableCrossBG": false,
+            "tableItemSubBgColor": "#EEEEEE",
+            "showTooltip": false,
+            "showHorizonBorder": true,
+            "showVerticalBorder": true,
+            "isItalic": false,
+            "isBolder": false
+        },
+        "indicator": {
+            "show": true,
+            "fontSize": 20,
+            "color": "#5470C6ff",
+            "hPosition": "center",
+            "vPosition": "center",
+            "isItalic": false,
+            "isBolder": true,
+            "fontFamily": "Microsoft YaHei",
+            "letterSpace": 0,
+            "fontShadow": false,
+            "backgroundColor": "",
+            "suffixEnable": true,
+            "suffix": "",
+            "suffixFontSize": 14,
+            "suffixColor": "#5470C6ff",
+            "suffixIsItalic": false,
+            "suffixIsBolder": true,
+            "suffixFontFamily": "Microsoft YaHei",
+            "suffixLetterSpace": 0,
+            "suffixFontShadow": false
+        },
+        "indicatorName": {
+            "show": true,
+            "fontSize": 18,
+            "color": "#000000",
+            "isItalic": false,
+            "isBolder": true,
+            "fontFamily": "Microsoft YaHei",
+            "letterSpace": 0,
+            "fontShadow": false,
+            "nameValueSpacing": 0
+        },
+        "map": {
+            "id": "",
+            "level": "world"
+        }
+    },
+    "customStyle": {
+        "text": {
+            "show": true,
+            "fontSize": 16,
+            "hPosition": "left",
+            "vPosition": "top",
+            "isItalic": false,
+            "isBolder": true,
+            "remarkShow": false,
+            "remark": "",
+            "fontFamily": "Microsoft YaHei",
+            "letterSpace": "0",
+            "fontShadow": false,
+            "color": "#000000",
+            "remarkBackgroundColor": "#ffffff"
+        },
+        "legend": {
+            "show": true,
+            "hPosition": "center",
+            "vPosition": "bottom",
+            "orient": "horizontal",
+            "icon": "circle",
+            "color": "#000000",
+            "fontSize": 12
+        },
+        "xAxis": {
+            "show": true,
+            "position": "bottom",
+            "name": "",
+            "color": "#000000",
+            "fontSize": 12,
+            "axisLabel": {
+                "show": true,
+                "color": "#000000",
+                "fontSize": 12,
+                "rotate": 0,
+                "formatter": "{value}"
+            },
+            "axisLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#cccccc",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "splitLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "axisValue": {
+                "auto": true,
+                "min": 10,
+                "max": 100,
+                "split": 10,
+                "splitCount": 10
+            },
+            "axisLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            }
+        },
+        "yAxis": {
+            "show": true,
+            "position": "left",
+            "name": "",
+            "color": "#000000",
+            "fontSize": 12,
+            "axisLabel": {
+                "show": true,
+                "color": "#000000",
+                "fontSize": 12,
+                "rotate": 0,
+                "formatter": "{value}"
+            },
+            "axisLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#cccccc",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "axisValue": {
+                "auto": true,
+                "min": 10,
+                "max": 100,
+                "split": 10,
+                "splitCount": 10
+            },
+            "axisLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            }
+        },
+        "yAxisExt": {
+            "show": true,
+            "position": "right",
+            "name": "",
+            "color": "#000000",
+            "fontSize": 12,
+            "axisLabel": {
+                "show": true,
+                "color": "#000000",
+                "fontSize": 12,
+                "rotate": 0,
+                "formatter": "{value}"
+            },
+            "axisLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#cccccc",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "splitLine": {
+                "show": false,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "style": "solid"
+                }
+            },
+            "axisValue": {
+                "auto": true,
+                "min": 10,
+                "max": 100,
+                "split": 10,
+                "splitCount": 10
+            },
+            "axisLabelFormatter": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            }
+        },
+        "misc": {
+            "showName": false,
+            "color": "#000000",
+            "fontSize": 12,
+            "axisColor": "#999",
+            "splitNumber": 5,
+            "axisLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "type": "solid"
+                }
+            },
+            "axisTick": {
+                "show": false,
+                "length": 5,
+                "lineStyle": {
+                    "color": "#000000",
+                    "width": 1,
+                    "type": "solid"
+                }
+            },
+            "axisLabel": {
+                "show": false,
+                "rotate": 0,
+                "margin": 8,
+                "color": "#000000",
+                "fontSize": "12",
+                "formatter": "{value}"
+            },
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "color": "#CCCCCC",
+                    "width": 1,
+                    "type": "solid"
+                }
+            },
+            "splitArea": {
+                "show": true
+            }
+        }
+    },
+    "customFilter": {
+        "logic": null,
+        "items": null
+    },
+    "drillFields": [],
+    "senior": {
+        "functionCfg": {
+            "sliderShow": false,
+            "sliderRange": [
+                0,
+                10
+            ],
+            "sliderBg": "#FFFFFF",
+            "sliderFillBg": "#BCD6F1",
+            "sliderTextColor": "#999999",
+            "emptyDataStrategy": "breakLine",
+            "emptyDataFieldCtrl": []
+        },
+        "assistLineCfg": {
+            "enable": false,
+            "assistLine": []
+        },
+        "threshold": {
+            "enable": false,
+            "gaugeThreshold": "",
+            "liquidThreshold": "",
+            "labelThreshold": [],
+            "tableThreshold": [],
+            "textLabelThreshold": []
+        },
+        "scrollCfg": {
+            "open": false,
+            "row": 1,
+            "interval": 2000,
+            "step": 50
+        },
+        "areaMapping": {},
+        "bubbleCfg": {
+            "enable": false,
+            "speed": 1,
+            "rings": 1,
+            "type": "wave"
+        }
+    },
+    "createBy": null,
+    "createTime": null,
+    "updateTime": null,
+    "snapshot": null,
+    "stylePriority": "panel",
+    "chartType": "private",
+    "isPlugin": false,
+    "dataFrom": "calc",
+    "viewFields": [],
+    "refreshViewEnable": false,
+    "refreshUnit": "minute",
+    "refreshTime": 5,
+    "linkageActive": false,
+    "jumpActive": false,
+    "aggregate": null,
+    "flowMapStartName": null,
+    "flowMapEndName": null,
+    "privileges": null,
+    "isLeaf": null,
+    "pid": null,
+    "sql": null,
+    "drill": false,
+    "drillFilters": null,
+    "position": null,
+    "totalPage": 0,
+    "totalItems": 0,
+    "datasetMode": 0,
+    "datasourceType": null,
+    "chartExtRequest": {
+        "user": "1",
+        "filter": [
+            {
+                "componentId": "7338652689538173050",
+                "fieldId": "7353335540361465859|DE|startTime",
+                "operator": "eq",
+                "value": [
+                    "2025-07-01"
+                ],
+                "parameters": [
+                    {
+                        "variableName": "startTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-04-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7353332722435100676|DE|startTime",
+                        "datasetTableId": "7353332722435100676",
+                        "datasetGroupId": "1145064615999311872",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-报表/400/400-前台工单下钻/信息处理-报事数"
+                    },
+                    {
+                        "variableName": "startTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-04-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7353335540361465859|DE|startTime",
+                        "datasetTableId": "7353335540361465859",
+                        "datasetGroupId": "1145067427575500800",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-报表/400/400-前台工单下钻/信息处理-处理数"
+                    },
+                    {
+                        "variableName": "startTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-04-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7353338810404442125|DE|startTime",
+                        "datasetTableId": "7353338810404442125",
+                        "datasetGroupId": "1145070713133207552",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-报表/400/400-前台工单下钻/按期完成-应完成"
+                    },
+                    {
+                        "variableName": "startTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-04-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7353342517384843271|DE|startTime",
+                        "datasetTableId": "7353342517384843271",
+                        "datasetGroupId": "1145074419362828288",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-报表/400/400-前台工单下钻/按期完成-已完成"
+                    },
+                    {
+                        "variableName": "startTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-04-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7353343636999770121|DE|startTime",
+                        "datasetTableId": "7353343636999770121",
+                        "datasetGroupId": "1145075527363727360",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-报表/400/400-前台工单下钻/回访满意度-回访数"
+                    },
+                    {
+                        "variableName": "startTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-04-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7353344614289379340|DE|startTime",
+                        "datasetTableId": "7353344614289379340",
+                        "datasetGroupId": "1145076494704447488",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-报表/400/400-前台工单下钻/回访满意度-未评价"
+                    },
+                    {
+                        "variableName": "startTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-04-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7353345030028791821|DE|startTime",
+                        "datasetTableId": "7353345030028791821",
+                        "datasetGroupId": "1145076913027551232",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-报表/400/400-前台工单下钻/回访满意度-不满意"
+                    },
+                    {
+                        "variableName": "startTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-04-01",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7353345161394393094|DE|startTime",
+                        "datasetTableId": "7353345161394393094",
+                        "datasetGroupId": "1145077041121595392",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-报表/400/400-前台工单下钻/回访满意度-满意"
+                    }
+                ],
+                "isTree": false
+            },
+            {
+                "componentId": "7338652689538173050",
+                "fieldId": "7353335540361465859|DE|endTime",
+                "operator": "eq",
+                "value": [
+                    "2025-07-31"
+                ],
+                "parameters": [
+                    {
+                        "variableName": "endTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-04-30",
+                        "defaultValueScope": "EDIT",
+                        "id": "7353332722435100676|DE|endTime",
+                        "datasetTableId": "7353332722435100676",
+                        "datasetGroupId": "1145064615999311872",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-报表/400/400-前台工单下钻/信息处理-报事数"
+                    },
+                    {
+                        "variableName": "endTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-04-30",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7353335540361465859|DE|endTime",
+                        "datasetTableId": "7353335540361465859",
+                        "datasetGroupId": "1145067427575500800",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-报表/400/400-前台工单下钻/信息处理-处理数"
+                    },
+                    {
+                        "variableName": "endTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-04-10",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7353338810404442125|DE|endTime",
+                        "datasetTableId": "7353338810404442125",
+                        "datasetGroupId": "1145070713133207552",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-报表/400/400-前台工单下钻/按期完成-应完成"
+                    },
+                    {
+                        "variableName": "endTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-04-10",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7353342517384843271|DE|endTime",
+                        "datasetTableId": "7353342517384843271",
+                        "datasetGroupId": "1145074419362828288",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-报表/400/400-前台工单下钻/按期完成-已完成"
+                    },
+                    {
+                        "variableName": "endTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-04-10",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7353343636999770121|DE|endTime",
+                        "datasetTableId": "7353343636999770121",
+                        "datasetGroupId": "1145075527363727360",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-报表/400/400-前台工单下钻/回访满意度-回访数"
+                    },
+                    {
+                        "variableName": "endTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-04-10",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7353344614289379340|DE|endTime",
+                        "datasetTableId": "7353344614289379340",
+                        "datasetGroupId": "1145076494704447488",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-报表/400/400-前台工单下钻/回访满意度-未评价"
+                    },
+                    {
+                        "variableName": "endTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-04-10",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7353345030028791821|DE|endTime",
+                        "datasetTableId": "7353345030028791821",
+                        "datasetGroupId": "1145076913027551232",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-报表/400/400-前台工单下钻/回访满意度-不满意"
+                    },
+                    {
+                        "variableName": "endTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-04-10",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7353345161394393094|DE|endTime",
+                        "datasetTableId": "7353345161394393094",
+                        "datasetGroupId": "1145077041121595392",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-报表/400/400-前台工单下钻/回访满意度-满意"
+                    },
+                    {
+                        "variableName": "endTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-05-30",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7353345393008054273|DE|endTime",
+                        "datasetTableId": "7353345393008054273",
+                        "datasetGroupId": "1145077289797685248",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-报表/400/400-前台工单下钻/逾期处理-上期末"
+                    },
+                    {
+                        "variableName": "endTime",
+                        "alias": "",
+                        "type": [
+                            "TEXT"
+                        ],
+                        "deType": 0,
+                        "details": "",
+                        "defaultValue": "2025-04-30",
+                        "defaultValueScope": "ALLSCOPE",
+                        "id": "7353345596897366027|DE|endTime",
+                        "datasetTableId": "7353345596897366027",
+                        "datasetGroupId": "1145077478717526016",
+                        "required": false,
+                        "operator": null,
+                        "value": null,
+                        "datasetFullName": "帆软-报表/400/400-前台工单下钻/逾期处理-本期末"
+                    }
+                ],
+                "isTree": false
+            },
+            {
+                "componentId": "7338652689538173050",
+                "fieldId": "7353335540357271555",
+                "operator": "in",
+                "value": [
+                    "镇江江山名洲",
+                    "2"
+                ],
+                "parameters": [],
+                "isTree": false
+            },
+            {
+                "componentId": "7338652689538173050",
+                "fieldId": "7353335540357271552",
+                "operator": "like",
+                "value": [
+                    "1"
+                ],
+                "parameters": [],
+                "isTree": false
+            }
+        ],
+        "linkageFilters": [],
+        "drill": [],
+        "resultCount": 1000,
+        "resultMode": "all"
+    },
+    "isExcelExport": false,
+    "cache": false,
+    "sourceTableId": null,
+    "xAxis": [
+        {
+            "id": "7353335540357271552",
+            "datasourceId": "1092510975644536832",
+            "datasetTableId": "7353335540361465859",
+            "datasetGroupId": "1145067427575500800",
+            "chartId": null,
+            "originName": "模块",
+            "name": "模块",
+            "dbFieldName": null,
+            "description": "模块",
+            "dataeaseName": "f_f66115862977e623",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_f66115862977e623",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "7353335540357271553",
+            "datasourceId": "1092510975644536832",
+            "datasetTableId": "7353335540361465859",
+            "datasetGroupId": "1145067427575500800",
+            "chartId": null,
+            "originName": "工单状态",
+            "name": "工单状态",
+            "dbFieldName": null,
+            "description": "工单状态",
+            "dataeaseName": "f_f60d7cbc6faa4d06",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_f60d7cbc6faa4d06",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "7353335540357271554",
+            "datasourceId": "1092510975644536832",
+            "datasetTableId": "7353335540361465859",
+            "datasetGroupId": "1145067427575500800",
+            "chartId": null,
+            "originName": "完成时间",
+            "name": "完成时间",
+            "dbFieldName": null,
+            "description": "完成时间",
+            "dataeaseName": "f_93279cb7ed458f84",
+            "groupType": "d",
+            "type": "DATETIME",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_93279cb7ed458f84",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "7353335540357271555",
+            "datasourceId": "1092510975644536832",
+            "datasetTableId": "7353335540361465859",
+            "datasetGroupId": "1145067427575500800",
+            "chartId": null,
+            "originName": "项目名称",
+            "name": "项目名称",
+            "dbFieldName": null,
+            "description": "项目名称",
+            "dataeaseName": "f_2f00afb64872bc02",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_2f00afb64872bc02",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "7353335540357271556",
+            "datasourceId": "1092510975644536832",
+            "datasetTableId": "7353335540361465859",
+            "datasetGroupId": "1145067427575500800",
+            "chartId": null,
+            "originName": "工单编号",
+            "name": "工单编号",
+            "dbFieldName": null,
+            "description": "工单编号",
+            "dataeaseName": "f_7821f58e49d0580a",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_7821f58e49d0580a",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "7353335540357271557",
+            "datasourceId": "1092510975644536832",
+            "datasetTableId": "7353335540361465859",
+            "datasetGroupId": "1145067427575500800",
+            "chartId": null,
+            "originName": "工单内容",
+            "name": "工单内容",
+            "dbFieldName": null,
+            "description": "工单内容",
+            "dataeaseName": "f_3373732b257b73e6",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_3373732b257b73e6",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "7353335540357271558",
+            "datasourceId": "1092510975644536832",
+            "datasetTableId": "7353335540361465859",
+            "datasetGroupId": "1145067427575500800",
+            "chartId": null,
+            "originName": "联系电话",
+            "name": "联系电话",
+            "dbFieldName": null,
+            "description": "联系电话",
+            "dataeaseName": "f_f0467ccf53698883",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_f0467ccf53698883",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "7353335540357271559",
+            "datasourceId": "1092510975644536832",
+            "datasetTableId": "7353335540361465859",
+            "datasetGroupId": "1145067427575500800",
+            "chartId": null,
+            "originName": "工单类型",
+            "name": "工单类型",
+            "dbFieldName": null,
+            "description": "工单类型",
+            "dataeaseName": "f_a1e34e9a410327fc",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_a1e34e9a410327fc",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "7353335540357271560",
+            "datasourceId": "1092510975644536832",
+            "datasetTableId": "7353335540361465859",
+            "datasetGroupId": "1145067427575500800",
+            "chartId": null,
+            "originName": "一级类型名称",
+            "name": "一级类型名称",
+            "dbFieldName": null,
+            "description": "一级类型名称",
+            "dataeaseName": "f_028e5301e7b0e223",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_028e5301e7b0e223",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "7353335540357271561",
+            "datasourceId": "1092510975644536832",
+            "datasetTableId": "7353335540361465859",
+            "datasetGroupId": "1145067427575500800",
+            "chartId": null,
+            "originName": "二级工单类型名称",
+            "name": "二级工单类型名称",
+            "dbFieldName": null,
+            "description": "二级工单类型名称",
+            "dataeaseName": "f_531e9f6b0800e1da",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_531e9f6b0800e1da",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "7353335540361465856",
+            "datasourceId": "1092510975644536832",
+            "datasetTableId": "7353335540361465859",
+            "datasetGroupId": "1145067427575500800",
+            "chartId": null,
+            "originName": "制单时间",
+            "name": "制单时间",
+            "dbFieldName": null,
+            "description": "制单时间",
+            "dataeaseName": "f_241aa8e777589923",
+            "groupType": "d",
+            "type": "DATETIME",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_241aa8e777589923",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "7353335540361465857",
+            "datasourceId": "1092510975644536832",
+            "datasetTableId": "7353335540361465859",
+            "datasetGroupId": "1145067427575500800",
+            "chartId": null,
+            "originName": "按期应完成时间",
+            "name": "按期应完成时间",
+            "dbFieldName": null,
+            "description": "按期应完成时间",
+            "dataeaseName": "f_c3908c1c20d949c9",
+            "groupType": "d",
+            "type": "DATETIME",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_c3908c1c20d949c9",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        },
+        {
+            "id": "7353335540361465858",
+            "datasourceId": "1092510975644536832",
+            "datasetTableId": "7353335540361465859",
+            "datasetGroupId": "1145067427575500800",
+            "chartId": null,
+            "originName": "工单来源",
+            "name": "工单来源",
+            "dbFieldName": null,
+            "description": "工单来源",
+            "dataeaseName": "f_686ea73b52250e73",
+            "groupType": "d",
+            "type": "VARCHAR",
+            "precision": null,
+            "scale": null,
+            "deType": 0,
+            "deExtractType": 0,
+            "extField": 0,
+            "checked": true,
+            "columnIndex": null,
+            "lastSyncTime": null,
+            "dateFormat": null,
+            "dateFormatType": null,
+            "fieldShortName": "f_686ea73b52250e73",
+            "desensitized": false,
+            "summary": "count",
+            "sort": "none",
+            "dateStyle": "y_M_d",
+            "datePattern": "date_sub",
+            "chartType": "bar",
+            "compareCalc": {
+                "type": "none",
+                "resultData": "percent",
+                "field": null,
+                "custom": null
+            },
+            "logic": null,
+            "filterType": null,
+            "index": null,
+            "formatterCfg": {
+                "type": "auto",
+                "unit": 1,
+                "suffix": "",
+                "decimalCount": 2,
+                "thousandSeparator": true
+            },
+            "chartShowName": null,
+            "filter": [],
+            "customSort": null,
+            "busiType": null,
+            "agg": false
+        }
+    ],
+    "xAxisExt": [],
+    "yAxis": [],
+    "yAxisExt": []
+}

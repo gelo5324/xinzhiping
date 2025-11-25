@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.dstz.bi.mapper.XinScreenHouseCustomerChangeRecordMapper">
+	
+	
+	<select id="getClickHouseHouseCustomerChangeRecord" resultType="cn.hutool.json.JSONObject">
+		select *
+		from house_customer_change_record hccr
+		where type = '${type}'
+			and create_time <![CDATA[>=]]> '${startDate}'
+			and create_time <![CDATA[<=]]> '${endDate}'
+			and project_name is not null
+	</select>
+	
+	<select id="getClickHouseHouseCustomerChangeRecordAllType" resultType="cn.hutool.json.JSONObject">
+		select *
+		from house_customer_change_record hccr
+		where create_time <![CDATA[>=]]> '${startDate}'
+			and create_time <![CDATA[<=]]> '${endDate}'
+			and project_name is not null
+	</select>
+	
+	<select id="getHouseCustomerChangeRecord" resultType="com.dstz.bi.model.XinScreenHouseCustomerChangeRecord">
+		select r.*
+		from xin_screen_house_customer_change_record r
+			     left join xin_screen_house_customer_change_examine e on r.examine_id_ = e.id_
+		where e.type_ = '${type}'
+			and YEAR(e.year_) = '${year}'
+	</select>
+	
+	<select id="getHouseCustomerChangeRecordAllType" resultType="com.dstz.bi.model.XinScreenHouseCustomerChangeRecord">
+		select r.*
+		from xin_screen_house_customer_change_record r
+			     left join xin_screen_house_customer_change_examine e on r.examine_id_ = e.id_
+		where YEAR(e.year_) = '${year}'
+	</select>
+	
+	<select id="getOneByProject" resultType="com.dstz.bi.model.XinScreenHouseCustomerChangeRecord">
+		select r.*
+		from xin_screen_house_customer_change_record r
+			     left join xin_screen_house_customer_change_examine e on r.examine_id_ = e.id_
+		where e.type_ = '${type}'
+			and YEAR(e.year_) = '${year}'
+			and r.project_name_ = '${project}'
+	</select>
+	
+	<select id="getHouseCustomerChangeRecordSum" resultType="com.dstz.bi.model.XinScreenHouseCustomerChangeRecord">
+		select sum(r.household_count_)        as household_count_,
+		       sum(r.year_andover_count_)     as year_andover_count_,
+		       sum(r.year_min_andover_count_) as year_min_andover_count_
+		from xin_screen_house_customer_change_record r
+			     left join xin_screen_house_customer_change_examine e on r.examine_id_ = e.id_
+		where e.type_ = '${type}'
+			and YEAR(e.year_) = '${year}'
+	</select>
+	
+	<select id="getProjects" resultType="java.lang.String">
+		select distinct lr_project_name_ as project
+		from xin_screen_house_customer_change_record r
+			     left join xin_screen_house_customer_change_examine e on r.examine_id_ = e.id_
+		where e.type_ = '${type}'
+			and YEAR(e.year_) = '${year}'
+	</select>
+</mapper>

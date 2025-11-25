@@ -1,0 +1,37 @@
+<svg width="38" height="41" viewBox="0 0 38 41" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M18.1756 17.1409C18.6759 16.8117 19.3241 16.8117 19.8244 17.1409L35.1855 27.2469C36.0863 27.8395 36.0863 29.1605 35.1855 29.7531L19.8244 39.8591C19.3241 40.1883 18.6759 40.1883 18.1756 39.8591L2.81448 29.7531C1.91371 29.1605 1.91371 27.8395 2.81448 27.2469L18.1756 17.1409Z" stroke="url(#paint0_linear_1036_22314)" stroke-opacity="0.3"/>
+<path d="M18.1756 14.1409C18.6759 13.8117 19.3241 13.8117 19.8244 14.1409L35.1855 24.2469C36.0863 24.8395 36.0863 26.1605 35.1855 26.7531L19.8244 36.8591C19.3241 37.1883 18.6759 37.1883 18.1756 36.8591L2.81448 26.7531C1.91371 26.1605 1.91371 24.8395 2.81448 24.2469L18.1756 14.1409Z" fill="url(#paint1_linear_1036_22314)" stroke="url(#paint2_linear_1036_22314)"/>
+<path d="M18.1756 8.14089C18.6759 7.81172 19.3241 7.81172 19.8244 8.14089L35.1855 18.2469C36.0863 18.8395 36.0863 20.1605 35.1855 20.7531L19.8244 30.8591C19.3241 31.1883 18.6759 31.1883 18.1756 30.8591L2.81448 20.7531C1.91371 20.1605 1.91371 18.8395 2.81448 18.2469L18.1756 8.14089Z" fill="url(#paint3_linear_1036_22314)" stroke="url(#paint4_linear_1036_22314)"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M36 0H2V25.35C2.13948 25.1517 2.31937 24.9741 2.53967 24.8292L17.9008 14.7232C18.5679 14.2843 19.4321 14.2843 20.0992 14.7232L35.4603 24.8292C35.6806 24.9741 35.8605 25.1517 36 25.35V0Z" fill="url(#paint5_linear_1036_22314)"/>
+<path d="M18.4939 24V19.0563C17.7333 18.993 17.0361 18.6761 16.4023 18.169L13.1066 21.5915C13.1066 21.5915 9.93756 20.1972 10.0009 14.5563H14.9446C15.008 13.7324 15.3249 12.9718 15.8319 12.338L12.5361 9.10563C12.5361 9.10563 13.9305 6 19.5714 6V10.8169C20.3953 10.9437 21.1559 11.2606 21.7897 11.7676L25.0221 8.53521C25.0221 8.53521 28.1911 9.92958 28.1277 15.5704H23.184C23.0573 16.331 22.7404 17.0282 22.2967 17.662L25.5925 20.831C25.5925 20.831 24.1981 23.9366 18.684 23.9366L18.4939 24ZM16.6559 15.0634C16.6559 16.4577 17.7333 17.5352 19.1277 17.5986C20.5221 17.5986 21.6629 16.5211 21.6629 15.1268C21.6629 13.7324 20.5854 12.5915 19.1911 12.5915C17.7333 12.5915 16.6559 13.7324 16.6559 15.0634ZM18.4939 16.6479C17.6066 16.331 17.1629 15.3803 17.4798 14.493C17.7967 13.6056 18.7474 13.162 19.6347 13.4789C20.2685 13.7324 20.7122 14.3028 20.7122 15V15.0634C20.7122 15.9507 20.015 16.6479 19.1277 16.7113H19.0643C18.8742 16.7746 18.684 16.7746 18.4939 16.6479Z" fill="url(#paint6_linear_1036_22314)"/>
+<defs>
+<linearGradient id="paint0_linear_1036_22314" x1="19" y1="41" x2="19" y2="24.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2F94FF"/>
+<stop offset="1" stop-color="#2F94FF" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1036_22314" x1="19" y1="13" x2="19" y2="38" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2F94FF" stop-opacity="0.1"/>
+<stop offset="1" stop-color="#2F94FF" stop-opacity="0.6"/>
+</linearGradient>
+<linearGradient id="paint2_linear_1036_22314" x1="19" y1="38" x2="19" y2="13" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2CD0EA"/>
+<stop offset="1" stop-color="#2F94FF" stop-opacity="0.1"/>
+</linearGradient>
+<linearGradient id="paint3_linear_1036_22314" x1="19" y1="7" x2="19" y2="32" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2F94FF" stop-opacity="0"/>
+<stop offset="1" stop-color="#2F94FF" stop-opacity="0.1"/>
+</linearGradient>
+<linearGradient id="paint4_linear_1036_22314" x1="19" y1="32" x2="19" y2="12" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2CD0EA" stop-opacity="0.5"/>
+<stop offset="1" stop-color="#2F94FF" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint5_linear_1036_22314" x1="19" y1="0" x2="19" y2="25.35" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2F94FF" stop-opacity="0"/>
+<stop offset="1" stop-color="#2F94FF" stop-opacity="0.4"/>
+</linearGradient>
+<linearGradient id="paint6_linear_1036_22314" x1="19.1614" y1="8.91059" x2="19.1614" y2="24.0085" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2CD0EA"/>
+<stop offset="1" stop-color="#2F94FF"/>
+</linearGradient>
+</defs>
+</svg>

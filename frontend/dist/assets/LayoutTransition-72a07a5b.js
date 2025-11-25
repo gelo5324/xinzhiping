@@ -1,0 +1,1 @@
+import{d as t,u as n,r,o as a,c as s,a as c}from"./embedded-6178575d.js";const m=t({__name:"LayoutTransition",setup(u){const e=n();return(_,p)=>{const o=r("router-view");return a(),s(o,{key:c(e).path})}}});export{m as default};

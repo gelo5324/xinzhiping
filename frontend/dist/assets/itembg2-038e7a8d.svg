@@ -1,0 +1,22 @@
+<svg width="180.000000" height="60.000000" viewBox="0 0 180 60" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<filter id="filter_289_32302_dd" x="3.589844" y="2.065430" width="80.705078" height="48.217773" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+			<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+			<feOffset dx="0" dy="0"/>
+			<feGaussianBlur stdDeviation="3.33333"/>
+			<feComposite in2="hardAlpha" operator="out" k2="-1" k3="1"/>
+			<feColorMatrix type="matrix" values="0 0 0 0 0.12941 0 0 0 0 0.72549 0 0 0 0 1 0 0 0 0.5 0"/>
+			<feBlend mode="normal" in2="BackgroundImageFix" result="effect_dropShadow_1"/>
+			<feBlend mode="normal" in="SourceGraphic" in2="effect_dropShadow_1" result="shape"/>
+		</filter>
+	</defs>
+	<rect id="矩形 24" x="0.500000" y="0.500000" width="179.000000" height="59.000000" stroke="#4E9EFF" stroke-opacity="0.400000" stroke-width="1.000000"/>
+	<path id="矩形 25" d="M0.5 8.5L0.5 0.5L8.5 0.5" stroke="#09E2F8" stroke-opacity="0.968627" stroke-width="1.000000"/>
+	<path id="矩形 27" d="M179.5 8.5L179.5 0.5L171.5 0.5" stroke="#09E2F8" stroke-opacity="0.968627" stroke-width="1.000000"/>
+	<path id="矩形 26" d="M0.5 51.5L0.5 59.5L8.5 59.5" stroke="#09E2F8" stroke-opacity="0.968627" stroke-width="1.000000"/>
+	<path id="矩形 28" d="M179.5 51.5L179.5 59.5L171.5 59.5" stroke="#09E2F8" stroke-opacity="0.968627" stroke-width="1.000000"/>
+</svg>

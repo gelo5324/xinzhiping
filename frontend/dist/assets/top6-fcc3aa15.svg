@@ -1,0 +1,16 @@
+<svg width="42.000000" height="18.000000" viewBox="0 0 42 18" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<linearGradient x1="0.000004" y1="16.000015" x2="42.000004" y2="10.000015" id="paint_linear_149_32175_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#1B82E3" stop-opacity="0.501961"/>
+			<stop offset="1.000000" stop-color="#1B82E3" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="20.001043" y1="0.000976" x2="20.001043" y2="14.499996" id="paint_linear_149_32176_0" gradientUnits="userSpaceOnUse">
+			<stop offset="0.022901" stop-color="#FFFFFF"/>
+			<stop offset="0.725191" stop-color="#1B82E3"/>
+		</linearGradient>
+	</defs>
+	<path id="矩形 1" d="M5.87 10L42 10L34.12 16L0 16L5.87 10Z" fill="url(#paint_linear_149_32175_0)" fill-opacity="1.000000" fill-rule="evenodd"/>
+</svg>

@@ -1,0 +1,1 @@
+import{_ as e}from"./_plugin-vue_export-helper-c27b6911.js";import{o as _,I as o}from"./embedded-6178575d.js";const t={},a={class:"area"};function c(s,n){return _(),o("div",a)}const p=e(t,[["render",c],["__scopeId","data-v-0da17bb5"]]);export{p as default};

@@ -1,0 +1,1 @@
+import{Z as y,_ as e}from"./index-1c14325a.js";import{cy as m,cs as h}from"./embedded-6178575d.js";var r=m?m.isConcatSpreadable:void 0;function t(n){return h(n)||y(n)||!!(r&&n&&n[r])}function x(n,s,a,f,o){var b=-1,g=n.length;for(a||(a=t),o||(o=[]);++b<g;){var i=n[b];s>0&&a(i)?s>1?x(i,s-1,a,f,o):e(o,i):f||(o[o.length]=i)}return o}export{x as b};
